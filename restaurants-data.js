@@ -2,7 +2,7 @@
    MOTO. DINE — Personal Zimbabwe Restaurant Discovery Dataset
    Harvested from public listings & menus at https://themenu.co.zw
    (Harare · Bulawayo · Victoria Falls · Mutare · Gweru · Masvingo)
-   Updated: 2026-12-28 (332 venues, 273 with menus, 15785 items)
+   Updated: 2026-12-28 (329 venues, 271 with menus, 15781 items)
    ===================================================================== */
 
 window.MOTO_DINE_DATA = {
@@ -65,6 +65,8 @@ window.MOTO_DINE_DATA = {
       "address": "1 Hurworth Road, Highlands, Harare",
       "phone": "+263771929914",
       "instagram": "https://www.instagram.com/queenofhearts_cafe/",
+      "lat": -17.7970777,
+      "lng": 31.0974317,
       "image": "./assets/photos/queen-of-hearts.jpg",
       "badge": "MOST REVIEWED",
       "menu": [
@@ -192,6 +194,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:30–22:00",
       "address": "Belgravia Sports Club, 2nd Street Extension, Harare",
       "phone": "+263772381863",
+      "lat": -17.7968993,
+      "lng": 31.0437538,
       "image": "./assets/photos/gavas-restaurant.jpg",
       "badge": "ICONIC",
       "menu": [
@@ -273,6 +277,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263734018003",
       "whatsapp": "https://wa.me/263734018003",
       "instagram": "https://www.instagram.com/thejamtree_harare/",
+      "lat": -17.7581152,
+      "lng": 31.0653217,
       "image": "./assets/photos/the-jam-tree.jpg",
       "menu": [
         {
@@ -861,6 +867,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily · 10:00–22:00",
       "address": "Harare",
+      "lat": -17.7607338,
+      "lng": 31.0861621,
       "image": "./assets/photos/pomona-food-court.jpg",
       "menu": [
         {
@@ -1106,6 +1114,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 07:00–23:00",
       "address": "256 Herbert Chitepo Avenue, cnr Fife Avenue, Harare",
       "phone": "+263779189214",
+      "lat": -17.8202181,
+      "lng": 31.0542043,
       "image": "./assets/photos/chop-chop-grill-house.jpg",
       "menu": [
         {
@@ -2217,6 +2227,8 @@ window.MOTO_DINE_DATA = {
       "address": "Avondale Shopping Centre, King George Road, Harare",
       "phone": "+263772319744",
       "instagram": "https://www.instagram.com/cafenush_zim/",
+      "lat": -17.8027057,
+      "lng": 31.038594,
       "image": "./assets/photos/cafe-nush-avondale.jpg",
       "menu": [
         {
@@ -3029,6 +3041,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Thu 10:30–21:00; Fri–Sat 10:30–22:00; Sun 10:30–21:00",
       "address": "86 East Road, Belgravia, Harare",
       "phone": "+263775405997",
+      "lat": -17.796837,
+      "lng": 31.042428,
       "image": "./assets/photos/st-elmo-s.jpg",
       "menu": [
         {
@@ -3578,6 +3592,8 @@ window.MOTO_DINE_DATA = {
       "address": "Shop 7, Riverside Walk, King George Road, Avondale, Harare",
       "phone": "+2638677164288",
       "instagram": "https://www.instagram.com/pariahstate/",
+      "lat": -17.8016578,
+      "lng": 31.0369932,
       "image": "./assets/photos/pariah-state-avondale.jpg",
       "menu": [
         {
@@ -3963,6 +3979,8 @@ window.MOTO_DINE_DATA = {
       "address": "314 Samora Machel Avenue, cnr Glenara Avenue, Eastlea, Harare",
       "phone": "+263242497950",
       "instagram": "https://www.instagram.com/paulas_place_harare/",
+      "lat": -17.8237349,
+      "lng": 31.0932458,
       "image": "./assets/photos/paula-s-place.jpg",
       "menu": [],
       "notes": "Paula's Place in Eastlea is a Portuguese restaurant where reviewers mention the owner, Paula, stopping by tables to check on the meal."
@@ -4394,6 +4412,8 @@ window.MOTO_DINE_DATA = {
       "address": "7 Honeybear Lane, Quinnington, Harare",
       "phone": "+263771113695",
       "instagram": "https://www.instagram.com/mozambikzimbabwe/",
+      "lat": -17.7370666,
+      "lng": 31.1138794,
       "image": "./assets/photos/mozambik-honeybear-greystone-park.jpg",
       "badge": "TOP RATED",
       "menu": [
@@ -5474,6 +5494,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Tue–Sun 12:00–22:00",
       "address": "61 Selous Avenue, Harare",
       "phone": "+263242700237",
+      "lat": -17.8221705,
+      "lng": 31.0575996,
       "image": "./assets/photos/coimbra-restaurant.jpg",
       "menu": [
         {
@@ -5705,6 +5727,8 @@ window.MOTO_DINE_DATA = {
       "address": "100 King George Road, cnr Aberdeen Road, Avondale, Harare",
       "phone": "+263786100950",
       "whatsapp": "https://wa.me/263786100950",
+      "lat": -17.7917271,
+      "lng": 31.0330839,
       "image": "./assets/photos/casa-mia-ristorante-pizzeria.jpg",
       "menu": [
         {
@@ -6266,6 +6290,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263716938368",
       "whatsapp": "https://wa.me/263716938368",
       "instagram": "https://www.instagram.com/the_three_monkeys_harare/",
+      "lat": -17.8265389,
+      "lng": 31.1020341,
       "image": "./assets/photos/the-three-monkeys-harare.jpg",
       "badge": "FAVOURITE",
       "menu": [
@@ -6844,6 +6870,8 @@ window.MOTO_DINE_DATA = {
       "address": "199 Enterprise Road, Chisipite, Harare",
       "phone": "+263777445858",
       "instagram": "https://www.instagram.com/mozambikzimbabwe/",
+      "lat": -17.7817822,
+      "lng": 31.1203972,
       "image": "./assets/photos/mozambik-chisipite-harare.jpg",
       "menu": [
         {
@@ -7454,6 +7482,8 @@ window.MOTO_DINE_DATA = {
       "address": "Highland Park Mall, 2 Ridgeway South, Harare",
       "phone": "+263713933340",
       "instagram": "https://www.instagram.com/oceanbasketzimbabwe/",
+      "lat": -17.7968825,
+      "lng": 31.1002326,
       "image": "./assets/photos/ocean-basket-highland-park.jpg",
       "badge": "TOP RATED",
       "menu": [
@@ -7591,6 +7621,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Tue–Sat 12:00–14:00; dinner Mon–Sat 18:00–22:00",
       "address": "22 Victoria Drive, Newlands, HarareLunch",
       "instagram": "https://www.instagram.com/vic22_zim/",
+      "lat": -17.8129759,
+      "lng": 31.0802703,
       "image": "./assets/photos/victoria-22-restaurant.jpg",
       "menu": [
         {
@@ -8806,6 +8838,8 @@ window.MOTO_DINE_DATA = {
       "address": "15 Julius Nyerere Way, Harare",
       "phone": "+263772498023",
       "instagram": "https://www.instagram.com/bhellocityfoods_official/",
+      "lat": -17.8347657,
+      "lng": 31.0468526,
       "image": "./assets/photos/bhello-city-foods.jpg",
       "menu": [],
       "notes": "Bhello City Foods on Julius Nyerere Way is a CBD chips-and-chicken counter that reviewers treat as a Harare institution."
@@ -8825,6 +8859,8 @@ window.MOTO_DINE_DATA = {
       "address": "17 Rowland Square, Milton Park, Harare",
       "phone": "+263773195986",
       "whatsapp": "https://wa.me/263778925033",
+      "lat": -17.8160163,
+      "lng": 31.034237,
       "image": "./assets/photos/china-garden-zw.jpg",
       "menu": [
         {
@@ -10075,6 +10111,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Fri 08:30–16:30; Sat 08:30–15:00",
       "address": "14 Maasdorp Avenue, Belgravia, Harare",
       "phone": "+263777503976",
+      "lat": -17.7931844,
+      "lng": 31.0476249,
       "image": "./assets/photos/the-bottom-drawer.jpg",
       "menu": [
         {
@@ -10161,6 +10199,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "address": "Hyatt Regency Harare The Meikles, cnr Jason Moyo Avenue & 3rd Street, HarareAll-day dining; breakfast buffet 06:30–10:30",
       "phone": "+263242701234",
+      "lat": -17.830293,
+      "lng": 31.0526576,
       "image": "./assets/photos/the-kitchen.jpg",
       "badge": "TOP RATED",
       "menu": [
@@ -10235,6 +10275,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Tue–Sat 09:00–22:00; Sun–Mon 09:00–14:30",
       "address": "10 Forest Road, behind Arundel Village, Harare",
       "phone": "+263773265933",
+      "lat": -17.763269,
+      "lng": 31.050382,
       "image": "./assets/photos/alo-alo-restaurant.jpg",
       "menu": [
         {
@@ -10325,6 +10367,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily from 10:00 till late",
       "address": "Albury Road (behind the Engen service station), Sunridge, Harare",
+      "lat": -17.7752622,
+      "lng": 30.9965723,
       "image": "./assets/photos/home-ground-gango.jpg",
       "menu": [
         {
@@ -10844,6 +10888,8 @@ window.MOTO_DINE_DATA = {
       "address": "53 Hindhead Avenue, Chisipite, Harare",
       "phone": "+263782785000",
       "whatsapp": "https://wa.me/263782785000",
+      "lat": -17.7894477,
+      "lng": 31.1244114,
       "image": "./assets/photos/organikks-ndizvo.jpg",
       "menu": [
         {
@@ -11187,6 +11233,8 @@ window.MOTO_DINE_DATA = {
       "address": "Italian Club, 197 Enterprise (ED Mnangagwa) Road, Chisipite, Harare",
       "phone": "+263783836084",
       "whatsapp": "https://wa.me/263783836084",
+      "lat": -17.7817617,
+      "lng": 31.119862,
       "image": "./assets/photos/fishmonger.jpg",
       "menu": [
         {
@@ -13496,6 +13544,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 11:00–20:00; closed Sun",
       "address": "2 Chelmsford Road, Avondale, Harare",
       "phone": "+263773372682",
+      "lat": -17.7933796,
+      "lng": 31.0426249,
       "image": "./assets/photos/kapoto.jpg",
       "menu": [
         {
@@ -13565,6 +13615,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 18:00–21:00; Tue–Fri 12:00–21:00; Sat 18:00–21:00; Sun Closed",
       "address": "Amanzi Lodge, 1 Masasa Lane, Kambanji (off Drew Road), Harare",
       "phone": "+263783300019",
+      "lat": -17.7653013,
+      "lng": 31.1321304,
       "image": "./assets/photos/amanzi-restaurant-amanzi-lodge.jpg",
       "menu": [
         {
@@ -13711,6 +13763,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Tue–Sun 12:00–21:00",
       "address": "Borrowdale Racecourse, Borrowdale, Harare",
       "phone": "+263777321124",
+      "lat": -17.7826059,
+      "lng": 31.0872915,
       "image": "./assets/photos/beach-house.jpg",
       "menu": [
         {
@@ -15004,6 +15058,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Fri 12:00–21:00; Sat–Sun 12:00–21:30",
       "address": "157 Borrowdale Road, Gunhill, Harare",
       "phone": "+263732110222",
+      "lat": -17.7887752,
+      "lng": 31.0700188,
       "image": "./assets/photos/taj-restaurant-the-taste-of-india.jpg",
       "menu": [
         {
@@ -15636,6 +15692,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Sun–Wed 11:00–20:00; Thu–Sat 11:00–21:00",
       "address": "Shop 3, Phase 3, Sam Levy's Village, Borrowdale, Harare",
       "phone": "+263772156667",
+      "lat": -17.7593746,
+      "lng": 31.0902587,
       "image": "./assets/photos/the-village-greek.jpg",
       "menu": [
         {
@@ -16397,6 +16455,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily about 10:00–22:00",
       "address": "Cnr Chiremba & Southey Roads, Hillside, Harare",
       "phone": "+263772951308",
+      "lat": -17.8362078,
+      "lng": 31.0696115,
       "image": "./assets/photos/cultures-resort-traditional-african-restaurant.jpg",
       "menu": [
         {
@@ -17135,6 +17195,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 12:00–21:30; Sun 12:00–18:00",
       "address": "The Country Club, 1 Brompton Road, Newlands, Harare",
       "phone": "+263716043732",
+      "lat": -17.8126803,
+      "lng": 31.0887151,
       "image": "./assets/photos/lush-restaurant.jpg",
       "menu": [
         {
@@ -17922,6 +17984,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "1 Beit Avenue, Milton Park, Harare",
       "phone": "+263777429958",
+      "lat": -17.8152861,
+      "lng": 31.0412256,
       "image": "./assets/photos/the-duncans.jpg",
       "menu": [
         {
@@ -18222,6 +18286,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 07:00–16:30; Sun 08:00–16:30",
       "address": "47 Churchill Avenue, Alexandra Park, Harare",
       "phone": "+263778078801",
+      "lat": -17.7910016,
+      "lng": 31.0593011,
       "image": "./assets/photos/caf-de-paris.jpg",
       "menu": [
         {
@@ -19199,6 +19265,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Wed 09:00–22:00; Thu 09:00–00:00; Fri 09:00–02:00; Sat 10:00–02:00; Sun 12:00–22:00",
       "address": "Harare",
       "phone": "+263772542779",
+      "lat": -17.8318344,
+      "lng": 31.047353,
       "image": "./assets/photos/saints-n-sinners.jpg",
       "menu": [
         {
@@ -20196,6 +20264,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 09:00–21:30; Tue 09:30–22:00; Wed–Fri 09:00–21:30; Sat 09:30–22:00; Sun 11:00–17:30",
       "address": "18637 Donald McDonald Road (next to Chapman Golf Course), Eastlea, Harare",
       "phone": "+263772313662",
+      "lat": -17.8292669,
+      "lng": 31.0762909,
       "image": "./assets/photos/garwe-restaurant.jpg",
       "menu": [],
       "notes": "Garwe Restaurant in Eastlea serves traditional Zimbabwean dishes, from sadza remhunga to peanut butter rice and rabbit."
@@ -20217,6 +20287,8 @@ window.MOTO_DINE_DATA = {
       "address": "Highland Park Shopping Centre, ED Mnangagwa Road, Harare",
       "phone": "+263787019493",
       "whatsapp": "https://wa.me/263787019493",
+      "lat": -17.7973,
+      "lng": 31.0994299,
       "image": "./assets/photos/upstate-by-pariah-state.jpg",
       "menu": [
         {
@@ -21071,6 +21143,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 09:00–18:00; Tue–Fri 09:00–19:30; Sat 10:00–19:30; Sun 12:00–19:30",
       "address": "17 Phillips Avenue, Belgravia, Harare",
       "phone": "+263788927247",
+      "lat": -17.804104,
+      "lng": 31.043066,
       "image": "./assets/photos/leovilla.jpg",
       "menu": [
         {
@@ -21405,6 +21479,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Fri 08:00–16:30; Sat 07:30–16:30",
       "address": "167 Enterprise Road, Chisipite, Harare",
       "phone": "+263772235693",
+      "lat": -17.786405,
+      "lng": 31.1095758,
       "image": "./assets/photos/aroma-caffe.jpg",
       "menu": [
         {
@@ -21926,6 +22002,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily from 12:00",
       "address": "Bath Road, behind Avondale Shopping Centre (opposite the flea market), Harare",
       "phone": "+263789421489",
+      "lat": -17.8012016,
+      "lng": 31.0387242,
       "image": "./assets/photos/sorrel-restaurant-and-lounge.jpg",
       "menu": [
         {
@@ -22127,6 +22205,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 17:30–00:00; Tue–Thu 12:00–00:00; Fri–Sun 08:30–00:00",
       "address": "Bay Noakes Road, off ED Mnangagwa Road, Rolf Valley/Chisipite, Harare",
       "phone": "+263773051071",
+      "lat": -17.7816419,
+      "lng": 31.1211532,
       "image": "./assets/photos/la-parada-bay-noakes.jpg",
       "menu": [
         {
@@ -23522,6 +23602,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "Lifestyle Centre, 2 Kingsmead Road, off Borrowdale Road, Harare",
       "phone": "+263776988822",
+      "lat": -17.7687132,
+      "lng": 31.0881543,
       "image": "./assets/photos/salt-zimbabwe.jpg",
       "menu": [],
       "notes": "Salt in Borrowdale's Lifestyle Centre has drawn a mostly five-star crowd for burgers, fillet steak and prawns, but its two most recent reviews break that pattern."
@@ -24460,6 +24542,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon Closed; Tue–Wed 08:00–18:30; Thu–Sat 08:00–22:00; Sun 13:00–18:30",
       "address": "136 Arcturus Road, Harare",
       "phone": "+263786484161",
+      "lat": -17.8054913,
+      "lng": 31.1108465,
       "image": "./assets/photos/maize-mingle-cafe.jpg",
       "menu": [
         {
@@ -24496,6 +24580,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–17:30",
       "address": "Italian Club, 197 Enterprise Road, Chisipite, Harare",
       "phone": "+263780054355",
+      "lat": -17.7815513,
+      "lng": 31.1202887,
       "image": "./assets/photos/bistro-veldemeers.jpg",
       "menu": [
         {
@@ -27299,6 +27385,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 09:00–21:00",
       "address": "Shops 13 & 14, Sam Levy's Village, Borrowdale Road, Harare",
       "phone": "+263719425555",
+      "lat": -17.7598774,
+      "lng": 31.0903526,
       "image": "./assets/photos/you-real-restaurant.jpg",
       "menu": [
         {
@@ -27925,6 +28013,8 @@ window.MOTO_DINE_DATA = {
       "address": "Stand 12A, Avondale Shopping Centre, Harare",
       "phone": "+263789580798",
       "whatsapp": "https://wa.me/263789580798",
+      "lat": -17.8033674,
+      "lng": 31.0385565,
       "image": "./assets/photos/chop-chop-avondale.jpg",
       "menu": [
         {
@@ -29055,6 +29145,8 @@ window.MOTO_DINE_DATA = {
       "address": "Cnr Alpes Road & Harare Drive, Pomona, Harare",
       "phone": "+263781930678",
       "instagram": "https://www.instagram.com/chopchopzim/",
+      "lat": -17.7431518,
+      "lng": 31.0718951,
       "image": "./assets/photos/chop-chop-pomona.jpg",
       "menu": [
         {
@@ -30974,6 +31066,8 @@ window.MOTO_DINE_DATA = {
       "address": "100 Golden Stairs Road, Mount Pleasant, Harare",
       "phone": "+263780040361",
       "whatsapp": "https://wa.me/263780040361",
+      "lat": -17.7619276,
+      "lng": 31.0311753,
       "image": "./assets/photos/da-guido.jpg",
       "menu": [
         {
@@ -31632,6 +31726,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 224,
       "priceLevel": "$$",
       "address": "Harare",
+      "lat": -17.8320658,
+      "lng": 31.0534545,
       "image": "./assets/photos/foodbox-restaurant-new-eastgate-market.jpg",
       "menu": [
         {
@@ -31701,6 +31797,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 24 hours",
       "address": "Harare",
       "phone": "+263719377040",
+      "lat": -17.830829,
+      "lng": 31.0312749,
       "image": "./assets/photos/little-mereki.jpg",
       "menu": [],
       "notes": "Little Mereki serves Zimbabwean traditional meals from a spot on the edge of Harare's CBD, and rabbit meat with sadza is a recurring order."
@@ -31722,6 +31820,8 @@ window.MOTO_DINE_DATA = {
       "address": "Joina City, 2nd Floor, cnr Julius Nyerere Way & Jason Moyo Avenue, Harare",
       "phone": "+263717377549",
       "whatsapp": "https://wa.me/263717377549",
+      "lat": -17.8319422,
+      "lng": 31.0475089,
       "image": "./assets/photos/yanaya-lifestyle-joina.jpg",
       "menu": [
         {
@@ -31916,6 +32016,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 12:00–21:00",
       "address": "12 Normandy Road, StoneArch Shopping, Belgravia, Harare",
       "phone": "+263785784557",
+      "lat": -17.7915892,
+      "lng": 31.0454216,
       "image": "./assets/photos/cobblestone-restaurant-harare.jpg",
       "menu": [
         {
@@ -32040,6 +32142,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "1 Grosvenor Road, Harare",
       "phone": "+263787440555",
+      "lat": -17.8059133,
+      "lng": 31.0946124,
       "image": "./assets/photos/the-courtyard-restaurant-and-bar.jpg",
       "menu": [
         {
@@ -33009,6 +33113,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–21:00",
       "address": "Hunters Moon Estate, 3 Ridgeway North, Chisipite, Harare",
       "phone": "+263771727990",
+      "lat": -17.7930698,
+      "lng": 31.1029876,
       "image": "./assets/photos/luna-s-restaurant.jpg",
       "menu": [
         {
@@ -33330,6 +33436,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:00–21:00 (Sam Levy's lists to 23:00)",
       "address": "1 & 2 M Block, Virginia Lane, Sam Levy's Village, Borrowdale, Harare",
       "phone": "+263783899333",
+      "lat": -17.7594282,
+      "lng": 31.0891843,
       "image": "./assets/photos/the-brahman-gastro-pub.jpg",
       "menu": [
         {
@@ -34877,6 +34985,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 08:00–21:00; Tue 10:00–21:00; Wed–Sun 08:00–21:00",
       "address": "20 Wycombe Avenue, Groombridge, Harare",
       "phone": "+263780988896",
+      "lat": -17.7755902,
+      "lng": 31.064325,
       "image": "./assets/photos/seasons-restaurant.jpg",
       "menu": [
         {
@@ -34926,6 +35036,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 12:00–22:30",
       "address": "3 Lanark Road, Harare",
       "phone": "+263773045001",
+      "lat": -17.8047182,
+      "lng": 31.045987,
       "image": "./assets/photos/queen-makeda.jpg",
       "menu": [
         {
@@ -35099,6 +35211,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Thu 09:00–20:00; Fri 09:00–21:30; Sat–Sun 09:00–21:00",
       "address": "Harare",
       "phone": "+263715045423",
+      "lat": -17.7943239,
+      "lng": 31.0465829,
       "image": "./assets/photos/moongate-restaurant.jpg",
       "menu": [
         {
@@ -35590,6 +35704,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 09:00–20:00",
       "address": "56 Robson Manyika",
       "phone": "+263771615890",
+      "lat": -17.83234,
+      "lng": 31.0526656,
       "image": "./assets/photos/mr-sadza.jpg",
       "menu": [
         {
@@ -36089,6 +36205,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 99,
       "priceLevel": "$$",
       "address": "56 McChlery Ave S",
+      "lat": -17.8218169,
+      "lng": 31.0632336,
       "image": "./assets/photos/cafe-lux.jpg",
       "menu": [
         {
@@ -36293,6 +36411,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 09:00–22:00; Sun 09:00–16:00",
       "address": "3 St Michaels Lane, Borrowdale, Harare",
       "phone": "+263782785777",
+      "lat": -17.7701779,
+      "lng": 31.0890701,
       "image": "./assets/photos/organikks-patio.jpg",
       "menu": [],
       "notes": "Organikks Patio in Borrowdale draws a crowd for its Jazz Nights, and the setting gets mentioned as often as the food."
@@ -36989,6 +37109,8 @@ window.MOTO_DINE_DATA = {
       "address": "Greenfields Shopping Centre, cnr Samora Machel Avenue & Hampden Street, Harare",
       "phone": "+263783890333",
       "whatsapp": "https://wa.me/263783890333",
+      "lat": -17.8301615,
+      "lng": 31.0257001,
       "image": "./assets/photos/the-smokehouse-harare.jpg",
       "menu": [
         {
@@ -38354,6 +38476,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "Borrowdale Brooke Golf Club, 1 Fairway Drive, Borrowdale Brooke, Harare",
       "phone": "+263779346998",
+      "lat": -17.7191393,
+      "lng": 31.1337358,
       "image": "./assets/photos/the-fig-and-olive.jpg",
       "menu": [
         {
@@ -42039,6 +42163,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "Theatre in the Park, Harare Gardens (usually National Gallery, 20 Julius Nyerere Way), Harare",
       "phone": "+263789156472",
+      "lat": -17.8235211,
+      "lng": 31.0453585,
       "image": "./assets/photos/afrotopia-cafe.jpg",
       "menu": [
         {
@@ -42398,6 +42524,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 11:00–20:00; Tue 11:00–22:00; Wed–Fri 11:00–22:30; Sat 09:00–22:30; Sun 09:00–18:00",
       "address": "Harare",
       "phone": "+263714210823",
+      "lat": -17.808385,
+      "lng": 31.0995792,
       "image": "./assets/photos/highlander-pub-restaurant.jpg",
       "menu": [
         {
@@ -42938,6 +43066,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:00–21:30",
       "address": "Queen of Hearts complex, 1 Hurworth Road, Highlands, Harare",
       "phone": "+263776745727",
+      "lat": -17.7970616,
+      "lng": 31.0974616,
       "image": "./assets/photos/little-eataly-restaurant.jpg",
       "menu": [
         {
@@ -44271,6 +44401,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 07:30–18:00",
       "address": "1 Lindsay House",
       "phone": "+263783063289",
+      "lat": -17.8205376,
+      "lng": 31.0758282,
       "image": "./assets/photos/hamburger-hut.jpg",
       "menu": [],
       "notes": "Hamburger Hut, despite the name, is best known for its pies."
@@ -44291,6 +44423,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–23:30",
       "address": "30 Glenara Ave",
       "phone": "+263783083365",
+      "lat": -17.8280888,
+      "lng": 31.0907326,
       "image": "./assets/photos/the-grub.jpg",
       "menu": [
         {
@@ -44818,6 +44952,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 47,
       "priceLevel": "$$",
       "address": "12 Karigamombe building",
+      "lat": -17.8275535,
+      "lng": 31.0481141,
       "image": "./assets/photos/foodbox-restaurant-karigamombe.jpg",
       "menu": [
         {
@@ -44881,6 +45017,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 42,
       "priceLevel": "$$",
       "address": "Harare",
+      "lat": -17.9529819,
+      "lng": 31.3055742,
       "image": "./assets/photos/melfort-meat-grill.jpg",
       "menu": [
         {
@@ -47287,6 +47425,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Thu 08:00–21:00; Fri–Sat 08:00–22:00; Sun 08:00–21:00",
       "address": "167 Chinhoyi Street",
       "phone": "+263773261060",
+      "lat": -17.8298258,
+      "lng": 31.0432261,
       "image": "./assets/photos/meat-grill.jpg",
       "badge": "UNDER $10",
       "menu": [
@@ -48430,6 +48570,8 @@ window.MOTO_DINE_DATA = {
       "address": "Kiosk 7, Sam Levy's Village, Borrowdale Road, Borrowdale, Harare",
       "phone": "+263773128882",
       "whatsapp": "https://wa.me/263773128882",
+      "lat": -17.7595931,
+      "lng": 31.0893519,
       "image": "./assets/photos/ciao-bella-pizza.jpg",
       "menu": [
         {
@@ -52555,6 +52697,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 09:30–20:00",
       "address": "Harare",
       "phone": "+263776113338",
+      "lat": -17.8002761,
+      "lng": 31.0347997,
       "image": "./assets/photos/la-pizzeria.jpg",
       "menu": [
         {
@@ -53099,6 +53243,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 09:30–19:30",
       "address": "180 Arcturus Road",
       "phone": "+263789399493",
+      "lat": -17.805678,
+      "lng": 31.1245075,
       "image": "./assets/photos/kings-pizza-ipk-kamfinsa.jpg",
       "menu": [
         {
@@ -55006,6 +55152,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Thu 08:00–18:00; Fri 09:00–20:00; Sat–Sun Closed",
       "address": "5 Harrow Rd",
       "phone": "+263777370301",
+      "lat": -17.8444028,
+      "lng": 31.1195624,
       "image": "./assets/photos/mbuva-restaurant-and-bar.jpg",
       "menu": [
         {
@@ -55638,6 +55786,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Thu 10:00–19:00; Fri 10:00–21:00; Sat 10:00–19:00; Sun Closed",
       "address": "Harare",
       "phone": "+263783083363",
+      "lat": -17.8202987,
+      "lng": 31.065362,
       "image": "./assets/photos/purple-olives-restaurant.jpg",
       "menu": [
         {
@@ -56454,6 +56604,8 @@ window.MOTO_DINE_DATA = {
       "address": "Fife Street Complex, cnr 10th Avenue & Fife Street, Bulawayo",
       "phone": "+263731200027",
       "instagram": "https://www.instagram.com/haefeliszw/",
+      "lat": -20.1583154,
+      "lng": 28.5839416,
       "image": "./assets/photos/haefelis-bulawayo.jpg",
       "badge": "MOST REVIEWED",
       "menu": [],
@@ -56477,6 +56629,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263780941352",
       "whatsapp": "https://wa.me/263780941352",
       "instagram": "https://www.instagram.com/mozambikbulawayo/",
+      "lat": -20.1561575,
+      "lng": 28.6032687,
       "image": "./assets/photos/mozambik-bulawayo.jpg",
       "badge": "TOP RATED",
       "menu": [
@@ -57443,6 +57597,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263785871510",
       "whatsapp": "https://wa.me/263785871510",
       "instagram": "https://www.instagram.com/thesmokehousebulawayo/",
+      "lat": -20.1865884,
+      "lng": 28.6075665,
       "image": "./assets/photos/the-smokehouse-bulawayo.jpg",
       "badge": "FAVOURITE",
       "menu": [
@@ -57526,6 +57682,8 @@ window.MOTO_DINE_DATA = {
       "whatsapp": "https://wa.me/263788671500",
       "instagram": "https://www.instagram.com/officialcrestachurchillhotel/",
       "tiktok": "https://www.tiktok.com/@crestachurchill",
+      "lat": -20.2121562,
+      "lng": 28.5817661,
       "image": "./assets/photos/cresta-churchill.jpg",
       "menu": [
         {
@@ -57706,6 +57864,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263778289011",
       "whatsapp": "https://wa.me/263778289011",
       "instagram": "https://www.instagram.com/roosters.zim/",
+      "lat": -20.17489,
+      "lng": 28.589143,
       "image": "./assets/photos/roosters-pub-grill.jpg",
       "menu": [
         {
@@ -58451,6 +58611,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "36 Cecil Avenue, Hillside, Bulawayo",
       "phone": "+263713874731",
+      "lat": -20.1885048,
+      "lng": 28.6082948,
       "image": "./assets/photos/buffalo-hills-spur-zimbabwe.jpg",
       "menu": [
         {
@@ -58611,6 +58773,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Fri 07:30–18:30; Sat–Sun 08:00–17:00",
       "address": "Shop 3, Zonkizizwe Shopping Centre, Hillside Road, Bulawayo",
       "phone": "+263779201783",
+      "lat": -20.1759591,
+      "lng": 28.5894889,
       "image": "./assets/photos/brooks-cafe.jpg",
       "menu": [
         {
@@ -58754,6 +58918,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263778952307",
       "instagram": "https://www.instagram.com/indaba_book_cafe/",
       "tiktok": "https://www.tiktok.com/@indaba.book.cafe",
+      "lat": -20.1573773,
+      "lng": 28.5876961,
       "image": "./assets/photos/indaba-book-cafe.jpg",
       "menu": [
         {
@@ -58834,6 +59000,8 @@ window.MOTO_DINE_DATA = {
       "address": "Cnr 11th Avenue & George Silundika Street, Bulawayo",
       "phone": "+263775898486",
       "instagram": "https://www.instagram.com/carne_casa/",
+      "lat": -20.1595251,
+      "lng": 28.5848704,
       "image": "./assets/photos/carne-casa.jpg",
       "menu": [
         {
@@ -58978,6 +59146,8 @@ window.MOTO_DINE_DATA = {
       "address": "129 Josiah Tongogara Street (between 13th & 14th Avenue), Bulawayo08:00–16:00",
       "phone": "+263292273324",
       "instagram": "https://www.instagram.com/middyscoffeeshop/",
+      "lat": -20.163811,
+      "lng": 28.5864442,
       "image": "./assets/photos/middy-s-coffee-shop.jpg",
       "menu": [
         {
@@ -59192,6 +59362,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 12:00–00:00",
       "address": "101a Robert Mugabe Way, cnr 10th Avenue, Bulawayo",
       "phone": "+2639880313",
+      "lat": -20.1588581,
+      "lng": 28.5866192,
       "image": "./assets/photos/zarah-lounge.jpg",
       "menu": [],
       "notes": "Zarah Lounge, on Robert Mugabe Way in central Bulawayo, is a bar and dining spot Banele (March 2019) dubbed “The beach in the city”."
@@ -59211,6 +59383,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "82 Jason Moyo Street, Bulawayo",
       "phone": "+263712337667",
+      "lat": -20.1540771,
+      "lng": 28.5833242,
       "image": "./assets/photos/rocomamas-bulawayo-jason-moyo-road.jpg",
       "menu": [
         {
@@ -59699,6 +59873,8 @@ window.MOTO_DINE_DATA = {
       "rating": 4.1,
       "reviews": 299,
       "priceLevel": "$$",
+      "lat": -20.1118006,
+      "lng": 28.5140706,
       "image": "./assets/photos/dee-noe-deli-and-grill.jpg",
       "menu": [
         {
@@ -59755,6 +59931,8 @@ window.MOTO_DINE_DATA = {
       "address": "10 Pauling Road, cnr 8th Avenue, Suburbs, Bulawayo",
       "phone": "+263780864116",
       "whatsapp": "https://wa.me/263780864116",
+      "lat": -20.1510968,
+      "lng": 28.6041976,
       "image": "./assets/photos/the-bowery-cafe.jpg",
       "menu": [
         {
@@ -59825,6 +60003,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "54 Park Road, Bulawayo",
       "phone": "+263776423453",
+      "lat": -20.1634258,
+      "lng": 28.5953475,
       "image": "./assets/photos/garden-bistro.jpg",
       "menu": [
         {
@@ -59953,6 +60133,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "Twelfth Avenue, BulawayoNightclub, 19:00–05:00",
       "phone": "+263775751676",
+      "lat": -20.1685022,
+      "lng": 28.6068765,
       "image": "./assets/photos/cosmopolitan-vip-club-bulawayo.jpg",
       "menu": [],
       "notes": "Cosmopolitan VIP Club on Twelfth Avenue runs as a nightclub from 19:00 to 05:00, and reviewers talk about the music, décor and drinks rather than a kitchen."
@@ -59990,6 +60172,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 07:30–16:30; Sat–Sun Closed",
       "address": "6 Hull Road, Bulawayo",
+      "lat": -20.1705223,
+      "lng": 28.5788243,
       "image": "./assets/photos/ginge-s-takeaway.jpg",
       "badge": "BUDGET GEM",
       "menu": [
@@ -60259,6 +60443,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "Leopold Takawira Avenue, Bulawayo11:00–21:00",
       "phone": "+263772362518",
+      "lat": -20.1576349,
+      "lng": 28.6016842,
       "image": "./assets/photos/shangri-la-restaurant.jpg",
       "menu": [],
       "notes": "Shangri La on Leopold Takawira Avenue is a Chinese restaurant that reviewers say rewards ordering the right dishes."
@@ -60278,6 +60464,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 18:00–21:00; Sun Closed",
       "address": "Busters Sports Club (Combined Old Boys), 54 Fairbridge Way, Bulawayo",
       "phone": "+263785077187",
+      "lat": -20.185987,
+      "lng": 28.6078996,
       "image": "./assets/photos/the-kraal-pizza-grill.jpg",
       "menu": [],
       "notes": "The Kraal, run out of Busters Sports Club in Ilanda, is known for its pizza and grilled meat."
@@ -60296,6 +60484,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "Cnr 12th Avenue & Jason Moyo Street, Bulawayo",
       "phone": "+263789461108",
+      "lat": -20.1606247,
+      "lng": 28.5821577,
       "image": "./assets/photos/epic-restaurant.jpg",
       "menu": [
         {
@@ -60350,6 +60540,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "Josiah Tongogara Street, Bulawayo",
       "phone": "+263775546896",
+      "lat": -20.1591705,
+      "lng": 28.5877334,
       "image": "./assets/photos/dickies-restaurant.jpg",
       "menu": [],
       "notes": "Dickies, on Josiah Tongogara Street in Bulawayo, serves traditional Zimbabwean dishes without a printed menu: staff describe what's available that day."
@@ -60367,6 +60559,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "address": "Banff Lodge Hotel, 35 Banff Road, Hillside, BulawayoDinner 18:30–21:00",
       "phone": "+263292335176",
+      "lat": -20.1894611,
+      "lng": 28.6086559,
       "image": "./assets/photos/new-orleans-restaurant.jpg",
       "menu": [],
       "notes": "New Orleans sits in the grounds of Banff Lodge Hotel in Hillside, and pizza is the dish most reviewers name first."
@@ -60388,6 +60582,8 @@ window.MOTO_DINE_DATA = {
       "address": "10th Avenue, Bulawayo",
       "phone": "+263712400899",
       "whatsapp": "https://wa.me/263712400899",
+      "lat": -20.1589944,
+      "lng": 28.5884709,
       "image": "./assets/photos/the-roasted-bean.jpg",
       "menu": [
         {
@@ -61185,6 +61381,8 @@ window.MOTO_DINE_DATA = {
       "address": "Zonkizizwe Shopping Complex, Hillside Road, Bulawayo",
       "phone": "+263780992696",
       "whatsapp": "https://wa.me/263780992696",
+      "lat": -20.1767918,
+      "lng": 28.5904025,
       "image": "./assets/photos/king-s-kraal.jpg",
       "menu": [
         {
@@ -61373,6 +61571,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "address": "Shop 15c, Imbali Mall, 88 Robert Mugabe Way, Bulawayo",
       "phone": "+263780178538",
+      "lat": -20.1564486,
+      "lng": 28.5865686,
       "image": "./assets/photos/halisi-grill-takeaway-bulawayo.jpg",
       "menu": [
         {
@@ -61526,6 +61726,8 @@ window.MOTO_DINE_DATA = {
       "address": "Jacaranda Walk, Clark Road, Suburbs, Bulawayo09:00–16:00",
       "phone": "+263789823807",
       "whatsapp": "https://wa.me/263789823807",
+      "lat": -20.1640582,
+      "lng": 28.5993337,
       "image": "./assets/photos/zen-cafe.jpg",
       "menu": [
         {
@@ -61719,6 +61921,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "address": "120 Jason Moyo Street, Bulawayo",
       "phone": "+263780899729",
+      "lat": -20.1608552,
+      "lng": 28.5815095,
       "image": "./assets/photos/the-pantry.jpg",
       "menu": [],
       "notes": "The Pantry on Jason Moyo Street is known as much for its bakery counter as its menu."
@@ -61738,6 +61942,8 @@ window.MOTO_DINE_DATA = {
       "address": "34 Burns Drive, Malindela, Bulawayo",
       "phone": "+263774658376",
       "whatsapp": "https://wa.me/263774658376",
+      "lat": -20.1803007,
+      "lng": 28.600839,
       "image": "./assets/photos/verandah-cafe.jpg",
       "menu": [
         {
@@ -61788,6 +61994,8 @@ window.MOTO_DINE_DATA = {
       "address": "12 Lavinia Road, Bulawayo",
       "phone": "+263778692504",
       "whatsapp": "https://wa.me/263778692504",
+      "lat": -20.232133,
+      "lng": 28.6592692,
       "image": "./assets/photos/la-kreme-restaurant.jpg",
       "menu": [],
       "notes": "La Kreme in Bulawayo runs as an appointment dining experience, often a set multi-course dinner in a garden setting under the stars."
@@ -62266,6 +62474,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 11:00–20:00; Sat–Sun 11:00–21:00",
       "phone": "+263786323436",
+      "lat": -20.1990579,
+      "lng": 28.5954099,
       "image": "./assets/photos/hillside-walk.jpg",
       "menu": [
         {
@@ -62567,6 +62777,8 @@ window.MOTO_DINE_DATA = {
       "address": "White Star Farm, Whitestones Way, Bulawayo",
       "phone": "+263786838350",
       "whatsapp": "https://wa.me/263786838350",
+      "lat": -20.2121255,
+      "lng": 28.6098944,
       "image": "./assets/photos/simply-delicious.jpg",
       "menu": [
         {
@@ -63062,6 +63274,8 @@ window.MOTO_DINE_DATA = {
       "address": "101B/102 Robert Mugabe Way (between 10th & 11th Avenue), Bulawayo",
       "phone": "+263292267978",
       "whatsapp": "https://wa.me/263777244640",
+      "lat": -20.1590524,
+      "lng": 28.5863434,
       "image": "./assets/photos/ja-dijo-restaurant.jpg",
       "badge": "FULL MENU",
       "menu": [
@@ -63384,6 +63598,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:00–21:00",
       "address": "83 Cecil Avenue, Hillside, Bulawayo",
       "phone": "+263785218670",
+      "lat": -20.1958484,
+      "lng": 28.5925408,
       "image": "./assets/photos/active-sushi-hillside.jpg",
       "menu": [
         {
@@ -63759,6 +63975,8 @@ window.MOTO_DINE_DATA = {
       "address": "National Gallery, 75 Joshua Nkomo Street (cnr Leopold Takawira Avenue), Bulawayo",
       "phone": "+263778142838",
       "whatsapp": "https://wa.me/263778142838",
+      "lat": -20.1531934,
+      "lng": 28.5826299,
       "image": "./assets/photos/hideout-cafe.jpg",
       "badge": "FULL MENU",
       "menu": [
@@ -63933,6 +64151,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$",
       "address": "128 Robert Mugabe Way, between 13th & 14th Avenue, Bulawayo",
+      "lat": -20.1629607,
+      "lng": 28.5853821,
       "image": "./assets/photos/fresh-traditional-restaurant.jpg",
       "menu": [
         {
@@ -64130,6 +64350,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Wed 08:00–21:00; Thu 08:00–21:30; Fri–Sat 08:00–22:00; Sun 08:00–21:00",
       "address": "Robert Mugabe Way, between 5th & 6th Avenue, Bulawayo",
       "phone": "+263783499257",
+      "lat": -20.1524793,
+      "lng": 28.5882984,
       "image": "./assets/photos/urban-grill-restaurant-shisanyama-and-bar.jpg",
       "menu": [
         {
@@ -64180,6 +64402,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 10:00–18:00; Tue–Thu 07:30–18:00; Fri–Sat 07:30–19:00; Sun 10:00–19:00",
       "address": "Playville Planet, 142 George Silundika Street (between 14th & 15th Avenue), Bulawayo",
       "phone": "+263777633108",
+      "lat": -20.1648089,
+      "lng": 28.5830089,
       "image": "./assets/photos/playville-cafe.jpg",
       "menu": [
         {
@@ -64237,6 +64461,8 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 0,
       "priceLevel": "$$",
+      "lat": -20.1546267,
+      "lng": 28.5829644,
       "image": "./assets/photos/grand-acade-centre.jpg",
       "menu": [
         {
@@ -65175,6 +65401,8 @@ window.MOTO_DINE_DATA = {
       "address": "38 Ann Page Avenue, Bulawayo11:00–22:00",
       "phone": "+263775054275",
       "whatsapp": "https://wa.me/263775054275",
+      "lat": -20.1761517,
+      "lng": 28.6106334,
       "image": "./assets/photos/the-dragon-eats-pub-and-grill.jpg",
       "menu": [
         {
@@ -65268,6 +65496,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263832842279",
       "whatsapp": "https://wa.me/263714042865",
       "instagram": "https://www.instagram.com/the_lookout_cafe/",
+      "lat": -17.9291231,
+      "lng": 25.8466019,
       "image": "./assets/photos/the-lookout-cafe-wild-horizons.jpg",
       "badge": "ICONIC VIEW",
       "menu": [
@@ -65510,6 +65740,8 @@ window.MOTO_DINE_DATA = {
       "address": "Corner Livingstone Way & Adam Stander Drive, Victoria Falls",
       "phone": "+263832847326",
       "instagram": "https://www.instagram.com/the_three_monkeys_vic_falls/",
+      "lat": -17.9269905,
+      "lng": 25.8401718,
       "image": "./assets/photos/the-three-monkeys-restaurant-bar-victoria-falls.jpg",
       "menu": [
         {
@@ -65906,36 +66138,6 @@ window.MOTO_DINE_DATA = {
       "notes": "The Three Monkeys sits on the corner of Livingstone Way in central Victoria Falls, a lively pub restaurant with a kiddies play area and outdoor decking."
     },
     {
-      "id": "vf-three-monkeys",
-      "name": "The Three Monkeys Restaurant & Bar",
-      "city": "Victoria Falls",
-      "suburb": "Town Centre",
-      "cuisines": [
-        "Bar & Drinks",
-        "Pizza",
-        "Grill",
-        "Fish"
-      ],
-      "rating": 4.5,
-      "reviews": 2281,
-      "priceLevel": "$$",
-      "image": "./assets/dine-rooftop.jpg",
-      "badge": "FAVOURITE",
-      "menu": [
-        {
-          "section": "Steaks",
-          "item": "Rump Steak 400g / Fillet Steak 200g",
-          "price": null
-        },
-        {
-          "section": "Pizza",
-          "item": "Margherita / Quattro Formaggi",
-          "price": null
-        }
-      ],
-      "instagram": "https://www.instagram.com/the_three_monkeys_vic_falls/"
-    },
-    {
       "id": "vf-victoria-falls-hotel",
       "name": "The Victoria Falls Hotel",
       "city": "Victoria Falls",
@@ -65949,6 +66151,8 @@ window.MOTO_DINE_DATA = {
       "address": "1 Mallet Drive, Victoria Falls",
       "phone": "+263772132174",
       "instagram": "https://www.instagram.com/thevictoriafallshotel/",
+      "lat": -17.9308041,
+      "lng": 25.8423322,
       "image": "./assets/photos/the-victoria-falls-hotel.jpg",
       "menu": [
         {
@@ -66064,6 +66268,8 @@ window.MOTO_DINE_DATA = {
       "address": "Victoria Falls Safari Lodge estate, 471 Squire Cummings Road, Victoria Falls",
       "phone": "+263832843232",
       "instagram": "https://www.instagram.com/thebomadinneranddrumshow/",
+      "lat": -17.921005,
+      "lng": 25.819432,
       "image": "./assets/photos/the-boma-dinner-drum-show.jpg",
       "badge": "EXPERIENCE",
       "menu": [
@@ -66116,6 +66322,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263832844737",
       "whatsapp": "https://wa.me/263788097346",
       "instagram": "https://www.instagram.com/ilalalodgevicfalls/",
+      "lat": -17.9261904,
+      "lng": 25.841559,
       "image": "./assets/photos/ilala-lodge-hotel.jpg",
       "menu": [
         {
@@ -66327,33 +66535,6 @@ window.MOTO_DINE_DATA = {
       "notes": "Ilala Lodge's restaurant sits on the edge of the Victoria Falls National Park, and reviewers regularly describe animals wandering past the tables while they eat."
     },
     {
-      "id": "vf-ilala-lodge",
-      "name": "Ilala Lodge Hotel (The Cassia)",
-      "city": "Victoria Falls",
-      "suburb": "Town Centre",
-      "cuisines": [
-        "Fish",
-        "Upscale"
-      ],
-      "rating": 4.6,
-      "reviews": 998,
-      "priceLevel": "$$$",
-      "image": "./assets/dine-courtyard.jpg",
-      "menu": [
-        {
-          "section": "Mains",
-          "item": "Haddock & Hake Ravioli",
-          "price": null
-        },
-        {
-          "section": "Mains",
-          "item": "Tempura Battered Hake",
-          "price": null
-        }
-      ],
-      "instagram": "https://www.instagram.com/ilalalodgevicfalls/"
-    },
-    {
       "id": "vf-safari-club",
       "name": "Victoria Falls Safari Club",
       "city": "Victoria Falls",
@@ -66367,6 +66548,8 @@ window.MOTO_DINE_DATA = {
       "address": "471 Squire Cummings Road, Victoria Falls",
       "phone": "+263832843202",
       "instagram": "https://www.instagram.com/victoriafallssafariclub/",
+      "lat": -17.9185609,
+      "lng": 25.8188259,
       "image": "./assets/photos/victoria-falls-safari-club.jpg",
       "menu": [],
       "notes": "Victoria Falls Safari Club's restaurant and lounge overlook a watering hole that draws wildlife into view during meals, and reviewers treat dinner as part of the show."
@@ -66387,6 +66570,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263789451323",
       "whatsapp": "https://wa.me/263789451323",
       "instagram": "https://www.instagram.com/bainesrestaurant/",
+      "lat": -17.9212171,
+      "lng": 25.8471445,
       "image": "./assets/photos/baines-restaurant.jpg",
       "badge": "TOP RATED",
       "menu": [
@@ -66653,6 +66838,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263717734933",
       "whatsapp": "https://wa.me/263717734933",
       "instagram": "https://www.instagram.com/batonkaguestlodge/",
+      "lat": -17.929449,
+      "lng": 25.8279643,
       "image": "./assets/photos/batonka-guest-lodge.jpg",
       "menu": [
         {
@@ -66717,6 +66904,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "553 Mopane Street, Victoria Falls",
       "phone": "+263775298598",
+      "lat": -17.9264715,
+      "lng": 25.8250911,
       "image": "./assets/photos/shongwe-lookout.jpg",
       "menu": [
         {
@@ -66874,6 +67063,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 367,
       "priceLevel": "$$",
       "phone": "+2638677196873",
+      "lat": -17.9013309,
+      "lng": 25.8264198,
       "image": "./assets/photos/palm-river-hotel.jpg",
       "menu": [
         {
@@ -66968,6 +67159,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Lunch 12:30–14:30 · Dinner 18:30–22:00",
       "address": "Chinotimba Township, Victoria FallsLunch 12:30–14:30; dinner 18:30–22:00 (bookings essential)",
       "phone": "+263787248820",
+      "lat": -17.9357617,
+      "lng": 25.8284681,
       "image": "./assets/photos/dusty-road-township-experience.jpg",
       "menu": [
         {
@@ -66998,6 +67191,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 10:00–22:00, including holidays",
       "address": "Landela Complex, Livingstone Way, Victoria Falls",
       "phone": "+263780973353",
+      "lat": -17.928174,
+      "lng": 25.8393858,
       "image": "./assets/photos/zulu-bistro-bar.jpg",
       "menu": [
         {
@@ -67152,6 +67347,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily breakfast 06:45–10:00, lunch 12:30–14:00, dinner 19:00–22:00 (bookings essential)",
       "address": "Victoria Falls Safari Lodge, 471 Squire Cummings Road, Victoria Falls",
       "phone": "+263832843211",
+      "lat": -17.9171657,
+      "lng": 25.8190517,
       "image": "./assets/photos/makuwa-kuwa-restaurant.jpg",
       "menu": [
         {
@@ -67264,6 +67461,8 @@ window.MOTO_DINE_DATA = {
       "address": "Shop 1 Centre, corner of Livingstone Way and Parkway Drive, Victoria Falls",
       "phone": "+263775169065",
       "whatsapp": "https://wa.me/263775169065",
+      "lat": -17.9281883,
+      "lng": 25.8380775,
       "image": "./assets/photos/marula-cafe.jpg",
       "menu": [
         {
@@ -68119,6 +68318,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "Rest Camp, Parkway Drive, Victoria Falls",
       "phone": "+263779630691",
+      "lat": -17.9246163,
+      "lng": 25.8383851,
       "image": "./assets/photos/restos-bar-grill.jpg",
       "menu": [
         {
@@ -68228,6 +68429,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:30–21:30",
       "address": "1392 Park Way Drive, Victoria Falls",
       "phone": "+263832841130",
+      "lat": -17.9003652,
+      "lng": 25.8204573,
       "image": "./assets/photos/zambezi-house.jpg",
       "menu": [],
       "notes": "Zambezi House sits on the riverbank on Park Way Drive, and the wildlife on the lawn gets mentioned as often as the food."
@@ -68248,6 +68451,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 12:00 until late",
       "address": "270 Adam Stander Drive, Victoria Falls",
       "phone": "+263778114695",
+      "lat": -17.9258983,
+      "lng": 25.8404972,
       "image": "./assets/photos/the-smokehouse-at-river-brewery-victoria-falls.jpg",
       "menu": [
         {
@@ -69358,6 +69563,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 07:00–20:30",
       "address": "659 Manyika Road, corner Manyika and Reynard Road, Victoria Falls",
       "phone": "+263777788580",
+      "lat": -17.9262231,
+      "lng": 25.8198987,
       "image": "./assets/photos/the-social-kitchen-victoria-falls.jpg",
       "menu": [
         {
@@ -69528,6 +69735,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 06:00–18:00",
       "address": "Visitors Centre, Livingstone Way, Victoria Falls",
       "phone": "+263775169065",
+      "lat": -17.9249368,
+      "lng": 25.8475722,
       "image": "./assets/photos/the-rainforest-cafe.jpg",
       "menu": [
         {
@@ -70229,6 +70438,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 10:00–23:00",
       "address": "EL 11 Landela Complex, Victoria Falls",
       "phone": "+263772323025",
+      "lat": -17.9283352,
+      "lng": 25.8397536,
       "image": "./assets/photos/goat-at-mama-africa-restaurant-victoria-falls.jpg",
       "menu": [
         {
@@ -70378,6 +70589,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 07:00–21:00",
       "address": "310 Parkway Drive, Victoria Falls",
       "phone": "+263775596100",
+      "lat": -17.9263391,
+      "lng": 25.837126,
       "image": "./assets/photos/la-piazza-victoria-falls.jpg",
       "menu": [],
       "notes": "La Piazza on Parkway Drive combines a restaurant, sushi kitchen and butcher's shop under one open-air roof, and reviewers treat it as their go-to for repeat visits."
@@ -70397,6 +70610,8 @@ window.MOTO_DINE_DATA = {
       "address": "Ilala Lodge Hotel, 411 Livingstone Way, Victoria Falls",
       "phone": "+263832844737",
       "whatsapp": "https://wa.me/263788097346",
+      "lat": -17.9263867,
+      "lng": 25.8417082,
       "image": "./assets/photos/the-cassia-restaurant.jpg",
       "menu": [
         {
@@ -70620,6 +70835,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "Shop 10 Sopers Arcade, Parkway Drive, Victoria Falls",
       "phone": "+263832842475",
+      "lat": -17.9272411,
+      "lng": 25.8375271,
       "image": "./assets/photos/pure-africa.jpg",
       "menu": [
         {
@@ -70659,6 +70876,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily breakfast 06:30–10:00; buffet dinner 19:00–22:00 with dance show",
       "address": "The Victoria Falls Hotel, 1 Mallet Drive, Victoria Falls",
       "phone": "+263772132174",
+      "lat": -17.9309529,
+      "lng": 25.8423857,
       "image": "./assets/photos/jungle-junction-restaurant.jpg",
       "menu": [],
       "notes": "Jungle Junction is the buffet restaurant at the Victoria Falls Hotel, and dinner comes with game meats and a dance show."
@@ -70677,6 +70896,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:00–22:00",
       "address": "Opposite National Railways of Zimbabwe, Victoria Falls",
+      "lat": -17.9292912,
+      "lng": 25.8401665,
       "image": "./assets/photos/comfort-pub-and-grill.jpg",
       "menu": [],
       "notes": "Comfort Pub and Grill, opposite the railway station in Victoria Falls, is a locals' spot rather than a tourist one."
@@ -70695,6 +70916,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:00–22:00",
       "address": "66 Courtney Crescent, Victoria Falls",
       "phone": "+263779531490",
+      "lat": -17.9262687,
+      "lng": 25.8310307,
       "image": "./assets/photos/nyota-zimbabwean-cuisine.jpg",
       "menu": [],
       "notes": "Nyota is a family-run backyard restaurant in Victoria Falls that serves a home-cooked buffet rather than a printed menu."
@@ -70712,6 +70935,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu Closed; Fri–Sun 12:00–22:00",
       "phone": "+263777998038",
+      "lat": -17.9940703,
+      "lng": 25.8344072,
       "image": "./assets/photos/mosi-grill.jpg",
       "menu": [
         {
@@ -70878,6 +71103,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:00–21:00",
       "address": "N1 Hotel, 738 Adam Stander Drive, Victoria Falls",
       "phone": "+263781811201",
+      "lat": -17.9259018,
+      "lng": 25.8400784,
       "image": "./assets/photos/active-sushi-victoria-falls.jpg",
       "menu": [
         {
@@ -71478,6 +71705,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon 00:00–06:00, 08:30–20:00; Tue–Sat 08:30–20:00; Sun 09:30–00:00",
       "address": "1 Mosi-oa-Tunya Way, Railway Reserve (next to the Rainforest car park), Victoria Falls",
       "phone": "+263715802986",
+      "lat": -17.9254096,
+      "lng": 25.8470817,
       "image": "./assets/photos/malonga-cafe.jpg",
       "menu": [
         {
@@ -71872,6 +72101,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily breakfast 07:30–11:00, lunch 12:00–14:30, dinner 18:00–22:30",
       "address": "Anantara Stanley & Livingstone, Old Ursula Road, Victoria Falls",
       "phone": "+2638677000457",
+      "lat": -17.9996864,
+      "lng": 25.8099036,
       "image": "./assets/photos/1871-restaurant-at-anantara-stanley-livingstone.jpg",
       "menu": [],
       "notes": "1871 at Anantara Stanley & Livingstone sits beside a watering hole, and dining while giraffes, impalas or elephants come to drink is what reviewers describe first."
@@ -71889,6 +72120,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 33,
       "priceLevel": "$$",
       "address": "416 Adam Stander Dr",
+      "lat": -17.9249101,
+      "lng": 25.8400086,
       "image": "./assets/photos/haochi-chinese-bistro.jpg",
       "menu": [
         {
@@ -72120,6 +72353,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–20:00",
       "address": "306 Park Way, Victoria Falls",
+      "lat": -17.9271187,
+      "lng": 25.837598,
       "image": "./assets/photos/the-little-monkey-takeaway.jpg",
       "menu": [
         {
@@ -72307,6 +72542,8 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 23,
       "priceLevel": "$$",
+      "lat": -17.9170116,
+      "lng": 25.819153,
       "image": "./assets/photos/buffalo-cafe.jpg",
       "menu": [
         {
@@ -73011,6 +73248,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily; beverages 10:00–22:00, all-day menu 11:00–22:00, high tea 15:00–17:00 (non-residents pre-book)",
       "address": "The Victoria Falls Hotel, 1 Mallet Drive, Victoria Falls",
       "phone": "+263772132174",
+      "lat": -17.9306459,
+      "lng": 25.8422349,
       "image": "./assets/photos/stanley-s-terrace.jpg",
       "menu": [
         {
@@ -73405,6 +73644,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:00–20:30",
       "address": "N1 Hotel, 266 Adam Stander Drive, Victoria Falls",
       "phone": "+263779014895",
+      "lat": -17.925437,
+      "lng": 25.8401153,
       "image": "./assets/photos/masala-mosi-restaurant.jpg",
       "menu": [
         {
@@ -73842,6 +74083,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$$",
       "address": "283 Holland Road Shop No",
+      "lat": -17.9333295,
+      "lng": 25.8374311,
       "image": "./assets/photos/bajayi-banzala.jpg",
       "menu": [
         {
@@ -74146,6 +74389,8 @@ window.MOTO_DINE_DATA = {
       "address": "Bvumba Road, Bvumba (approx. 30 km from Mutare)",
       "phone": "+263772100790",
       "instagram": "https://www.instagram.com/leopardrock/",
+      "lat": -19.1322183,
+      "lng": 32.7827266,
       "image": "./assets/photos/leopard-rock-hotel.jpg",
       "badge": "BVUMBA ICON",
       "menu": [],
@@ -74510,6 +74755,8 @@ window.MOTO_DINE_DATA = {
       "whatsapp": "https://wa.me/263772119447",
       "instagram": "https://www.instagram.com/musanganolodge/",
       "tiktok": "https://www.tiktok.com/@musanganolodge",
+      "lat": -18.9428698,
+      "lng": 32.4444015,
       "image": "./assets/photos/musangano-lodge.jpg",
       "badge": "TOP RATED",
       "menu": [
@@ -75131,6 +75378,8 @@ window.MOTO_DINE_DATA = {
       "address": "Bvumba Road, Bvumba, Mutare",
       "phone": "+263712349356",
       "instagram": "https://www.instagram.com/tonyscoffeeshop/",
+      "lat": -19.1083887,
+      "lng": 32.7423825,
       "image": "./assets/photos/tony-s-coffee-shop.jpg",
       "badge": "4.8★ BVUMBA",
       "menu": [
@@ -75586,6 +75835,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 07:00–22:00",
       "address": "66 Second Street, Mutare",
       "phone": "+263771990994",
+      "lat": -18.9718154,
+      "lng": 32.6703159,
       "image": "./assets/photos/mimach-restaurant.jpg",
       "menu": [],
       "notes": "Mimach on Second Street in Mutare has built its name on one item: the shawarma wrap."
@@ -75607,6 +75858,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 09:00–22:30",
       "address": "5 Hosgood Avenue, Mutare",
       "phone": "+263781080147",
+      "lat": -18.9756271,
+      "lng": 32.6607013,
       "image": "./assets/photos/portuguese-club.jpg",
       "menu": [
         {
@@ -75801,6 +76054,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–20:00",
       "address": "2MHC+P5C, Target Area, Mutare",
       "phone": "+263778189258",
+      "lat": -18.9706784,
+      "lng": 32.670386,
       "image": "./assets/photos/kwafatso-kusadza.jpg",
       "menu": [],
       "notes": "KwaFatso kusadza in Mutare's CBD serves traditional Zimbabwean meals from a shaded outdoor eating area."
@@ -75817,6 +76072,8 @@ window.MOTO_DINE_DATA = {
       "reviews": 172,
       "priceLevel": "$$",
       "address": "122 Jason Moyo Drive, Mutare",
+      "lat": -18.9569173,
+      "lng": 32.671663,
       "image": "./assets/photos/hillside-sports-club.jpg",
       "menu": [
         {
@@ -75906,6 +76163,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 08:00–23:00; Sun 09:00–20:00",
       "address": "97 Fourth Street, Mutare",
       "phone": "+263774200572",
+      "lat": -18.9716252,
+      "lng": 32.6740637,
       "image": "./assets/photos/franco-foods.jpg",
       "menu": [
         {
@@ -76001,6 +76260,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 08:00–17:00, Sun closed",
       "address": "29 First Street, Mutare",
       "phone": "+263782895200",
+      "lat": -18.9758352,
+      "lng": 32.6666664,
       "image": "./assets/photos/zimbo-s-cafe.jpg",
       "menu": [
         {
@@ -76167,6 +76428,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 10:00–22:00",
       "address": "10 Taylor Ave",
       "phone": "+263771624348",
+      "lat": -18.9612394,
+      "lng": 32.6857263,
       "image": "./assets/photos/cafe-alana-very-classic-dishes-keep-it-up.jpg",
       "menu": [
         {
@@ -76327,6 +76590,8 @@ window.MOTO_DINE_DATA = {
       "address": "62 Fourth Street, Mutare",
       "phone": "+263772682771",
       "whatsapp": "https://wa.me/263716548508",
+      "lat": -18.9748535,
+      "lng": 32.6727528,
       "image": "./assets/photos/mi-casa.jpg",
       "menu": [],
       "notes": "Mi Casa on Fourth Street serves traditional Zimbabwean dishes, and sadza is what regulars mention most."
@@ -76345,6 +76610,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 11:00–20:00",
       "address": "17 Edward Road, Florida, Mutare",
       "phone": "+263774883663",
+      "lat": -18.9756271,
+      "lng": 32.6607013,
       "image": "./assets/photos/the-departure-lounge.jpg",
       "menu": [],
       "notes": "The Departure Lounge is a garden restaurant in Mutare's Florida suburb, and portion size is the running theme in its reviews."
@@ -76363,6 +76630,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Fri 09:00–20:00, Sat 09:30–21:30, Sun 12:30–20:00",
       "address": "8 Aerodrome Road, cnr Umsasa Street, Mutare",
       "phone": "+263784200450",
+      "lat": -18.9700934,
+      "lng": 32.6666263,
       "image": "./assets/photos/bolima-family-restaurant.jpg",
       "menu": [],
       "notes": "Bolima Family Restaurant in Mutare's Utopia suburb has built a following on its prawns and its atmosphere."
@@ -76381,6 +76650,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "103 Herbert Chitepo Street, Mutare",
       "phone": "+263202066101",
+      "lat": -18.9627951,
+      "lng": 32.6771821,
       "image": "./assets/photos/skyview-city-restaurant.jpg",
       "menu": [
         {
@@ -76704,6 +76975,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "mon Mazorodze Road, MutareMon–Sat 08:00–21:00, Sun 09:00–19:00",
       "address": "Telephone Exchange, Si",
+      "lat": -18.9729938,
+      "lng": 32.6645088,
       "image": "./assets/photos/cavery-restaurant-mutare.jpg",
       "menu": [],
       "notes": "Cavery Restaurant, tucked next to the Telephone Exchange on Simon Mazorodze Road in Mutare, is known for braai and traditional Zimbabwean plates rather than atmosphere."
@@ -76722,6 +76995,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "149 Third Street, Mutare",
       "phone": "+263773233609",
+      "lat": -18.9743138,
+      "lng": 32.6717993,
       "image": "./assets/photos/the-dock-restaurant.jpg",
       "menu": [
         {
@@ -77117,6 +77392,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263789241861",
       "whatsapp": "https://wa.me/263773041697",
       "instagram": "https://www.instagram.com/hivu_.bistro/",
+      "lat": -18.9569625,
+      "lng": 32.6732344,
       "image": "./assets/photos/hivu-bistro.jpg",
       "menu": [
         {
@@ -77307,6 +77584,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "Vintcent Avenue, Darlington, Mutare",
       "phone": "+263776507121",
+      "lat": -18.9786766,
+      "lng": 32.6795542,
       "image": "./assets/photos/kapoto-restaurant-mutare.jpg",
       "menu": [
         {
@@ -77456,6 +77735,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 08:00–22:00",
       "address": "11 Laurenceville Road, Bvumba, Mutare",
       "phone": "+263717662166",
+      "lat": -19.0571788,
+      "lng": 32.7259755,
       "image": "./assets/photos/pamujinga.jpg",
       "menu": [
         {
@@ -77620,6 +77901,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "address": "111 Second St",
       "phone": "+263783488644",
+      "lat": -18.9664039,
+      "lng": 32.6732158,
       "image": "./assets/photos/annalie-s-cafe-restaurant.jpg",
       "menu": [
         {
@@ -77942,6 +78225,8 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 35,
       "priceLevel": "$$",
+      "lat": -18.9747338,
+      "lng": 32.6686657,
       "image": "./assets/photos/nandi-s-burger-bar.jpg",
       "menu": [
         {
@@ -78241,6 +78526,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 09:00–20:00, Sat–Sun 09:00–18:30",
       "address": "73 Second Street, Mutare",
+      "lat": -18.9708696,
+      "lng": 32.6703133,
       "image": "./assets/photos/fatso-food.jpg",
       "menu": [
         {
@@ -78341,6 +78628,8 @@ window.MOTO_DINE_DATA = {
       "address": "16 Jeffreys Road, Morningside, Mutare",
       "phone": "+263773059051",
       "instagram": "https://www.instagram.com/westwood_cafe_zim/",
+      "lat": -18.9622614,
+      "lng": 32.6871562,
       "image": "./assets/photos/westwood-cafe.jpg",
       "menu": [
         {
@@ -78629,6 +78918,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "A3 (Harare road), near Christmas Pass, Mutare09:00–16:00",
       "phone": "+263771315613",
+      "lat": -18.9428185,
+      "lng": 32.6312758,
       "image": "./assets/photos/sabi-star.jpg",
       "menu": [
         {
@@ -78780,6 +79071,8 @@ window.MOTO_DINE_DATA = {
       "address": "69–71 First Street, Mutare (behind Victory House, near Zuva)",
       "phone": "+263788356060",
       "whatsapp": "https://wa.me/263788356060",
+      "lat": -18.9712239,
+      "lng": 32.6696754,
       "image": "./assets/photos/bistro-grill-n-wash.jpg",
       "menu": [
         {
@@ -78901,6 +79194,8 @@ window.MOTO_DINE_DATA = {
       "address": "Portuguese Recreational Club, 5 Hosgood Avenue, Mutare",
       "phone": "+263788584173",
       "whatsapp": "https://wa.me/263788584173",
+      "lat": -18.9756271,
+      "lng": 32.6607013,
       "image": "./assets/photos/asian-basket-mutare.jpg",
       "menu": [
         {
@@ -79858,6 +80153,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "address": "93 Herbert Chitepo Street, Mutare",
       "phone": "+263777816346",
+      "lat": -18.9734296,
+      "lng": 32.6701051,
       "image": "./assets/photos/halal-house.jpg",
       "menu": [
         {
@@ -80214,6 +80511,8 @@ window.MOTO_DINE_DATA = {
       "address": "79 Second Street, Mutare (behind Uptown Car Sale)",
       "phone": "+263771666667",
       "tiktok": "https://www.tiktok.com/@drive.dine.restau",
+      "lat": -18.9709067,
+      "lng": 32.6703846,
       "image": "./assets/photos/drive-and-dine-restaurant-and-grills.jpg",
       "menu": [
         {
@@ -80280,6 +80579,8 @@ window.MOTO_DINE_DATA = {
       "address": "Stand 61, Seventh Street, Gweru",
       "phone": "+263712335626",
       "instagram": "https://www.instagram.com/_nandoszw/",
+      "lat": -19.456965,
+      "lng": 29.8148251,
       "image": "./assets/photos/nando-s-gweru.jpg",
       "menu": [
         {
@@ -80621,6 +80922,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263542231761",
       "whatsapp": "https://wa.me/263776073652",
       "instagram": "https://www.instagram.com/thevillagelodgesgweru/",
+      "lat": -19.4147643,
+      "lng": 29.8316133,
       "image": "./assets/photos/the-village-lodge.jpg",
       "menu": [],
       "notes": "The Village Lodge outside Gweru pairs a hotel and conference centre with a restaurant known locally for its Chinese menu."
@@ -80641,6 +80944,8 @@ window.MOTO_DINE_DATA = {
       "address": "100 Carodine Road, Daylesford, Gweru (Gweru–Shurugwi road)",
       "phone": "+263782575571",
       "whatsapp": "https://wa.me/263780072810",
+      "lat": -19.481143,
+      "lng": 29.85039,
       "image": "./assets/photos/the-suburban-village.jpg",
       "menu": [
         {
@@ -80796,6 +81101,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263779345299",
       "whatsapp": "https://wa.me/263779345299",
       "instagram": "https://www.instagram.com/bradley_gardens_lodge/",
+      "lat": -19.4670196,
+      "lng": 29.848618,
       "image": "./assets/photos/bradley-gardens-lodge.jpg",
       "menu": [],
       "notes": "Bradley Gardens Lodge in Gweru gets consistent praise for its garden setting and staff, with reviewers naming individual team members."
@@ -80816,6 +81123,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 9am–11pm, Sun 9am–10pm",
       "address": "8452 Megawatt Complex, Bulawayo Road, Gweru",
       "phone": "+263779749184",
+      "lat": -19.4671327,
+      "lng": 29.8093978,
       "image": "./assets/photos/lesvigo-cafe-and-grill-gweru.jpg",
       "menu": [
         {
@@ -80997,21 +81306,6 @@ window.MOTO_DINE_DATA = {
       "notes": "LesVigo Cafe and Grill in Gweru's Megawatt Complex draws reviewers looking for a quiet spot for dates, birthdays and parties."
     },
     {
-      "id": "gwe-lesvigo",
-      "name": "LesVigo Cafe and Grill",
-      "city": "Gweru",
-      "suburb": "Megawatt Complex",
-      "cuisines": [
-        "Grill",
-        "Cafe & Coffee"
-      ],
-      "rating": 4,
-      "reviews": 136,
-      "priceLevel": "$",
-      "image": "./assets/dine-cafe.jpg",
-      "menu": []
-    },
-    {
       "id": "gwe-black-pearl",
       "name": "The Black Pearl Cafe' Zw",
       "city": "Gweru",
@@ -81025,6 +81319,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 10am–12am",
       "address": "85 Ninth St, Gweru",
       "phone": "+263772730212",
+      "lat": -19.4584597,
+      "lng": 29.8116294,
       "image": "./assets/photos/the-black-pearl-cafe-zw.jpg",
       "menu": [],
       "notes": "The Black Pearl Cafe in Gweru works more as a nightlife spot than a daytime cafe, with jazz on Thursdays and a resident DJ for parties."
@@ -81044,6 +81340,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Thu 9am–6pm, Fri–Sat 10am–8pm, Sun 12pm–5:30pm",
       "address": "Coventry Rd, Gweru",
       "phone": "+263782412190",
+      "lat": -19.44637,
+      "lng": 29.8090518,
       "image": "./assets/photos/coffee-hub.jpg",
       "menu": [
         {
@@ -81300,6 +81598,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 8:30am–9pm, Sun 9am–9:30pm",
       "address": "Corner J. Tongogara Ave & Seventh St, Gweru",
       "phone": "+263781561598",
+      "lat": -19.4549014,
+      "lng": 29.8109066,
       "image": "./assets/photos/milan-restaurant.jpg",
       "menu": [
         {
@@ -82700,6 +83000,8 @@ window.MOTO_DINE_DATA = {
       "address": "11 Bradley Plots, Gweru (at Bradley Gardens Lodge)",
       "phone": "+263779345299",
       "whatsapp": "https://wa.me/263779345299",
+      "lat": -19.466475,
+      "lng": 29.848565,
       "image": "./assets/photos/the-bradley-experience.jpg",
       "badge": "4.7★",
       "menu": [
@@ -82930,6 +83232,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 9am–6pm, Sun 12pm–6pm",
       "address": "791 Corner Fifth Street & Jason Moyo Ave, Gweru",
       "phone": "+263783270871",
+      "lat": -19.4561495,
+      "lng": 29.8232732,
       "image": "./assets/photos/garden-city-restaurant.jpg",
       "menu": [],
       "notes": "Garden City Restaurant on the corner of Fifth Street and Jason Moyo Avenue in Gweru draws diners for sadza and grilled bones in a relaxed, garden-style setting."
@@ -82949,6 +83253,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 8am–5pm",
       "address": "73 Kopje Rd",
       "phone": "+263713444111",
+      "lat": -19.4661382,
+      "lng": 29.8169556,
       "image": "./assets/photos/the-pallet-garden-cafe.jpg",
       "menu": [
         {
@@ -83159,6 +83465,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 8am–6pm",
       "address": "19 Coventry Rd, Gweru",
       "phone": "+263779061813",
+      "lat": -19.4469101,
+      "lng": 29.8099299,
       "image": "./assets/photos/nomilo-s-cafe.jpg",
       "menu": [
         {
@@ -83303,6 +83611,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 9am–9pm",
       "address": "1929 Bristol Rd, Gweru",
+      "lat": -19.4540709,
+      "lng": 29.8034086,
       "image": "./assets/photos/china-town-restaurant.jpg",
       "menu": [
         {
@@ -83472,6 +83782,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 10am–10pm",
       "address": "11 Eden Street, off Kopje Rd, Gweru",
       "phone": "+263782737509",
+      "lat": -19.4622071,
+      "lng": 29.8247802,
       "image": "./assets/photos/the-monalisa-family-restaurant.jpg",
       "menu": [],
       "notes": "The Monalisa Family Restaurant in Gweru's Kopje suburb opened as a family-friendly spot for weekend and midweek meals."
@@ -83490,6 +83802,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 09:00–20:00",
       "address": "51 Seventh St",
       "phone": "+263777033608",
+      "lat": -19.4573091,
+      "lng": 29.8158766,
       "image": "./assets/photos/cafe-sungano.jpg",
       "menu": [],
       "notes": "Café Sungano on Seventh Street in Gweru is a small neighbourhood spot that regulars have folded into their daily routine."
@@ -83510,6 +83824,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263392255921",
       "whatsapp": "https://wa.me/263779556956",
       "instagram": "https://www.instagram.com/palmview_guest_lodge_masvingo/",
+      "lat": -20.0452848,
+      "lng": 30.8113259,
       "image": "./assets/photos/palmview-guest-lodge.jpg",
       "menu": [],
       "notes": "Palmview Guest Lodge in Masvingo draws reviewers back for the staff as much as the rooms."
@@ -83531,6 +83847,8 @@ window.MOTO_DINE_DATA = {
       "phone": "+263772444585",
       "instagram": "https://www.instagram.com/san_siro_masvingo23/",
       "tiktok": "https://www.tiktok.com/@san_siro_masvingo_039",
+      "lat": -20.1054742,
+      "lng": 30.8116629,
       "image": "./assets/photos/san-siro-sports-bar-and-grill.jpg",
       "menu": [],
       "notes": "San Siro Sports Bar & Grill opened in Hillside Extension in December 2024 and has become a busy Masvingo nightlife spot."
@@ -83550,6 +83868,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Fri 8am–4pm, Sat 8am–2pm, Sun closed",
       "address": "48 Robertson St, Masvingo",
       "phone": "+263773272473",
+      "lat": -20.0696969,
+      "lng": 30.8319317,
       "image": "./assets/photos/moira-jane-s-blue-bird-cafe.jpg",
       "badge": "FAVOURITE",
       "menu": [
@@ -83796,6 +84116,8 @@ window.MOTO_DINE_DATA = {
       "address": "6834 Industrial Rd, Masvingo",
       "phone": "+263778915114",
       "instagram": "https://www.instagram.com/reflections_masvingo/",
+      "lat": -20.0603443,
+      "lng": 30.8180694,
       "image": "./assets/photos/reflections-restaurant.jpg",
       "menu": [],
       "notes": "Reflections is an upmarket restaurant on Industrial Road in Masvingo serving traditional Zimbabwean dishes alongside cocktails."
@@ -83815,6 +84137,8 @@ window.MOTO_DINE_DATA = {
       "address": "4290E Gerald Heasman Road, Westview Industrial, Masvingo",
       "phone": "+263774539161",
       "whatsapp": "https://wa.me/263774539161",
+      "lat": -20.0604342,
+      "lng": 30.8069193,
       "image": "./assets/photos/the-ivory-cafe.jpg",
       "menu": [
         {
@@ -84145,6 +84469,8 @@ window.MOTO_DINE_DATA = {
       "hours": "mon Mazorodze Ave), MasvingoDaily 6am–10pm",
       "address": "2 Shuvai Mahofa St (cnr Si",
       "phone": "+263772979815",
+      "lat": -20.0739932,
+      "lng": 30.8287515,
       "image": "./assets/photos/kream-koffee-zimbabwe.jpg",
       "menu": [
         {
@@ -84595,6 +84921,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 8am–7pm",
       "address": "18120 Unity Road, Industrial Site, Masvingo",
       "phone": "+263777918036",
+      "lat": -20.0600437,
+      "lng": 30.8155435,
       "image": "./assets/photos/the-village-zw.jpg",
       "menu": [
         {
@@ -84684,6 +85012,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Thu 08:30–19:00; Fri–Sat 08:30–21:00; Sun 08:30–21:30",
       "address": "2418 Lot 2 Clipsham Views, next to Redan City, Masvingo",
       "phone": "+263779682946",
+      "lat": -20.1115623,
+      "lng": 30.8212407,
       "image": "./assets/photos/krunch-steakhouse.jpg",
       "menu": [
         {
@@ -84718,6 +85048,8 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 10am–12am, Sat–Sun 10am–2am",
       "address": "Clipsham Views, behind Puma service station (Wimpy), Masvingo",
+      "lat": -20.1112502,
+      "lng": 30.8195867,
       "image": "./assets/photos/pagomo-pub-grill.jpg",
       "menu": [],
       "notes": "Pagomo Pub & Grill operates behind the Puma service station in Masvingo's Clipsham Views, and reviewers treat it as the neighbourhood's grill and pool hall of choice."
@@ -84737,6 +85069,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Daily 8am–8pm",
       "address": "Stand 1059, Bradburn Street, Masvingo",
       "phone": "+263776034154",
+      "lat": -20.0672059,
+      "lng": 30.8309181,
       "image": "./assets/photos/granez-african-cuisines-restaurant.jpg",
       "menu": [
         {
@@ -84957,6 +85291,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Wed 08:00–21:00; Thu–Sat 08:00–22:00; Sun 08:00–21:00",
       "address": "23 Robertson St",
       "phone": "+263779755739",
+      "lat": -20.072341,
+      "lng": 30.8304218,
       "image": "./assets/photos/suneast-sports-bar-restaurant.jpg",
       "menu": [
         {
@@ -85302,6 +85638,8 @@ window.MOTO_DINE_DATA = {
       "hours": "Mon–Sat 08:00–21:00; Sun 09:00–21:00",
       "address": "2436 Clipsham Views, Masvingo",
       "phone": "+263787836610",
+      "lat": -20.1135897,
+      "lng": 30.8194636,
       "image": "./assets/photos/big-mundus-restaurant.jpg",
       "menu": [
         {
