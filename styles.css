@@ -579,6 +579,134 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   color: var(--accent);
 }
 
+.menu-search-row {
+  border-bottom: 1px solid var(--rule-soft);
+  padding: 6px 10px;
+  background: var(--bg-surface);
+}
+
+.menu-search-input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-size: 0.82rem;
+  color: var(--ink);
+  padding: 4px 2px;
+}
+
+.menu-sec-rail {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 8px 10px;
+  background: var(--bg-paper);
+  border-bottom: 1px solid var(--rule-soft);
+  scrollbar-width: none;
+}
+
+.menu-sec-rail::-webkit-scrollbar { display: none; }
+
+.menu-sec-pill {
+  flex: 0 0 auto;
+  padding: 5px 9px;
+  border: 1px solid var(--rule-soft);
+  background: var(--bg-surface);
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.menu-sec-pill.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FAF8F4;
+}
+
+.action-strip {
+  display: flex;
+  border: 1px solid var(--rule);
+  background: var(--bg-surface);
+}
+
+.action-strip a,
+.action-strip span.is-disabled {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  padding: 9px 4px;
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  border-right: 1px solid var(--rule-soft);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.action-strip a:last-child,
+.action-strip span.is-disabled:last-child { border-right: 0; }
+.action-strip a.is-hi { color: var(--accent); }
+.action-strip span.is-disabled { color: rgba(93, 87, 79, 0.38); }
+
+.menu-row-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-row.is-added { background: rgba(200, 62, 43, 0.06); }
+
+.menu-qty-btn {
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--rule-soft);
+  background: var(--bg-surface);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-qty-btn.is-solid {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg-paper);
+}
+
+.order-bar {
+  position: sticky;
+  bottom: 0;
+  margin-top: 8px;
+  background: var(--ink);
+  color: var(--bg-paper);
+  border: 1.5px solid var(--accent);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.order-bar a {
+  color: var(--bg-paper);
+  background: var(--accent);
+  padding: 6px 10px;
+  text-decoration: none;
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
 /* Personal Travel Log Box */
 .log-box {
   border: 1px solid var(--rule);

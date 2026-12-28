@@ -223,11 +223,124 @@
     const sheet = document.getElementById('detail-sheet');
     const backdrop = document.getElementById('sheet-backdrop');
 
+    // Menu filter & order state scoped to this open sheet
+    let menuQuery = '';
+    let activeSection = 'ALL';
+    const orderQty = {}; // index -> qty
+    const menuItems = spot.menu || [];
+    const sections = [];
+    menuItems.forEach((m) => {
+      const sec = m.section || 'Dish';
+      if (!sections.includes(sec)) sections.push(sec);
+    });
+
+    const parsePrice = (raw) => {
+      if (!raw) return null;
+      const m = String(raw).match(/\$\s*(\d+(?:\.\d{1,2})?)/);
+      return m ? parseFloat(m[1]) : null;
+    };
+
+    const renderMenuList = () => {
+      const listEl = sheet.querySelector('#menu-list-body');
+      const countEl = sheet.querySelector('#menu-count-label');
+      const orderHost = sheet.querySelector('#order-bar-host');
+      if (!listEl) return;
+
+      const q = menuQuery.trim().toLowerCase();
+      const filtered = [];
+      menuItems.forEach((m, idx) => {
+        const sec = m.section || 'Dish';
+        if (activeSection !== 'ALL' && sec !== activeSection) return;
+        if (q && !(`${m.item} ${sec}`.toLowerCase().includes(q))) return;
+        filtered.push({ m, idx, sec });
+      });
+
+      if (countEl) {
+        countEl.textContent = filtered.length === menuItems.length
+          ? `${menuItems.length} ITEMS`
+          : `${filtered.length} OF ${menuItems.length}`;
+      }
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="mono-label" style="padding:14px;">No menu items match "${escapeHtml(menuQuery)}".</div>`;
+      } else {
+        listEl.innerHTML = filtered.map(({ m, idx, sec }) => {
+          const qty = orderQty[idx] || 0;
+          return `
+            <div class="menu-row ${qty > 0 ? 'is-added' : ''}" data-menu-idx="${idx}">
+              <div style="flex:1;min-width:0;">
+                <span class="menu-item-sec">${escapeHtml(sec)}</span>
+                <span>${escapeHtml(m.item)}</span>
+              </div>
+              <div class="menu-row-btn">
+                <span class="menu-price">${m.price ? escapeHtml(m.price) : 'Ask venue'}</span>
+                ${qty > 0 ? `<button type="button" class="menu-qty-btn is-solid" data-dec="${idx}">−</button><span class="mono-val" style="font-size:0.74rem;min-width:14px;text-align:center;">${qty}</span>` : ''}
+                <button type="button" class="menu-qty-btn ${qty > 0 ? 'is-solid' : ''}" data-inc="${idx}" aria-label="Add ${escapeHtml(m.item)}">+</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      listEl.querySelectorAll('[data-inc]').forEach((b) => {
+        b.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const i = Number(b.dataset.inc);
+          orderQty[i] = (orderQty[i] || 0) + 1;
+          renderMenuList();
+        });
+      });
+      listEl.querySelectorAll('[data-dec]').forEach((b) => {
+        b.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const i = Number(b.dataset.dec);
+          if ((orderQty[i] || 0) <= 1) delete orderQty[i];
+          else orderQty[i] -= 1;
+          renderMenuList();
+        });
+      });
+
+      if (orderHost) {
+        let count = 0;
+        let subtotal = 0;
+        const lines = [];
+        Object.entries(orderQty).forEach(([idxStr, qty]) => {
+          const idx = Number(idxStr);
+          const item = menuItems[idx];
+          if (!item || qty <= 0) return;
+          count += qty;
+          const p = parsePrice(item.price);
+          if (p !== null) subtotal += p * qty;
+          lines.push(`${qty}× ${item.item} — ${p !== null ? `$${(p * qty).toFixed(2)}` : 'Ask venue'}`);
+        });
+        if (count === 0) {
+          orderHost.innerHTML = '';
+        } else {
+          const msg = `${spot.name} — Order Estimate\n\n${lines.join('\n')}\n\n${subtotal > 0 ? `Est. Total: $${subtotal.toFixed(2)}` : ''}`.trim();
+          orderHost.innerHTML = `
+            <div class="order-bar">
+              <span>${count} ${count === 1 ? 'ITEM' : 'ITEMS'} · ${subtotal > 0 ? `$${subtotal.toFixed(2)}` : 'ASK VENUE'}</span>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <button type="button" id="btn-clear-order" class="mono-label" style="color:rgba(244,240,232,0.72);">CLEAR</button>
+                <a href="https://wa.me/?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">WA ORDER →</a>
+              </div>
+            </div>
+          `;
+          orderHost.querySelector('#btn-clear-order')?.addEventListener('click', () => {
+            Object.keys(orderQty).forEach((k) => delete orderQty[k]);
+            renderMenuList();
+          });
+        }
+      }
+    };
+
     const render = () => {
       const saved = isSaved(spot.id);
       const visit = getVisit(spot.id);
       let draftRating = visit?.rating || 5;
-      const gMaps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${spot.name}, ${spot.address || `${spot.suburb}, ${spot.city}, Zimbabwe`}`)}`;
+      const gMaps = spot.lat && spot.lng
+        ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${spot.lat},${spot.lng}`)}`
+        : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${spot.name}, ${spot.address || `${spot.suburb}, ${spot.city}, Zimbabwe`}`)}`;
       const waText = `Check out ${spot.name} (${spot.suburb}, ${spot.city}) — ★ ${spot.rating} (${spot.reviews} reviews)${spot.address ? `\nAddress: ${spot.address}` : ''}`;
       const igUrl = spot.instagram || `https://www.instagram.com/explore/search/keyword/?q=${encodeURIComponent(`${spot.name} ${spot.city}`)}`;
       const ttUrl = spot.tiktok || `https://www.tiktok.com/search?q=${encodeURIComponent(`${spot.name} ${spot.city}`)}`;
@@ -253,37 +366,37 @@
             ${spot.address ? `<div class="mono-label">ADDRESS: ${escapeHtml(spot.address)}</div>` : ''}
 
             <div class="action-pair">
-              <button class="${saved ? 'btn-accent' : 'btn-solid-sm'}" id="btn-sheet-save" style="padding:11px;">${saved ? '★ SAVED' : '☆ SAVE TO LIST'}</button>
-              <a class="btn-outline-sm" href="${gMaps}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:11px;">DIRECTIONS →</a>
+              <button class="${saved ? 'btn-accent' : 'btn-solid-sm'}" id="btn-sheet-save" style="padding:10px;">${saved ? '★ SAVED' : '☆ SAVE TO LIST'}</button>
+              <a class="btn-outline-sm" href="${gMaps}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">DIRECTIONS →</a>
             </div>
-            ${(spot.phone || spot.whatsapp) ? `
-              <div class="action-pair">
-                ${spot.phone ? `<a class="btn-outline-sm" href="tel:${escapeHtml(spot.phone)}" style="text-align:center;text-decoration:none;padding:10px;">CALL →</a>` : ''}
-                ${spot.whatsapp ? `<a class="btn-outline-sm" href="${escapeHtml(spot.whatsapp)}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">WHATSAPP VENUE →</a>` : ''}
-              </div>
-            ` : ''}
-            <div class="action-pair">
-              <a class="btn-outline-sm" href="${igUrl}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">${spot.instagram ? 'INSTAGRAM ↗' : 'FIND ON IG ↗'}</a>
-              <a class="btn-outline-sm" href="${ttUrl}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">${spot.tiktok ? 'TIKTOK ↗' : 'FIND ON TIKTOK ↗'}</a>
+            <div class="action-strip">
+              ${spot.phone ? `<a href="tel:${escapeHtml(spot.phone)}">CALL</a>` : `<span class="is-disabled">CALL</span>`}
+              ${spot.whatsapp ? `<a href="${escapeHtml(spot.whatsapp)}" target="_blank" rel="noopener">WA</a>` : `<span class="is-disabled">WA</span>`}
+              <a href="${igUrl}" target="_blank" rel="noopener" class="${spot.instagram ? 'is-hi' : ''}">${spot.instagram ? 'IG ↗' : 'IG'}</a>
+              <a href="${ttUrl}" target="_blank" rel="noopener" class="${spot.tiktok ? 'is-hi' : ''}">${spot.tiktok ? 'TT ↗' : 'TIKTOK'}</a>
+              <a href="https://wa.me/?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener">SHARE</a>
             </div>
-            <a class="btn-outline-sm" href="https://wa.me/?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">SHARE SPOT ON WHATSAPP →</a>
 
-            ${spot.menu && spot.menu.length > 0 ? `
+            ${menuItems.length > 0 ? `
               <div class="menu-box">
                 <div class="menu-box-head">
                   <span class="mono-label">MENU</span>
-                  <span class="mono-label">${spot.menu.length} ITEMS</span>
+                  <span class="mono-label" id="menu-count-label">${menuItems.length} ITEMS</span>
                 </div>
-                ${spot.menu.map((m) => `
-                  <div class="menu-row">
-                    <div>
-                      <span class="menu-item-sec">${escapeHtml(m.section || 'Dish')}</span>
-                      <span>${escapeHtml(m.item)}</span>
-                    </div>
-                    <span class="menu-price">${m.price ? escapeHtml(m.price) : 'Ask venue'}</span>
+                ${menuItems.length > 8 ? `
+                  <div class="menu-search-row">
+                    <input type="search" id="menu-search-input" class="menu-search-input" value="${escapeHtml(menuQuery)}" placeholder="Search dishes (e.g. steak, prawn, wine)…" autocomplete="off" />
                   </div>
-                `).join('')}
+                ` : ''}
+                ${sections.length > 1 ? `
+                  <div class="menu-sec-rail" id="menu-sec-rail">
+                    <button type="button" class="menu-sec-pill ${activeSection === 'ALL' ? 'is-active' : ''}" data-sec="ALL">ALL</button>
+                    ${sections.map((sec) => `<button type="button" class="menu-sec-pill ${activeSection === sec ? 'is-active' : ''}" data-sec="${escapeHtml(sec)}">${escapeHtml(sec)}</button>`).join('')}
+                  </div>
+                ` : ''}
+                <div id="menu-list-body"></div>
               </div>
+              <div id="order-bar-host"></div>
             ` : `
               <div class="mono-label" style="border:1px dashed var(--rule-soft);padding:12px;">
                 No dish prices listed yet on themenu.co.zw — tap Directions or add your own notes below after visiting!
@@ -308,6 +421,21 @@
           </div>
         </div>
       `;
+
+      sheet.querySelector('#menu-search-input')?.addEventListener('input', (e) => {
+        menuQuery = e.target.value;
+        renderMenuList();
+      });
+      sheet.querySelectorAll('#menu-sec-rail [data-sec]').forEach((b) => {
+        b.addEventListener('click', () => {
+          activeSection = b.dataset.sec;
+          sheet.querySelectorAll('#menu-sec-rail [data-sec]').forEach((x) => {
+            x.classList.toggle('is-active', x.dataset.sec === activeSection);
+          });
+          renderMenuList();
+        });
+      });
+      renderMenuList();
 
       sheet.querySelector('#btn-close-sheet').addEventListener('click', closeSheet);
       sheet.querySelector('#btn-close-log')?.addEventListener('click', closeSheet);
