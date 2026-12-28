@@ -259,7 +259,7 @@
             ${spot.menu && spot.menu.length > 0 ? `
               <div class="menu-box">
                 <div class="menu-box-head">
-                  <span class="mono-label">HARVESTED MENU</span>
+                  <span class="mono-label">MENU</span>
                   <span class="mono-label">${spot.menu.length} ITEMS</span>
                 </div>
                 ${spot.menu.map((m) => `

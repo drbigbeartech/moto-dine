@@ -55102,7 +55102,8 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 0,
       "priceLevel": "$$",
-      "address": "Cresta Lodge, cnr Samora Machel Avenue East & Mutare Road, Msasa, HarareBreakfast, lunch and dinner daily",
+      "hours": "daily",
+      "address": "Cresta Lodge, cnr Samora Machel Avenue East & Mutare Road, Msasa, HarareBreakfast, lunch and dinner",
       "image": "./assets/photos/chatters-restaurant-and-bar-cresta-lodge.jpg",
       "menu": [
         {
@@ -57479,7 +57480,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 618,
       "priceLevel": "$",
       "hours": "Tue–Sat 12:00–21:00 · Sun 12:00–15:00 (Mon closed)",
-      "address": "Shop 2, Zonkizizwe Shopping Centre, Hillside Road, BulawayoClosed Mondays",
+      "address": "Shop 2, Zonkizizwe Shopping Centre, Hillside Road, Bulawayo · Closed Mondays",
       "image": "./assets/photos/roosters-pub-grill.jpg",
       "menu": [
         {
@@ -76354,8 +76355,8 @@ window.MOTO_DINE_DATA = {
       "rating": 3.4,
       "reviews": 68,
       "priceLevel": "$",
-      "hours": "Mon–Sat 08:00–21:00, Sun 09:00–19:00",
-      "address": "Telephone Exchange, Simon Mazorodze Road, Mutare",
+      "hours": "mon Mazorodze Road, MutareMon–Sat 08:00–21:00, Sun 09:00–19:00",
+      "address": "Telephone Exchange, Si",
       "image": "./assets/photos/cavery-restaurant-mutare.jpg",
       "menu": [],
       "notes": "Cavery Restaurant, tucked next to the Telephone Exchange on Simon Mazorodze Road in Mutare, is known for braai and traditional Zimbabwean plates rather than atmosphere."
@@ -80247,7 +80248,8 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 755,
       "priceLevel": "$$",
-      "address": "Lot 1 Bon Brae Farm, Christmas Gift, Harare Road (A5), GweruBar & restaurant daily 7am–9:30pm",
+      "hours": "daily 7am–9:30pm",
+      "address": "Lot 1 Bon Brae Farm, Christmas Gift, Harare Road (A5), GweruBar & restaurant",
       "image": "./assets/photos/the-village-lodge.jpg",
       "menu": [],
       "notes": "The Village Lodge outside Gweru pairs a hotel and conference centre with a restaurant known locally for its Chinese menu."
@@ -83742,8 +83744,8 @@ window.MOTO_DINE_DATA = {
       "rating": 3.9,
       "reviews": 100,
       "priceLevel": "$",
-      "hours": "Daily 6am–10pm",
-      "address": "2 Shuvai Mahofa St (cnr Simon Mazorodze Ave), Masvingo",
+      "hours": "mon Mazorodze Ave), MasvingoDaily 6am–10pm",
+      "address": "2 Shuvai Mahofa St (cnr Si",
       "image": "./assets/photos/kream-koffee-zimbabwe.jpg",
       "menu": [
         {
