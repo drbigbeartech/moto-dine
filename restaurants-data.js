@@ -63,7 +63,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Open daily",
       "address": "1 Hurworth Road, Highlands, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/queen-of-hearts.jpg",
       "badge": "MOST REVIEWED",
       "menu": [
         {
@@ -189,7 +189,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 11:30–22:00",
       "address": "Belgravia Sports Club, 2nd Street Extension, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/gavas-restaurant.jpg",
       "badge": "ICONIC",
       "menu": [
         {
@@ -267,7 +267,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 11:30–22:00; Tue–Thu 11:30–23:30; Fri–Sun 11:30–00:00",
       "address": "Mount Pleasant Sports Club, 40 Bargate Road, Mount Pleasant, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-jam-tree.jpg",
       "menu": [
         {
           "section": "Bar Snacks",
@@ -855,7 +855,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily · 10:00–22:00",
       "address": "Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/pomona-food-court.jpg",
       "menu": [
         {
           "section": "Steers - Classic burgers (burger only / with chips)",
@@ -1099,7 +1099,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:00–23:00",
       "address": "256 Herbert Chitepo Avenue, cnr Fife Avenue, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/chop-chop-grill-house.jpg",
       "menu": [
         {
           "section": "What's New",
@@ -2208,7 +2208,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:30–22:00",
       "address": "Avondale Shopping Centre, King George Road, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/cafe-nush-avondale.jpg",
       "menu": [
         {
           "section": "Breakfast (08:00–11:30)",
@@ -2677,7 +2677,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Thu 08:00–22:00; Fri–Sun 24 hours",
       "address": "Avondale Shopping Centre, King George Road, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/nando-s-avondale.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -3017,7 +3017,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Thu 10:30–21:00; Fri–Sat 10:30–22:00; Sun 10:30–21:00",
       "address": "86 East Road, Belgravia, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/st-elmo-s.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -3564,7 +3564,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 07:00–23:30; Sun 08:00–23:30",
       "address": "Shop 7, Riverside Walk, King George Road, Avondale, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/pariah-state-avondale.jpg",
       "menu": [
         {
           "section": "Brekkies (8:00am – 11:30am)",
@@ -3947,7 +3947,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 12:00–22:00",
       "address": "314 Samora Machel Avenue, cnr Glenara Avenue, Eastlea, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/paula-s-place.jpg",
       "menu": [],
       "notes": "Paula's Place in Eastlea is a Portuguese restaurant where reviewers mention the owner, Paula, stopping by tables to check on the meal."
     },
@@ -3964,7 +3964,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 07:00–23:30; Fri–Sat 07:00–01:00; Sun 07:00–23:30",
       "address": "Shop 1, Pomona Shopping Centre, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/pariah-state-borrowdale.jpg",
       "menu": [
         {
           "section": "Brekkies (served 7-11:30am)",
@@ -4374,7 +4374,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:00–23:00",
       "address": "7 Honeybear Lane, Quinnington, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/mozambik-honeybear-greystone-park.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -4983,7 +4983,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 07:00–21:00; Fri–Sat 07:00–21:30; Sun 07:00–21:00",
       "address": "Village, Borrowdale Rd, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/caf-nush-village-walk.jpg",
       "menu": [
         {
           "section": "Breakfast (08:00–11:30)",
@@ -5451,7 +5451,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Tue–Sun 12:00–22:00",
       "address": "61 Selous Avenue, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/coimbra-restaurant.jpg",
       "menu": [
         {
           "section": "Soups, Salads & Extras",
@@ -5556,7 +5556,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Thu 08:00–19:00; Fri–Sat 08:00–21:30; Sun 08:00–21:00",
       "address": "Churchill Ave, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/classic-desserts.jpg",
       "menu": [
         {
           "section": "Breakfast (Mon–Sat 08:00–12:00, Sun 09:30–12:00)",
@@ -5678,7 +5678,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Tue–Sun 12:00–21:00; closed Mon",
       "address": "100 King George Road, cnr Aberdeen Road, Avondale, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/casa-mia-ristorante-pizzeria.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -6236,7 +6236,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–21:00",
       "address": "Honeydew Lifestyle Centre, 16 Greendale Avenue, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-three-monkeys-harare.jpg",
       "badge": "FAVOURITE",
       "menu": [
         {
@@ -6812,7 +6812,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 17:30–21:00; Tue–Sun 12:00–21:00",
       "address": "199 Enterprise Road, Chisipite, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/mozambik-chisipite-harare.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -7420,7 +7420,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Sun–Thu 11:00–21:00; Fri–Sat 11:00–22:00",
       "address": "Highland Park Mall, 2 Ridgeway South, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/ocean-basket-highland-park.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -7556,7 +7556,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Tue–Sat 12:00–14:00; dinner Mon–Sat 18:00–22:00",
       "address": "22 Victoria Drive, Newlands, HarareLunch",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/victoria-22-restaurant.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -7627,7 +7627,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Tue–Sun 12:00–21:30; closed Mon",
       "address": "A2, 155 Enterprise (ED Mnangagwa) Road, Chisipite, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/shangri-la-restaurant-chisipite.jpg",
       "menu": [
         {
           "section": "Soup",
@@ -8397,7 +8397,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Wed–Mon 12:00–20:30 (Sun to 20:00); closed Tue",
       "address": "Arundel Village, 113 Norfolk Road, Mount Pleasant, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/chang-thai.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -8765,7 +8765,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "15 Julius Nyerere Way, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/bhello-city-foods.jpg",
       "menu": [],
       "notes": "Bhello City Foods on Julius Nyerere Way is a CBD chips-and-chicken counter that reviewers treat as a Harare institution."
     },
@@ -8782,7 +8782,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 12:00–21:00",
       "address": "17 Rowland Square, Milton Park, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/china-garden-zw.jpg",
       "menu": [
         {
           "section": "Cold dishes",
@@ -9041,7 +9041,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:30–15:30, 17:30–21:30",
       "address": "94 East Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/great-wall.jpg",
       "menu": [
         {
           "section": "Soups",
@@ -10030,7 +10030,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 08:30–16:30; Sat 08:30–15:00",
       "address": "14 Maasdorp Avenue, Belgravia, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-bottom-drawer.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -10115,7 +10115,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 766,
       "priceLevel": "$$$",
       "address": "Hyatt Regency Harare The Meikles, cnr Jason Moyo Avenue & 3rd Street, HarareAll-day dining; breakfast buffet 06:30–10:30",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-kitchen.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -10188,7 +10188,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Tue–Sat 09:00–22:00; Sun–Mon 09:00–14:30",
       "address": "10 Forest Road, behind Arundel Village, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/alo-alo-restaurant.jpg",
       "menu": [
         {
           "section": "Simply Alo Alo",
@@ -10278,7 +10278,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily from 10:00 till late",
       "address": "Albury Road (behind the Engen service station), Sunridge, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/home-ground-gango.jpg",
       "menu": [
         {
           "section": "Gango & grills (typical prices, Aug 2026)",
@@ -10321,7 +10321,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 08:00–20:00; Fri–Sat 08:00–21:00; Sun 08:00–19:00",
       "address": "Shop 1, Highland Park, Arcturus Road, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/cafe-nush-highland-park.jpg",
       "menu": [
         {
           "section": "Breakfast (08:00–11:30)",
@@ -10793,7 +10793,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Mon–Tue Closed; Wed–Thu 12:00–22:00; Fri–Sun 09:00–22:00",
       "address": "53 Hindhead Avenue, Chisipite, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/organikks-ndizvo.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -11048,7 +11048,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:30–22:00",
       "address": "Highland Park Mall (Phase 2, first floor), ED Mnangagwa Road, Lewisam, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/buffalo-ridge-spur-highland-park.jpg",
       "menu": [
         {
           "section": "Spur Burgers (single / double)",
@@ -11133,7 +11133,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Wed–Sat 12:00–22:00; Sun 12:00–19:30; closed Mon–Tue",
       "address": "Italian Club, 197 Enterprise (ED Mnangagwa) Road, Chisipite, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/fishmonger.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -11563,7 +11563,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 08:00–17:00; Sun 09:00–15:00",
       "address": "64 Sam Nujoma Street (2nd Street Extension), Ashbrittle, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-vanilla-moon.jpg",
       "menu": [
         {
           "section": "Hot drinks",
@@ -12047,7 +12047,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 12:00–22:00; Tue–Sun 12:00–21:00",
       "address": "Shop number 17&18, Harare Westgate Shopping Centre, A1, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/mozambik-westgate.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -13280,7 +13280,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:30–22:00",
       "address": "Shop 55, Greenfields Shopping Centre, Hampden Street, Belvedere, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/spur-greenfields.jpg",
       "menu": [
         {
           "section": "Chilled beverages",
@@ -13370,7 +13370,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu & Sun 08:00–21:00; Fri–Sat 10:00–22:00",
       "address": "Shops 1–3, Sam Levy's Village, Borrowdale Road, Borrowdale, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/buffalo-creek-spur-sam-levy-s-village.jpg",
       "menu": [
         {
           "section": "Spur Burgers (single / double)",
@@ -13436,7 +13436,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 11:00–20:00; closed Sun",
       "address": "2 Chelmsford Road, Avondale, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/kapoto.jpg",
       "menu": [
         {
           "section": "Meats",
@@ -13504,7 +13504,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon 18:00–21:00; Tue–Fri 12:00–21:00; Sat 18:00–21:00; Sun Closed",
       "address": "Amanzi Lodge, 1 Masasa Lane, Kambanji (off Drew Road), Harare",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/amanzi-restaurant-amanzi-lodge.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -13649,7 +13649,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Tue–Sun 12:00–21:00",
       "address": "Borrowdale Racecourse, Borrowdale, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/beach-house.jpg",
       "menu": [
         {
           "section": "Small plates",
@@ -14320,7 +14320,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Tue–Thu 12:00–20:30; Fri–Sat 12:00–21:00; Sun 12:00–19:00; closed Mon",
       "address": "4 Stokesay Close, Ballantyne Park (at Plant Plan), Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/sabai-thai.jpg",
       "menu": [
         {
           "section": "Specials",
@@ -14940,7 +14940,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 12:00–21:00; Sat–Sun 12:00–21:30",
       "address": "157 Borrowdale Road, Gunhill, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/taj-restaurant-the-taste-of-india.jpg",
       "menu": [
         {
           "section": "Veg starters",
@@ -15571,7 +15571,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Sun–Wed 11:00–20:00; Thu–Sat 11:00–21:00",
       "address": "Shop 3, Phase 3, Sam Levy's Village, Borrowdale, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-village-greek.jpg",
       "menu": [
         {
           "section": "Appetizers - mezedakia",
@@ -15894,7 +15894,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/rocomamas-greenfields.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -16330,7 +16330,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily about 10:00–22:00",
       "address": "Cnr Chiremba & Southey Roads, Hillside, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/cultures-resort-traditional-african-restaurant.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -16417,7 +16417,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily from 12:00 for lunch and dinner",
       "address": "63 Churchill Avenue, Alexandra Park, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/spice-lounge.jpg",
       "menu": [
         {
           "section": "Vegetarian starters",
@@ -17066,7 +17066,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 12:00–21:30; Sun 12:00–18:00",
       "address": "The Country Club, 1 Brompton Road, Newlands, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/lush-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast (until 12:00)",
@@ -17359,7 +17359,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "Shop 30, Highlands Park Mall, Nyamapanda Rd, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/rocomamas-highland-park.jpg",
       "menu": [
         {
           "section": "Get Rockin (Southern Fried Chicken Strips)",
@@ -17792,7 +17792,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 10:30–20:00; Fri–Sat 10:30–21:00; Sun 10:30–20:00",
       "address": "Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/pizzazz.jpg",
       "menu": [
         {
           "section": "Pizzas",
@@ -17850,7 +17850,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 456,
       "priceLevel": "$$",
       "address": "1 Beit Avenue, Milton Park, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-duncans.jpg",
       "menu": [
         {
           "section": "Breakfast - classics",
@@ -18104,7 +18104,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 11:00–21:00; Fri–Sat 11:00–22:00; Sun 11:00–21:00",
       "address": "36 Cork Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/ocean-basket-cork-corner.jpg",
       "menu": [
         {
           "section": "Famous platters - to share (served with half chips & half rice)",
@@ -18148,7 +18148,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 07:00–16:30; Sun 08:00–16:30",
       "address": "47 Churchill Avenue, Alexandra Park, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/caf-de-paris.jpg",
       "menu": [
         {
           "section": "Pastry catalogue (mini / medium / normal)",
@@ -18239,7 +18239,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 07:00–17:00; Sat 07:00–14:00; closed Sun",
       "address": "Shop 19 (by the clock tower), Sam Levy's Village, Borrowdale, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/caf-pistachio.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -19123,7 +19123,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Wed 09:00–22:00; Thu 09:00–00:00; Fri 09:00–02:00; Sat 10:00–02:00; Sun 12:00–22:00",
       "address": "Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/saints-n-sinners.jpg",
       "menu": [
         {
           "section": "Morning glory (breakfast)",
@@ -19406,7 +19406,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 10:00–23:30; Sun 10:00–02:00",
       "address": "Fife Avenue and, Leopold Takawira St, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-q-bar.jpg",
       "menu": [],
       "notes": "The Q Bar, on the corner of Fife Avenue and Leopold Takawira Street, is a no-frills sports bar known for sadza with pork or knuckle bones."
     },
@@ -19424,7 +19424,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:30–14:30, 16:30–20:30",
       "address": "85 Churchill Ave E, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/wonderful.jpg",
       "menu": [
         {
           "section": "Starters / soup",
@@ -20117,7 +20117,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 09:00–21:30; Tue 09:30–22:00; Wed–Fri 09:00–21:30; Sat 09:30–22:00; Sun 11:00–17:30",
       "address": "18637 Donald McDonald Road (next to Chapman Golf Course), Eastlea, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/garwe-restaurant.jpg",
       "menu": [],
       "notes": "Garwe Restaurant in Eastlea serves traditional Zimbabwean dishes, from sadza remhunga to peanut butter rice and rabbit."
     },
@@ -20136,7 +20136,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Daily about 12:30–23:30; Denga lounge next door from 15:00",
       "address": "Highland Park Shopping Centre, ED Mnangagwa Road, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/upstate-by-pariah-state.jpg",
       "menu": [
         {
           "section": "Small plates",
@@ -20780,7 +20780,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily, closes 20:00",
       "address": "35 Edinburgh Road, Borrowdale West, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/mojo-s.jpg",
       "menu": [
         {
           "section": "Rodizio & meals",
@@ -20988,7 +20988,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon 09:00–18:00; Tue–Fri 09:00–19:30; Sat 10:00–19:30; Sun 12:00–19:30",
       "address": "17 Phillips Avenue, Belgravia, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/leovilla.jpg",
       "menu": [
         {
           "section": "Tacos",
@@ -21061,7 +21061,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 11:30–20:30",
       "address": "Paddington Square, Shop 21, 178 ED Mnangagwa Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/noodlebox-harare.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -21320,7 +21320,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 08:00–16:30; Sat 07:30–16:30",
       "address": "167 Enterprise Road, Chisipite, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/aroma-caffe.jpg",
       "menu": [
         {
           "section": "Daily board (Jan 2026)",
@@ -21563,7 +21563,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 09:00–21:00; Sun Closed",
       "address": "Hives Dr, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/pogo-s-great-pizza-and-chicken-msasa.jpg",
       "menu": [
         {
           "section": "Pizzas (medium / large)",
@@ -21839,7 +21839,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily from 12:00",
       "address": "Bath Road, behind Avondale Shopping Centre (opposite the flea market), Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/sorrel-restaurant-and-lounge.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -22039,7 +22039,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Mon 17:30–00:00; Tue–Thu 12:00–00:00; Fri–Sun 08:30–00:00",
       "address": "Bay Noakes Road, off ED Mnangagwa Road, Rolf Valley/Chisipite, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/la-parada-bay-noakes.jpg",
       "menu": [
         {
           "section": "Tapas",
@@ -22157,7 +22157,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 07:00–17:00; Sat 07:00–16:00; Sun 07:00–13:00",
       "address": "Shop NB3 6, Sam Levy's Village, Borrowdale Road, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/freshly-ground-sam-levy-s-village.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -22260,7 +22260,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Sun–Thu 12:30–21:00; Fri–Sat 12:30–22:00",
       "address": "First Floor, Big B Mall, Bishop Gaul Avenue, Belvedere, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/bukhara-indian-restaurant.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -22311,7 +22311,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 11:30–15:30; Tue–Fri 11:30–22:00; Sat 16:30–22:00; Sun 11:30–16:00",
       "address": "Ballantyne Shopping Centre, Ballantyne Park, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/tinkabell.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -22749,7 +22749,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 08:00–20:00; Fri–Sun 09:00–22:00",
       "address": "60 Bedford Road, King George Rd, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/boss-cafe.jpg",
       "menu": [
         {
           "section": "Breakfasts",
@@ -23187,7 +23187,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon 09:00–19:00; Tue–Sat 09:00–18:30; Sun 10:00–16:00",
       "address": "Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/7-rings-donuts-and-coffee.jpg",
       "menu": [
         {
           "section": "Donuts",
@@ -23430,7 +23430,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "Lifestyle Centre, 2 Kingsmead Road, off Borrowdale Road, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/salt-zimbabwe.jpg",
       "menu": [],
       "notes": "Salt in Borrowdale's Lifestyle Centre has drawn a mostly five-star crowd for burgers, fillet steak and prawns, but its two most recent reviews break that pattern."
     },
@@ -23449,7 +23449,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 07:00–17:00; Sat 08:00–15:00",
       "address": "216 Rolf Valley Avenue, Rolf Valley, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/oak-tree-restaurant.jpg",
       "menu": [
         {
           "section": "The humble pies (deconstructed, with chips, salad or creamy mash and veg)",
@@ -23802,7 +23802,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 12:00–20:30; Fri–Sat 12:00–21:00; Sun 12:00–19:30",
       "address": "18 Glenelg Road, Borrowdale West, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/moo-ka-thai.jpg",
       "menu": [
         {
           "section": "Selected dishes",
@@ -23850,7 +23850,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Mon 13:00–23:00; Tue–Sun 11:00–23:00",
       "address": "2 Selousville Road, off ED Mnangagwa Road, Highlands, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/tiger-s-milk-harare.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -24363,7 +24363,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Wed 08:00–18:30; Thu–Sat 08:00–22:00; Sun 13:00–18:30",
       "address": "136 Arcturus Road, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/maize-mingle-cafe.jpg",
       "menu": [
         {
           "section": "Sunday Buffet (2 Course)",
@@ -24398,7 +24398,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–17:30",
       "address": "Italian Club, 197 Enterprise Road, Chisipite, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/bistro-veldemeers.jpg",
       "menu": [
         {
           "section": "Breakfast (8am-12pm): light breakfast",
@@ -25563,7 +25563,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Daily 11:00–21:00",
       "address": "Phillips Avenue, Belgravia, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/tongfu-restaurant.jpg",
       "menu": [
         {
           "section": "Chilled dishes",
@@ -27199,7 +27199,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 09:00–21:00",
       "address": "Shops 13 & 14, Sam Levy's Village, Borrowdale Road, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/you-real-restaurant.jpg",
       "menu": [
         {
           "section": "Maki",
@@ -27823,7 +27823,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 07:00–22:00; Fri–Sat 07:00–23:00; Sun 07:00–22:00",
       "address": "Stand 12A, Avondale Shopping Centre, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/chop-chop-avondale.jpg",
       "menu": [
         {
           "section": "What's New",
@@ -28931,7 +28931,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Tue 10:30–18:00; Wed–Sat 10:30–22:30; Sun 10:30–22:00",
       "address": "197 Enterprise Road, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-puttery-barn.jpg",
       "menu": [],
       "notes": "The Puttery Barn on Enterprise Road is built around mini-golf, arcade games and VR rather than the kitchen."
     },
@@ -28950,7 +28950,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:00–23:00",
       "address": "Cnr Alpes Road & Harare Drive, Pomona, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/chop-chop-pomona.jpg",
       "menu": [
         {
           "section": "What's New",
@@ -30208,7 +30208,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:30–20:30",
       "address": "Shop 21, Paddington Square, 178 ED Mnangagwa Road, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/sushibox-harare.jpg",
       "badge": "4.9★",
       "menu": [
         {
@@ -30394,7 +30394,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 235,
       "priceLevel": "$$$",
       "address": "158 ED Mnangagwa (Enterprise) Road, Highlands, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/khaya-nyama-wombles.jpg",
       "badge": "STEAK PICK",
       "menu": [
         {
@@ -30633,7 +30633,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Thu 10:30–19:30; Fri–Sat 11:00–20:30; Sun 12:30–20:00",
       "address": "8a Garth Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/doughbyzo.jpg",
       "menu": [
         {
           "section": "Burgers - beef (mini / normal)",
@@ -30864,7 +30864,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Open 7 days",
       "address": "100 Golden Stairs Road, Mount Pleasant, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/da-guido.jpg",
       "menu": [
         {
           "section": "Pizza",
@@ -30932,7 +30932,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 07:00–16:00; Sat–Sun 07:00–13:00",
       "address": "Shop 97 A Sam Levy's Village, Borrowdale Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/deli-cious-fine-food-emporium.jpg",
       "menu": [
         {
           "section": "All day breakfast",
@@ -31521,7 +31521,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 224,
       "priceLevel": "$$",
       "address": "Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/foodbox-restaurant-new-eastgate-market.jpg",
       "menu": [
         {
           "section": "Rice/Sadza",
@@ -31589,7 +31589,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 24 hours",
       "address": "Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/little-mereki.jpg",
       "menu": [],
       "notes": "Little Mereki serves Zimbabwean traditional meals from a spot on the edge of Harare's CBD, and rabbit meat with sadza is a recurring order."
     },
@@ -31608,7 +31608,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily about 07:00–22:00",
       "address": "Joina City, 2nd Floor, cnr Julius Nyerere Way & Jason Moyo Avenue, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/yanaya-lifestyle-joina.jpg",
       "menu": [
         {
           "section": "All Day Breakfast",
@@ -31681,7 +31681,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Sun 11:00–21:00",
       "address": "92 Suffolk Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/waikiki-restaurant.jpg",
       "menu": [
         {
           "section": "Brunch",
@@ -31800,7 +31800,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 12:00–21:00",
       "address": "12 Normandy Road, StoneArch Shopping, Belgravia, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/cobblestone-restaurant-harare.jpg",
       "menu": [
         {
           "section": "Mains",
@@ -31864,7 +31864,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Tue 18:00–22:00; Wed–Fri 12:00–22:00; Sat–Sun 12:00–20:00; closed Mon",
       "address": "68 Ridgeway North, Highlands, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-bishop-s-mistress.jpg",
       "menu": [
         {
           "section": "Featured dishes",
@@ -31922,7 +31922,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "1 Grosvenor Road, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/the-courtyard-restaurant-and-bar.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -32005,7 +32005,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:30–20:30",
       "address": "104 Nigel Philip Avenue, Eastlea, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/kwanandi-traditional-restaurant.jpg",
       "menu": [
         {
           "section": "Today's menu (chalkboard)",
@@ -32198,7 +32198,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Tue 09:00–19:00; Wed–Thu 09:30–19:00; Fri–Sat 09:30–22:00; Sun 09:30–19:00",
       "address": "21 Argyle Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/ngezi-restaurant-avondale.jpg",
       "menu": [
         {
           "section": "Stews (full / half portion)",
@@ -32476,7 +32476,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:30–16:30",
       "address": "Sam levy, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/coco-mia-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -32887,7 +32887,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–21:00",
       "address": "Hunters Moon Estate, 3 Ridgeway North, Chisipite, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/luna-s-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast — Sweet Treats (till 11:45)",
@@ -33207,7 +33207,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:00–21:00 (Sam Levy's lists to 23:00)",
       "address": "1 & 2 M Block, Virginia Lane, Sam Levy's Village, Borrowdale, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-brahman-gastro-pub.jpg",
       "menu": [
         {
           "section": "Small plates",
@@ -33280,7 +33280,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 135,
       "priceLevel": "$$",
       "address": "Wild Geese Lodge, 2 Buckland Lane (off Alpes Road), Teviotdale, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-goose-bar-and-grill-wild-geese-lodge.jpg",
       "menu": [],
       "notes": "The Goose Bar and Grill at Wild Geese Lodge overlooks a private game sanctuary in Teviotdale."
     },
@@ -33297,7 +33297,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 10:00–22:00; Fri–Sat 10:00–03:00; Sun 10:00–22:00",
       "address": "Shop 2 and 3, Chisipite Food Court, Chisipite Shopping Centre, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/lugar-de-pollo-restaurant.jpg",
       "menu": [
         {
           "section": "Lugar chicken",
@@ -33441,7 +33441,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Wed–Sun 08:30–17:00; Friday cocktail evenings 16:00–21:00 (booking required)",
       "address": "Mac's Flower Farm, Crowhill Road (3.1km past Borrowdale Brooke), Domboshawa",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/kelly-s-kuttings.jpg",
       "menu": [
         {
           "section": "Breakfast (8:30-12:00)",
@@ -34129,7 +34129,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 09:00–23:00; Sat–Sun 09:00–01:00",
       "address": "Airport Rd, & St Patricks Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/emagumeni-airport-rd.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -34748,7 +34748,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 08:00–21:00; Tue 10:00–21:00; Wed–Sun 08:00–21:00",
       "address": "20 Wycombe Avenue, Groombridge, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/seasons-restaurant.jpg",
       "menu": [
         {
           "section": "Seafood",
@@ -34796,7 +34796,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 12:00–22:30",
       "address": "3 Lanark Road, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/queen-makeda.jpg",
       "menu": [
         {
           "section": "Chicken & Lamb",
@@ -34834,7 +34834,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 08:00–16:00; Sat–Sun Closed",
       "address": "31 Anthony, Harare",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/gouveia-s-garden-restaurant.jpg",
       "menu": [
         {
           "section": "Take away",
@@ -34967,7 +34967,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 09:00–20:00; Fri 09:00–21:30; Sat–Sun 09:00–21:00",
       "address": "Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/moongate-restaurant.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -35290,7 +35290,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Thu 09:30–20:00; Fri–Sat 09:30–22:00; Sun 09:30–19:00",
       "address": "Golden Quarry Road, Samora Machel Ave West, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-rabbit-hole-pagomo.jpg",
       "menu": [
         {
           "section": "Stews (served with sadza and vegetables)",
@@ -35456,7 +35456,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 09:00–20:00",
       "address": "56 Robson Manyika",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/mr-sadza.jpg",
       "menu": [
         {
           "section": "Mains",
@@ -35556,7 +35556,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 10:00–22:00",
       "address": "2 Salhouse Ave, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/firepit-bar-and-grill.jpg",
       "menu": [
         {
           "section": "Burgers (150g smashed beef)",
@@ -35954,7 +35954,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 99,
       "priceLevel": "$$",
       "address": "56 McChlery Ave S",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/cafe-lux.jpg",
       "menu": [
         {
           "section": "Brekkies",
@@ -36157,7 +36157,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 09:00–22:00; Sun 09:00–16:00",
       "address": "3 St Michaels Lane, Borrowdale, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/organikks-patio.jpg",
       "menu": [],
       "notes": "Organikks Patio in Borrowdale draws a crowd for its Jazz Nights, and the setting gets mentioned as often as the food."
     },
@@ -36178,7 +36178,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:00–22:00",
       "address": "19 Fernleigh Rd, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/chelsea-bee-s.jpg",
       "menu": [
         {
           "section": "Brunch & Paninis",
@@ -36849,7 +36849,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:30 until late",
       "address": "Greenfields Shopping Centre, cnr Samora Machel Avenue & Hampden Street, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-smokehouse-harare.jpg",
       "menu": [
         {
           "section": "Tapas / starters",
@@ -37687,7 +37687,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 11:30–20:00; Fri–Sat 11:30–20:30; Sun 11:30–20:00",
       "address": "21 Quorn Avenue, Mount Pleasant, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/zaytoon-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -38211,7 +38211,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 81,
       "priceLevel": "$$",
       "address": "Borrowdale Brooke Golf Club, 1 Fairway Drive, Borrowdale Brooke, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/the-fig-and-olive.jpg",
       "menu": [
         {
           "section": "Old Faithfuls",
@@ -38294,7 +38294,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Wed 07:30–17:00; Thu–Sat 07:30–21:00; Sun 07:30–17:00",
       "address": "170 The Chase, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/mtotwe.jpg",
       "menu": [
         {
           "section": "Healthy wholesome snacks",
@@ -38606,7 +38606,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 78,
       "priceLevel": "$$",
       "address": "5 Cranleigh Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/rockerfellas-restaurant.jpg",
       "menu": [
         {
           "section": "House burgers & rolls",
@@ -39766,7 +39766,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 10:00–20:00; Tue closed; Wed–Thu 11:00–21:00; Fri–Sat 11:00–22:00; Sun 09:00–21:00",
       "address": "Alpes Road, Geo Pomona, Pomona, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-sprout-restaurant.jpg",
       "badge": "FULL MENU",
       "menu": [
         {
@@ -40006,7 +40006,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "52 Quorn Ave, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/oscar-s-restaurant-and-bar.jpg",
       "menu": [
         {
           "section": "Breakfast (8am-11:30am)",
@@ -41222,7 +41222,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:00–22:00",
       "address": "Trauma Centre Borrowdale, cnr Breach & Kingsmead Roads, Borrowdale, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/bistro-41.jpg",
       "menu": [
         {
           "section": "Breakfast (served until 12pm)",
@@ -41888,7 +41888,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 73,
       "priceLevel": "$$",
       "address": "Theatre in the Park, Harare Gardens (usually National Gallery, 20 Julius Nyerere Way), Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/afrotopia-cafe.jpg",
       "menu": [
         {
           "section": "Menu",
@@ -41961,7 +41961,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 07:30–17:00; Sun 08:00–16:00",
       "address": "41 Churchill Ave, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/chai-cafe.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -42245,7 +42245,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 11:00–20:00; Tue 11:00–22:00; Wed–Fri 11:00–22:30; Sat 09:00–22:30; Sun 09:00–18:00",
       "address": "Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/highlander-pub-restaurant.jpg",
       "menu": [
         {
           "section": "Pizza",
@@ -42288,7 +42288,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue 11:30–17:30; Wed–Thu 11:30–19:00; Fri–Sat 11:30–20:00; Sun 11:30–16:00",
       "address": "51 Quorn Ave, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/maki-sushi.jpg",
       "menu": [
         {
           "section": "Maki Rolls / Sushi",
@@ -42783,7 +42783,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:00–21:30",
       "address": "Queen of Hearts complex, 1 Hurworth Road, Highlands, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/little-eataly-restaurant.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -42841,7 +42841,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 07:00–22:00; Tue–Thu 07:00–20:00; Fri–Sat 07:00–22:00; Sun 07:00–21:00",
       "address": "Shop No. 16 Western Wing Belvedere Square 6649 Burton Road, Cnr Princes Rd, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/hiphipsip.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -43249,7 +43249,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 08:30–19:30; Sun 08:30–19:00",
       "address": "Rhodesville Shopping Centre, 32 Rhodesville Ave, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/caf-momo.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -43492,7 +43492,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 08:00–18:00; Sun Closed",
       "address": "Stand No. 088, The Business Hub (Showgrounds, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/boyzcancook.jpg",
       "menu": [
         {
           "section": "Menu",
@@ -43570,7 +43570,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 06:00–18:00; Sun 07:00–18:00",
       "address": "178 ED Mnangagwa Road (RK Fuels, opposite Redan), Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/plat-coffee-harare.jpg",
       "badge": "FULL MENU",
       "menu": [
         {
@@ -43825,7 +43825,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 14:00–21:00; Tue–Sun 09:00–21:00",
       "address": "58 Denbigh Ave, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/curry-leaf-restaurant.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -44093,7 +44093,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 11:00–20:30; Sat–Sun 08:00–20:30",
       "address": "29 Fisher Avenue, Rolf Valley, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/garfunkels-on-rolfe.jpg",
       "menu": [],
       "notes": "The family restaurant run by Garfunkels, the Zimbabwean butchery and smallgoods brand, on Fisher Avenue in Rolf Valley."
     },
@@ -44110,7 +44110,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:30–18:00",
       "address": "1 Lindsay House",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/hamburger-hut.jpg",
       "menu": [],
       "notes": "Hamburger Hut, despite the name, is best known for its pies."
     },
@@ -44129,7 +44129,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–23:30",
       "address": "30 Glenara Ave",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/the-grub.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -44197,7 +44197,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Sun 08:30–17:00",
       "address": "29 Montgomery Ave, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/oh-so-scrumptious-caf.jpg",
       "menu": [
         {
           "section": "Brunch",
@@ -44655,7 +44655,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 47,
       "priceLevel": "$$",
       "address": "12 Karigamombe building",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/foodbox-restaurant-karigamombe.jpg",
       "menu": [
         {
           "section": "Rice or Sadza With",
@@ -44718,7 +44718,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 42,
       "priceLevel": "$$",
       "address": "Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/melfort-meat-grill.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -45226,7 +45226,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 14:00–22:00; Tue–Sat 10:00–22:00; Sun 10:00–23:00",
       "address": "24 Rushmere Ln, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/king-restaurant-and-sweets.jpg",
       "menu": [
         {
           "section": "Desi nashta",
@@ -45979,7 +45979,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 00:00–22:00; Tue–Thu 11:30–22:00; Fri–Sat 11:30–00:00; Sun 11:30–22:00",
       "address": "4 Victoria Dr, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-backspace-lounge-grill-and-bar.jpg",
       "menu": [],
       "notes": "The Backspace Lounge Grill & Bar sits just behind Newlands shopping centre, recently renamed from an earlier name that still confuses the gate guards."
     },
@@ -45996,7 +45996,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Sun 09:00–21:00",
       "address": "178 ED Mnangagwa Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/rustic-crust.jpg",
       "menu": [
         {
           "section": "Hot drinks",
@@ -46339,7 +46339,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 07:00–15:30; Fri 07:00–15:00; Sat–Sun Closed",
       "address": "Stand 454, Redan Service Station, Harare Drive, Pomona Business Pk, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/hoff-s.jpg",
       "menu": [
         {
           "section": "Food",
@@ -46433,7 +46433,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:00–21:00",
       "address": "Fisher Ave, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/sushi-shack.jpg",
       "menu": [
         {
           "section": "Sushi specialities",
@@ -46706,7 +46706,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Fri 07:30–15:00; Sat–Sun 07:30–13:00",
       "address": "16 Greendale Ave, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/alfresco-the-bakery.jpg",
       "menu": [],
       "notes": "Alfresco in Greendale draws people in for breakfast, coffee and the chicken mayo sandwich made with seeded bread."
     },
@@ -46724,7 +46724,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 27,
       "priceLevel": "$$",
       "address": "Hyatt Regency Harare The Meikles, cnr Third Street & Jason Moyo Avenue, HarareIndian dinner nightly 18:00–22:00; pool bar by day",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/pool-bar-from-dusk-to-curry-hyatt-regency.jpg",
       "menu": [
         {
           "section": "From Dusk to Curry (dishes $9–$28)",
@@ -46797,7 +46797,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 10:30–20:30",
       "address": "Shop 21, Paddington Square, 178 ED Mnangagwa Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-poke-co-zim.jpg",
       "menu": [
         {
           "section": "Signature bowls (regular / maxi) - served with sticky rice, sesame seeds, spring onion and togarashi spice",
@@ -47115,7 +47115,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Thu 08:00–21:00; Fri–Sat 08:00–22:00; Sun 08:00–21:00",
       "address": "167 Chinhoyi Street",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/meat-grill.jpg",
       "badge": "UNDER $10",
       "menu": [
         {
@@ -47513,7 +47513,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 07:00–17:00; Sat 08:00–13:00; Sun Closed",
       "address": "Driptech Complex, 31–33 Douglas Road, Workington, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-spot-restaurant.jpg",
       "menu": [
         {
           "section": "Menu",
@@ -47541,7 +47541,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 24 hours",
       "address": "72 Ridgeway N, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/signatures-borrowdale.jpg",
       "menu": [
         {
           "section": "Breakfast (07:00–11:30)",
@@ -47849,7 +47849,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Sat 08:00–16:00; Sun Closed",
       "address": "124 ED Mnangagwa Rd, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-food-company.jpg",
       "menu": [
         {
           "section": "Starters and nibbles",
@@ -48253,7 +48253,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Thu 12:00–20:00; Fri–Sun 12:00–21:00",
       "address": "Kiosk 7, Sam Levy's Village, Borrowdale Road, Borrowdale, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/ciao-bella-pizza.jpg",
       "menu": [
         {
           "section": "Pizza (Large / Small)",
@@ -48374,7 +48374,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Tue–Fri 12:00 till late",
       "address": "Corner Maasdorp Avenue & 2nd Street, Belgravia, Harare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/miamia.jpg",
       "badge": "NEW NOV 2026",
       "menu": [
         {
@@ -48647,7 +48647,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Daily 08:00–00:00",
       "address": "359 Glen Helen Way, Glen Lorne, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/coconut-lounge.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -50080,7 +50080,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Wed 11:30–21:30; Thu 11:30–22:30; Fri–Sat 11:30–23:30; Sun 11:30–21:30",
       "address": "76 Ridgeway N, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/old-rock-caf.jpg",
       "menu": [
         {
           "section": "Warm up and sides",
@@ -50809,7 +50809,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Sun–Wed 06:00–21:00; Thu–Sat 07:00–22:00; public holidays 07:00–21:00",
       "address": "Shop 2, Cardinals Corner, cnr Harare Drive & ED Mnangagwa Road, Chisipite, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/doppio-zero-harare.jpg",
       "menu": [
         {
           "section": "Breakfast: Healthy Choices",
@@ -52372,7 +52372,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 09:30–20:00",
       "address": "Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/la-pizzeria.jpg",
       "menu": [
         {
           "section": "Veggie pizza",
@@ -52695,7 +52695,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Tue Closed; Wed–Fri 11:00–20:00; Sat–Sun 11:00–21:00",
       "address": "Golf Estate, 1 Fairway Dr, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/sushimania-zw.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -52914,7 +52914,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 09:30–19:30",
       "address": "180 Arcturus Road",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/kings-pizza-ipk-kamfinsa.jpg",
       "menu": [
         {
           "section": "Pizza (Small)",
@@ -52974,7 +52974,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–20:00",
       "address": "70 Cork Road, Avondale, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/padanda-restaurant.jpg",
       "menu": [
         {
           "section": "Sadza & Relish",
@@ -53113,7 +53113,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 09:00–21:00; Sun Closed",
       "address": "Shop 1, Kamfinsa Shopping Centre, Greendale, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/pogo-s-great-pizza-and-chicken-greendale.jpg",
       "menu": [
         {
           "section": "Pizzas (medium / large)",
@@ -53386,7 +53386,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon Closed; Tue–Sat 12:00–23:30; Sun 12:00–22:30",
       "address": "Sam Levy's Village, Borrowdale Rd, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/smokey-beatz.jpg",
       "menu": [
         {
           "section": "Small bites",
@@ -53780,7 +53780,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "Village Walk, Borrowdale Road, Borrowdale, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/rocomamas-borrowdale.jpg",
       "menu": [
         {
           "section": "Get Rockin (Southern Fried Chicken Strips)",
@@ -54213,7 +54213,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 08:00–16:00; Sat 08:00–12:00; Sun Closed",
       "address": "84 Pendennis Rd, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-brush-and-bean.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -54526,7 +54526,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Wed 11:00–20:00; Thu–Sat 11:00–21:00; Sun 11:00–20:00",
       "address": "170 The Chase, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/sushi-shack-groombridge.jpg",
       "menu": [
         {
           "section": "Sushi classics",
@@ -54684,7 +54684,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 06:30–19:00; Sun 08:00–16:00",
       "address": "60 Bedford Road, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-second-story.jpg",
       "menu": [
         {
           "section": "Coffee-free drinks",
@@ -54813,7 +54813,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 08:00–18:00; Fri 09:00–20:00; Sat–Sun Closed",
       "address": "5 Harrow Rd",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/mbuva-restaurant-and-bar.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -55103,7 +55103,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$$",
       "address": "Cresta Lodge, cnr Samora Machel Avenue East & Mutare Road, Msasa, HarareBreakfast, lunch and dinner daily",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/chatters-restaurant-and-bar-cresta-lodge.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -55360,7 +55360,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu & Sun 07:30–21:00; Fri–Sat 07:30–22:00",
       "address": "Paddington Square, 178 ED Mnangagwa Road, Lewisam, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/the-alibi-bar-and-grill.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -55439,7 +55439,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 10:00–19:00; Fri 10:00–21:00; Sat 10:00–19:00; Sun Closed",
       "address": "Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/purple-olives-restaurant.jpg",
       "menu": [
         {
           "section": "Chicken dishes",
@@ -55867,7 +55867,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$",
       "address": "Shop 12, The Qube Lifestyle Centre, 67 Selous Avenue, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/chico-chicu-s.jpg",
       "menu": [
         {
           "section": "Mexicrave",
@@ -55965,7 +55965,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Tue–Thu 11:00–20:00; Fri–Sat 11:00–20:30; Sun 11:00–17:00; closed Mon",
       "address": "Queen of Hearts, 1 Hurworth Road, Highlands, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/oh-so-sushi-at-queen-of-hearts.jpg",
       "menu": [
         {
           "section": "Poke Bowls",
@@ -56004,7 +56004,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$$",
       "address": "Rainbow Towers Hotel, 1 Pennefather Avenue, HarareDinner 18:30–22:00 (booking advised)",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/kombahari-at-rainbow-towers.jpg",
       "menu": [
         {
           "section": "Teppanyaki",
@@ -56063,7 +56063,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Wed 07:30–16:30; Thu–Sat 07:30–22:00; Sun 10:00–19:00",
       "address": "Chisi Walk, 15 Shortheath Road, Chisipite, Harare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/three-by-jo.jpg",
       "menu": [],
       "notes": "Three By Jo opened at the Chisi Walk garden complex in Chisipite in mid-2026 and has drawn quick praise for breakfast."
     },
@@ -56081,7 +56081,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$",
       "address": "Angwa (S.J. Khama) Street, between Nelson Mandela & Kwame Nkrumah Avenues, Harare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/cafe-delights.jpg",
       "menu": [
         {
           "section": "Food",
@@ -56149,7 +56149,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Fri–Sun 12:00–14:30 & 18:00–21:30; Mon 12:00–14:30; closed Tue–Thu",
       "address": "2 Cecil Rhodes Drive, Newlands, Harare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-sitar.jpg",
       "menu": [],
       "notes": "One of Harare's longest-running Indian restaurants, in a house on Cecil Rhodes Drive in Newlands."
     },
@@ -56166,7 +56166,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 08:30–18:00; Sun 08:30–17:00",
       "address": "Greenfields Shopping Centre, cnr ED Mnangagwa & Arcturus Roads, Harare (also Highland Park and Arundel Village)",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/h-town-gelato.jpg",
       "menu": [
         {
           "section": "Gelato",
@@ -56201,7 +56201,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00 (busiest Saturday afternoons)",
       "address": "Hillside Shopping Centre, Southey Road, Hillside, Harare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/pahuku.jpg",
       "menu": [
         {
           "section": "Braai (typical prices, Aug 2026)",
@@ -56244,7 +56244,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–21:00",
       "address": "Fife Street Complex, cnr 10th Avenue & Fife Street, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/haefelis-bulawayo.jpg",
       "badge": "MOST REVIEWED",
       "menu": [],
       "notes": "Haefelis in Bulawayo's Fife Street Complex is a bakery and restaurant reviewers return to for breakfast, pastries and pizza."
@@ -56264,7 +56264,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 12:00–21:00; Sun 12:00–18:00",
       "address": "26 Livingstone Road, Bulawayo",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/mozambik-bulawayo.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -56883,7 +56883,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 2363,
       "priceLevel": "$",
       "address": "Jason Moyo Street, Bulawayo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/nando-s-jason-moyo.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -57225,7 +57225,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:30–late",
       "address": "Busters Sports Club, Fairbridge Way, Bulawayo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/the-smokehouse-bulawayo.jpg",
       "badge": "FAVOURITE",
       "menu": [
         {
@@ -57304,7 +57304,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 1247,
       "priceLevel": "$$",
       "address": "146 Matopos Road, cnr Moffat Avenue, Bulawayo",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/cresta-churchill.jpg",
       "menu": [
         {
           "section": "Inglenook Appetisers",
@@ -57480,7 +57480,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Tue–Sat 12:00–21:00 · Sun 12:00–15:00 (Mon closed)",
       "address": "Shop 2, Zonkizizwe Shopping Centre, Hillside Road, BulawayoClosed Mondays",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/roosters-pub-grill.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -58224,7 +58224,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "36 Cecil Avenue, Hillside, Bulawayo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/buffalo-hills-spur-zimbabwe.jpg",
       "menu": [
         {
           "section": "Get Hooked on the Perfect Pair",
@@ -58383,7 +58383,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 07:30–18:30; Sat–Sun 08:00–17:00",
       "address": "Shop 3, Zonkizizwe Shopping Centre, Hillside Road, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/brooks-cafe.jpg",
       "menu": [
         {
           "section": "Mains",
@@ -58523,7 +58523,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 08:00–16:00; Sat 08:00–14:00; Sun closed",
       "address": "92 Josiah Tongogara Street, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/indaba-book-cafe.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -58601,7 +58601,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 09:00–22:00",
       "address": "Cnr 11th Avenue & George Silundika Street, Bulawayo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/carne-casa.jpg",
       "menu": [
         {
           "section": "House Appetisers",
@@ -58743,7 +58743,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 332,
       "priceLevel": "$",
       "address": "129 Josiah Tongogara Street (between 13th & 14th Avenue), Bulawayo08:00–16:00",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/middy-s-coffee-shop.jpg",
       "menu": [
         {
           "section": "Breakfast & Brunch",
@@ -58956,7 +58956,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 12:00–00:00",
       "address": "101a Robert Mugabe Way, cnr 10th Avenue, Bulawayo",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/zarah-lounge.jpg",
       "menu": [],
       "notes": "Zarah Lounge, on Robert Mugabe Way in central Bulawayo, is a bar and dining spot Banele (March 2019) dubbed “The beach in the city”."
     },
@@ -58974,7 +58974,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00",
       "address": "82 Jason Moyo Street, Bulawayo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/rocomamas-bulawayo-jason-moyo-road.jpg",
       "menu": [
         {
           "section": "Get Rockin (Southern Fried Chicken Strips)",
@@ -59462,7 +59462,7 @@ window.MOTO_DINE_DATA = {
       "rating": 4.1,
       "reviews": 299,
       "priceLevel": "$$",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/dee-noe-deli-and-grill.jpg",
       "menu": [
         {
           "section": "Sadza / Rice With",
@@ -59516,7 +59516,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 07:00–21:00",
       "address": "10 Pauling Road, cnr 8th Avenue, Suburbs, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-bowery-cafe.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -59585,7 +59585,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00",
       "address": "54 Park Road, Bulawayo",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/garden-bistro.jpg",
       "menu": [
         {
           "section": "Fish",
@@ -59712,7 +59712,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 254,
       "priceLevel": "$$",
       "address": "Twelfth Avenue, BulawayoNightclub, 19:00–05:00",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/cosmopolitan-vip-club-bulawayo.jpg",
       "menu": [],
       "notes": "Cosmopolitan VIP Club on Twelfth Avenue runs as a nightclub from 19:00 to 05:00, and reviewers talk about the music, décor and drinks rather than a kitchen."
     },
@@ -59731,7 +59731,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Wed–Sat 08:00–16:00; Sun 08:00–15:00; Mon–Tue closed",
       "address": "Cnr Oak Avenue & 12th Avenue Extension, River Estate, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/earth-caf.jpg",
       "menu": [],
       "notes": "Earth Café sits off 12th Avenue in Bulawayo's River Estate, leaning into its name with earthy decor and dish names to match."
     },
@@ -59748,7 +59748,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 07:30–16:30; Sat–Sun Closed",
       "address": "6 Hull Road, Bulawayo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/ginge-s-takeaway.jpg",
       "badge": "BUDGET GEM",
       "menu": [
         {
@@ -60016,7 +60016,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 209,
       "priceLevel": "$$",
       "address": "Leopold Takawira Avenue, Bulawayo11:00–21:00",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/shangri-la-restaurant.jpg",
       "menu": [],
       "notes": "Shangri La on Leopold Takawira Avenue is a Chinese restaurant that reviewers say rewards ordering the right dishes."
     },
@@ -60034,7 +60034,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 18:00–21:00; Sun Closed",
       "address": "Busters Sports Club (Combined Old Boys), 54 Fairbridge Way, Bulawayo",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/the-kraal-pizza-grill.jpg",
       "menu": [],
       "notes": "The Kraal, run out of Busters Sports Club in Ilanda, is known for its pizza and grilled meat."
     },
@@ -60051,7 +60051,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "Cnr 12th Avenue & Jason Moyo Street, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/epic-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast Meal",
@@ -60104,7 +60104,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00",
       "address": "Josiah Tongogara Street, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/dickies-restaurant.jpg",
       "menu": [],
       "notes": "Dickies, on Josiah Tongogara Street in Bulawayo, serves traditional Zimbabwean dishes without a printed menu: staff describe what's available that day."
     },
@@ -60120,7 +60120,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 157,
       "priceLevel": "$$$",
       "address": "Banff Lodge Hotel, 35 Banff Road, Hillside, BulawayoDinner 18:30–21:00",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/new-orleans-restaurant.jpg",
       "menu": [],
       "notes": "New Orleans sits in the grounds of Banff Lodge Hotel in Hillside, and pizza is the dish most reviewers name first."
     },
@@ -60139,7 +60139,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon 10:30–16:30; Sun 09:00–15:00 (other days vary)",
       "address": "10th Avenue, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-roasted-bean.jpg",
       "menu": [
         {
           "section": "Beverages - Tea",
@@ -60934,7 +60934,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sun 12:00–22:00",
       "address": "Zonkizizwe Shopping Complex, Hillside Road, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/king-s-kraal.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -61121,7 +61121,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 97,
       "priceLevel": "$",
       "address": "Shop 15c, Imbali Mall, 88 Robert Mugabe Way, Bulawayo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/halisi-grill-takeaway-bulawayo.jpg",
       "menu": [
         {
           "section": "Chicken & Chips",
@@ -61272,7 +61272,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 96,
       "priceLevel": "$",
       "address": "Jacaranda Walk, Clark Road, Suburbs, Bulawayo09:00–16:00",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/zen-cafe.jpg",
       "menu": [
         {
           "section": "All Day Breakfast",
@@ -61464,7 +61464,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 92,
       "priceLevel": "$",
       "address": "120 Jason Moyo Street, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-pantry.jpg",
       "menu": [],
       "notes": "The Pantry on Jason Moyo Street is known as much for its bakery counter as its menu."
     },
@@ -61481,7 +61481,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 09:00–17:00; Sat 09:00–14:00",
       "address": "34 Burns Drive, Malindela, Bulawayo",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/verandah-cafe.jpg",
       "menu": [
         {
           "section": "Hot Drinks",
@@ -61529,7 +61529,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Mon Closed; Tue–Sun 10:00–18:00",
       "address": "12 Lavinia Road, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/la-kreme-restaurant.jpg",
       "menu": [],
       "notes": "La Kreme in Bulawayo runs as an appointment dining experience, often a set multi-course dinner in a garden setting under the stars."
     },
@@ -61545,7 +61545,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 74,
       "priceLevel": "$$",
       "address": "Francis Warren Rd, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/k-ri-studio-caf.jpg",
       "menu": [
         {
           "section": "Breakfast (9am to 2pm)",
@@ -62005,7 +62005,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 61,
       "priceLevel": "$$",
       "hours": "Mon–Fri 11:00–20:00; Sat–Sun 11:00–21:00",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/hillside-walk.jpg",
       "menu": [
         {
           "section": "Say Moooo!!!",
@@ -62073,7 +62073,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 11:00–20:00; Fri–Sat 11:00–21:00; Sun 11:00–19:00",
       "address": "50A Leander Ave, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/raj-mahal-indian-restaurant-byo.jpg",
       "menu": [
         {
           "section": "Non veg starters",
@@ -62303,7 +62303,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Tue–Fri 08:00–16:00; Sat 08:00–14:00; Sun–Mon closed",
       "address": "White Star Farm, Whitestones Way, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/simply-delicious.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -62796,7 +62796,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 10:00–22:00; Sun 08:00–22:00",
       "address": "101B/102 Robert Mugabe Way (between 10th & 11th Avenue), Bulawayo",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/ja-dijo-restaurant.jpg",
       "badge": "FULL MENU",
       "menu": [
         {
@@ -63117,7 +63117,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 11:00–21:00",
       "address": "83 Cecil Avenue, Hillside, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/active-sushi-hillside.jpg",
       "menu": [
         {
           "section": "English Menu",
@@ -63490,7 +63490,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Tue–Sat 09:00–15:30",
       "address": "National Gallery, 75 Joshua Nkomo Street (cnr Leopold Takawira Avenue), Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/hideout-cafe.jpg",
       "badge": "FULL MENU",
       "menu": [
         {
@@ -63664,7 +63664,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$",
       "address": "128 Robert Mugabe Way, between 13th & 14th Avenue, Bulawayo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/fresh-traditional-restaurant.jpg",
       "menu": [
         {
           "section": "Traditional Meats",
@@ -63860,7 +63860,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Wed 08:00–21:00; Thu 08:00–21:30; Fri–Sat 08:00–22:00; Sun 08:00–21:00",
       "address": "Robert Mugabe Way, between 5th & 6th Avenue, Bulawayo",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/urban-grill-restaurant-shisanyama-and-bar.jpg",
       "menu": [
         {
           "section": "Menu",
@@ -63909,7 +63909,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 10:00–18:00; Tue–Thu 07:30–18:00; Fri–Sat 07:30–19:00; Sun 10:00–19:00",
       "address": "Playville Planet, 142 George Silundika Street (between 14th & 15th Avenue), Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/playville-cafe.jpg",
       "menu": [
         {
           "section": "Space Subs",
@@ -63966,7 +63966,7 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 0,
       "priceLevel": "$$",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/grand-acade-centre.jpg",
       "menu": [
         {
           "section": "Pizza",
@@ -64232,7 +64232,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 06:30–22:00 (breakfast 06:30–10:30, lunch 12:30–15:30, dinner 19:00–22:00)",
       "address": "Holiday Inn Bulawayo, Milnerton Drive, Ascot, Bulawayo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/phumulani-restaurant-holiday-inn-bulawayo.jpg",
       "menu": [
         {
           "section": "Hot Entrées",
@@ -64338,7 +64338,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$",
       "address": "18 Plumtree Road, Belmont, Bulawayo",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/willsgrove-food-market.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -64900,7 +64900,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$",
       "address": "38 Ann Page Avenue, Bulawayo11:00–22:00",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-dragon-eats-pub-and-grill.jpg",
       "menu": [
         {
           "section": "English Main",
@@ -64990,7 +64990,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–21:30 (breakfast 08:00–11:00, lunch 12:00–17:00, dinner 18:00–21:30)",
       "address": "Batoka Gorge, Victoria Falls Bridge Road, Victoria Falls",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/the-lookout-cafe-wild-horizons.jpg",
       "badge": "ICONIC VIEW",
       "menu": [
         {
@@ -65230,7 +65230,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:00 until late",
       "address": "Corner Livingstone Way & Adam Stander Drive, Victoria Falls",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-three-monkeys-restaurant-bar-victoria-falls.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -65666,7 +65666,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 2149,
       "priceLevel": "$$$",
       "address": "1 Mallet Drive, Victoria Falls",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/the-victoria-falls-hotel.jpg",
       "menu": [
         {
           "section": "The Livingstone Room - Starters",
@@ -65779,7 +65779,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Daily 19:00–22:00 (bookings recommended)",
       "address": "Victoria Falls Safari Lodge estate, 471 Squire Cummings Road, Victoria Falls",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/the-boma-dinner-drum-show.jpg",
       "badge": "EXPERIENCE",
       "menu": [
         {
@@ -65828,7 +65828,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 998,
       "priceLevel": "$$",
       "address": "411 Livingstone Way, Victoria Falls",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/ilala-lodge-hotel.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -66076,7 +66076,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 732,
       "priceLevel": "$$$",
       "address": "471 Squire Cummings Road, Victoria Falls",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/victoria-falls-safari-club.jpg",
       "menu": [],
       "notes": "Victoria Falls Safari Club's restaurant and lounge overlook a watering hole that draws wildlife into view during meals, and reviewers treat dinner as part of the show."
     },
@@ -66093,7 +66093,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 09:00–21:00; Sat–Sun 08:00–21:00",
       "address": "Zambezi Drive, Victoria Falls",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/baines-restaurant.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -66356,7 +66356,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 381,
       "priceLevel": "$$",
       "address": "1406 Reynard Road, Victoria Falls",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/batonka-guest-lodge.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -66419,7 +66419,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 375,
       "priceLevel": "$$",
       "address": "553 Mopane Street, Victoria Falls",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/shongwe-lookout.jpg",
       "menu": [
         {
           "section": "Lunch",
@@ -66575,7 +66575,7 @@ window.MOTO_DINE_DATA = {
       "rating": 4.7,
       "reviews": 367,
       "priceLevel": "$$",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/palm-river-hotel.jpg",
       "menu": [
         {
           "section": "Lite Bites",
@@ -66668,7 +66668,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Lunch 12:30–14:30 · Dinner 18:30–22:00",
       "address": "Chinotimba Township, Victoria FallsLunch 12:30–14:30; dinner 18:30–22:00 (bookings essential)",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/dusty-road-township-experience.jpg",
       "menu": [
         {
           "section": "Lunch Menu (Township Experience)",
@@ -66697,7 +66697,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 10:00–22:00, including holidays",
       "address": "Landela Complex, Livingstone Way, Victoria Falls",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/zulu-bistro-bar.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -66850,7 +66850,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily breakfast 06:45–10:00, lunch 12:30–14:00, dinner 19:00–22:00 (bookings essential)",
       "address": "Victoria Falls Safari Lodge, 471 Squire Cummings Road, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/makuwa-kuwa-restaurant.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -66960,7 +66960,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00",
       "address": "Shop 1 Centre, corner of Livingstone Way and Parkway Drive, Victoria Falls",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/marula-cafe.jpg",
       "menu": [
         {
           "section": "Salads",
@@ -67474,7 +67474,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Sun–Wed 9am–10pm; Thu–Sat 9am–11pm",
       "address": "Sawanga Mall, Pioneer Road, Victoria Falls",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/nando-s-victoria-falls.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -67812,7 +67812,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 214,
       "priceLevel": "$$",
       "address": "Rest Camp, Parkway Drive, Victoria Falls",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/restos-bar-grill.jpg",
       "menu": [
         {
           "section": "Starters / Sides",
@@ -67920,7 +67920,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 11:30–21:30",
       "address": "1392 Park Way Drive, Victoria Falls",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/zambezi-house.jpg",
       "menu": [],
       "notes": "Zambezi House sits on the riverbank on Park Way Drive, and the wildlife on the lawn gets mentioned as often as the food."
     },
@@ -67939,7 +67939,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 12:00 until late",
       "address": "270 Adam Stander Drive, Victoria Falls",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-smokehouse-at-river-brewery-victoria-falls.jpg",
       "menu": [
         {
           "section": "Tapas / Starters",
@@ -69048,7 +69048,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 07:00–20:30",
       "address": "659 Manyika Road, corner Manyika and Reynard Road, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-social-kitchen-victoria-falls.jpg",
       "menu": [
         {
           "section": "Something Light",
@@ -69217,7 +69217,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 06:00–18:00",
       "address": "Visitors Centre, Livingstone Way, Victoria Falls",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-rainforest-cafe.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -69372,7 +69372,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 8am–4pm",
       "address": "Shop 11, Elephant's Walk Shopping & Artist Village, 273 Adam Stander Drive, Victoria Falls",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/brooks-cafe-and-deli-vic-falls.jpg",
       "badge": "FULL MENU",
       "menu": [
         {
@@ -69916,7 +69916,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 10:00–23:00",
       "address": "EL 11 Landela Complex, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/goat-at-mama-africa-restaurant-victoria-falls.jpg",
       "menu": [
         {
           "section": "Bar Snacks",
@@ -70064,7 +70064,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 07:00–21:00",
       "address": "310 Parkway Drive, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/la-piazza-victoria-falls.jpg",
       "menu": [],
       "notes": "La Piazza on Parkway Drive combines a restaurant, sushi kitchen and butcher's shop under one open-air roof, and reviewers treat it as their go-to for repeat visits."
     },
@@ -70081,7 +70081,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 06:30–21:30",
       "address": "Ilala Lodge Hotel, 411 Livingstone Way, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-cassia-restaurant.jpg",
       "menu": [
         {
           "section": "Lunch Menu",
@@ -70303,7 +70303,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 108,
       "priceLevel": "$$",
       "address": "Shop 10 Sopers Arcade, Parkway Drive, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/pure-africa.jpg",
       "menu": [
         {
           "section": "Dining Experiences",
@@ -70341,7 +70341,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily breakfast 06:30–10:00; buffet dinner 19:00–22:00 with dance show",
       "address": "The Victoria Falls Hotel, 1 Mallet Drive, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/jungle-junction-restaurant.jpg",
       "menu": [],
       "notes": "Jungle Junction is the buffet restaurant at the Victoria Falls Hotel, and dinner comes with game meats and a dance show."
     },
@@ -70359,7 +70359,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 07:00–22:00",
       "address": "Opposite National Railways of Zimbabwe, Victoria Falls",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/comfort-pub-and-grill.jpg",
       "menu": [],
       "notes": "Comfort Pub and Grill, opposite the railway station in Victoria Falls, is a locals' spot rather than a tourist one."
     },
@@ -70376,7 +70376,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 11:00–22:00",
       "address": "66 Courtney Crescent, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/nyota-zimbabwean-cuisine.jpg",
       "menu": [],
       "notes": "Nyota is a family-run backyard restaurant in Victoria Falls that serves a home-cooked buffet rather than a printed menu."
     },
@@ -70392,7 +70392,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 48,
       "priceLevel": "$$",
       "hours": "Mon–Thu Closed; Fri–Sun 12:00–22:00",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/mosi-grill.jpg",
       "menu": [
         {
           "section": "Tshisanyama - single packs",
@@ -70557,7 +70557,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 11:00–21:00",
       "address": "N1 Hotel, 738 Adam Stander Drive, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/active-sushi-victoria-falls.jpg",
       "menu": [
         {
           "section": "Main Course - Beef",
@@ -71156,7 +71156,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon 00:00–06:00, 08:30–20:00; Tue–Sat 08:30–20:00; Sun 09:30–00:00",
       "address": "1 Mosi-oa-Tunya Way, Railway Reserve (next to the Rainforest car park), Victoria Falls",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/malonga-cafe.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -71549,7 +71549,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily breakfast 07:30–11:00, lunch 12:00–14:30, dinner 18:00–22:30",
       "address": "Anantara Stanley & Livingstone, Old Ursula Road, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/1871-restaurant-at-anantara-stanley-livingstone.jpg",
       "menu": [],
       "notes": "1871 at Anantara Stanley & Livingstone sits beside a watering hole, and dining while giraffes, impalas or elephants come to drink is what reviewers describe first."
     },
@@ -71566,7 +71566,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 33,
       "priceLevel": "$$",
       "address": "416 Adam Stander Dr",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/haochi-chinese-bistro.jpg",
       "menu": [
         {
           "section": "Appetizers and street food",
@@ -71797,7 +71797,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–20:00",
       "address": "306 Park Way, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-little-monkey-takeaway.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -71984,7 +71984,7 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 23,
       "priceLevel": "$$",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/buffalo-cafe.jpg",
       "menu": [
         {
           "section": "Light meals and salads",
@@ -72687,7 +72687,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily; beverages 10:00–22:00, all-day menu 11:00–22:00, high tea 15:00–17:00 (non-residents pre-book)",
       "address": "The Victoria Falls Hotel, 1 Mallet Drive, Victoria Falls",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/stanley-s-terrace.jpg",
       "menu": [
         {
           "section": "Small Plates",
@@ -72885,7 +72885,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 06:00–18:00; Sat Closed; Sun 06:00–18:00",
       "address": "539 Reynard Road, Victoria Falls",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/loretta-s-coffee-and-smoothie-caravan.jpg",
       "menu": [
         {
           "section": "Coffee",
@@ -73079,7 +73079,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 11:00–20:30",
       "address": "N1 Hotel, 266 Adam Stander Drive, Victoria Falls",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/masala-mosi-restaurant.jpg",
       "menu": [
         {
           "section": "Indian - Vegetarian Starters",
@@ -73516,7 +73516,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$$",
       "address": "283 Holland Road Shop No",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/bajayi-banzala.jpg",
       "menu": [
         {
           "section": "African Mains",
@@ -73620,7 +73620,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$$",
       "address": "Cresta Sprayview Hotel, Victoria Falls",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/sango-restaurant-cresta-sprayview.jpg",
       "menu": [
         {
           "section": "The Terrace Dinner Menu",
@@ -73817,7 +73817,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 770,
       "priceLevel": "$$$",
       "address": "Bvumba Road, Bvumba (approx. 30 km from Mutare)",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/leopard-rock-hotel.jpg",
       "badge": "BVUMBA ICON",
       "menu": [],
       "notes": "Leopard Rock Hotel sits high in the Bvumba mountains outside Mutare, and reviewers who dine here tend to praise the setting and staff ahead of the food itself."
@@ -73836,7 +73836,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sun 9am–10pm",
       "address": "32 Second Ave, Mutare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/nando-s-mutare.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -74175,7 +74175,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 10:00–22:00",
       "address": "Champion Mine Road, Odzi (approx. 28 km from Mutare)",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/musangano-lodge.jpg",
       "badge": "TOP RATED",
       "menu": [
         {
@@ -74794,7 +74794,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$$",
       "hours": "Wed–Sun 10:00–17:00 (closed Mon & Tue)",
       "address": "Bvumba Road, Bvumba, Mutare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/tony-s-coffee-shop.jpg",
       "badge": "4.8★ BVUMBA",
       "menu": [
         {
@@ -75248,7 +75248,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 07:00–22:00",
       "address": "66 Second Street, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/mimach-restaurant.jpg",
       "menu": [],
       "notes": "Mimach on Second Street in Mutare has built its name on one item: the shawarma wrap."
     },
@@ -75268,7 +75268,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 09:00–22:30",
       "address": "5 Hosgood Avenue, Mutare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/portuguese-club.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -75461,7 +75461,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–20:00",
       "address": "2MHC+P5C, Target Area, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/kwafatso-kusadza.jpg",
       "menu": [],
       "notes": "KwaFatso kusadza in Mutare's CBD serves traditional Zimbabwean meals from a shaded outdoor eating area."
     },
@@ -75477,7 +75477,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 172,
       "priceLevel": "$$",
       "address": "122 Jason Moyo Drive, Mutare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/hillside-sports-club.jpg",
       "menu": [
         {
           "section": "Beef Dishes",
@@ -75565,7 +75565,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 08:00–23:00; Sun 09:00–20:00",
       "address": "97 Fourth Street, Mutare",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/franco-foods.jpg",
       "menu": [
         {
           "section": "Menu",
@@ -75659,7 +75659,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 08:00–17:00, Sun closed",
       "address": "29 First Street, Mutare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/zimbo-s-cafe.jpg",
       "menu": [
         {
           "section": "Brekkie-on-the-go",
@@ -75824,7 +75824,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 10:00–22:00",
       "address": "10 Taylor Ave",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/cafe-alana-very-classic-dishes-keep-it-up.jpg",
       "menu": [
         {
           "section": "Platters Boards",
@@ -75982,7 +75982,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 07:30–21:00, Sun 07:30–20:00",
       "address": "62 Fourth Street, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/mi-casa.jpg",
       "menu": [],
       "notes": "Mi Casa on Fourth Street serves traditional Zimbabwean dishes, and sadza is what regulars mention most."
     },
@@ -75999,7 +75999,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 11:00–20:00",
       "address": "17 Edward Road, Florida, Mutare",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/the-departure-lounge.jpg",
       "menu": [],
       "notes": "The Departure Lounge is a garden restaurant in Mutare's Florida suburb, and portion size is the running theme in its reviews."
     },
@@ -76016,7 +76016,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 09:00–20:00, Sat 09:30–21:30, Sun 12:30–20:00",
       "address": "8 Aerodrome Road, cnr Umsasa Street, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/bolima-family-restaurant.jpg",
       "menu": [],
       "notes": "Bolima Family Restaurant in Mutare's Utopia suburb has built a following on its prawns and its atmosphere."
     },
@@ -76033,7 +76033,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00",
       "address": "103 Herbert Chitepo Street, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/skyview-city-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfasts",
@@ -76356,7 +76356,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 08:00–21:00, Sun 09:00–19:00",
       "address": "Telephone Exchange, Simon Mazorodze Road, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/cavery-restaurant-mutare.jpg",
       "menu": [],
       "notes": "Cavery Restaurant, tucked next to the Telephone Exchange on Simon Mazorodze Road in Mutare, is known for braai and traditional Zimbabwean plates rather than atmosphere."
     },
@@ -76373,7 +76373,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00",
       "address": "149 Third Street, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-dock-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -76765,7 +76765,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 62,
       "priceLevel": "$$",
       "address": "Murambi Gardens nursery, 19 Jason Moyo Drive, Murambi, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/hivu-bistro.jpg",
       "menu": [
         {
           "section": "Light",
@@ -76954,7 +76954,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "Vintcent Avenue, Darlington, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/kapoto-restaurant-mutare.jpg",
       "menu": [
         {
           "section": "Meats",
@@ -77102,7 +77102,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 08:00–22:00",
       "address": "11 Laurenceville Road, Bvumba, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/pamujinga.jpg",
       "menu": [
         {
           "section": "Salads",
@@ -77265,7 +77265,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 35,
       "priceLevel": "$",
       "address": "111 Second St",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/annalie-s-cafe-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -77587,7 +77587,7 @@ window.MOTO_DINE_DATA = {
       "rating": 4,
       "reviews": 35,
       "priceLevel": "$$",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/nandi-s-burger-bar.jpg",
       "menu": [
         {
           "section": "Beverages",
@@ -77886,7 +77886,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 09:00–20:00, Sat–Sun 09:00–18:30",
       "address": "73 Second Street, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/fatso-food.jpg",
       "menu": [
         {
           "section": "Board",
@@ -77984,7 +77984,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 12:00–00:00",
       "address": "16 Jeffreys Road, Morningside, Mutare",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/westwood-cafe.jpg",
       "menu": [
         {
           "section": "Burgers (toppings $1 each: egg, bacon, cheese, ham, mushroom sauce)",
@@ -78271,7 +78271,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 25,
       "priceLevel": "$$",
       "address": "A3 (Harare road), near Christmas Pass, Mutare09:00–16:00",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/sabi-star.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -78420,7 +78420,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–21:30",
       "address": "69–71 First Street, Mutare (behind Victory House, near Zuva)",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/bistro-grill-n-wash.jpg",
       "menu": [
         {
           "section": "Grilled",
@@ -78539,7 +78539,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily from 09:00 until late",
       "address": "Portuguese Recreational Club, 5 Hosgood Avenue, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/asian-basket-mutare.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -78941,7 +78941,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Open daily",
       "address": "Caravan Park, Christmas Pass, Mutare",
-      "image": "./assets/dine-pizza.jpg",
+      "image": "./assets/photos/pizza-pavillion-n-grill.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -79493,7 +79493,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 0,
       "priceLevel": "$$",
       "address": "93 Herbert Chitepo Street, Mutare",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/halal-house.jpg",
       "menu": [
         {
           "section": "Teas & Hot Drinks",
@@ -79847,7 +79847,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily from 08:00",
       "address": "79 Second Street, Mutare (behind Uptown Car Sale)",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/drive-and-dine-restaurant-and-grills.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -79911,7 +79911,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 09:00–22:00; Fri–Sat 09:00–23:00; Sun 09:00–22:00",
       "address": "Stand 61, Seventh Street, Gweru",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/nando-s-gweru.jpg",
       "menu": [
         {
           "section": "Starters",
@@ -80248,7 +80248,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 755,
       "priceLevel": "$$",
       "address": "Lot 1 Bon Brae Farm, Christmas Gift, Harare Road (A5), GweruBar & restaurant daily 7am–9:30pm",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/the-village-lodge.jpg",
       "menu": [],
       "notes": "The Village Lodge outside Gweru pairs a hotel and conference centre with a restaurant known locally for its Chinese menu."
     },
@@ -80266,7 +80266,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 484,
       "priceLevel": "$$",
       "address": "100 Carodine Road, Daylesford, Gweru (Gweru–Shurugwi road)",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-suburban-village.jpg",
       "menu": [
         {
           "section": "Christmas Menu (Dec 25, from noon)",
@@ -80418,7 +80418,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 389,
       "priceLevel": "$$",
       "address": "11 Bradley Plots, Gweru",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/bradley-gardens-lodge.jpg",
       "menu": [],
       "notes": "Bradley Gardens Lodge in Gweru gets consistent praise for its garden setting and staff, with reviewers naming individual team members."
     },
@@ -80437,7 +80437,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 9am–11pm, Sun 9am–10pm",
       "address": "8452 Megawatt Complex, Bulawayo Road, Gweru",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/lesvigo-cafe-and-grill-gweru.jpg",
       "menu": [
         {
           "section": "Pastries and bites",
@@ -80645,7 +80645,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 10am–12am",
       "address": "85 Ninth St, Gweru",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-black-pearl-cafe-zw.jpg",
       "menu": [],
       "notes": "The Black Pearl Cafe in Gweru works more as a nightlife spot than a daytime cafe, with jazz on Thursdays and a resident DJ for parties."
     },
@@ -80663,7 +80663,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Thu 9am–6pm, Fri–Sat 10am–8pm, Sun 12pm–5:30pm",
       "address": "Coventry Rd, Gweru",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/coffee-hub.jpg",
       "menu": [
         {
           "section": "Rise and dine",
@@ -80918,7 +80918,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 8:30am–9pm, Sun 9am–9:30pm",
       "address": "Corner J. Tongogara Ave & Seventh St, Gweru",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/milan-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast classics",
@@ -82316,7 +82316,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Thu 12pm–8pm, Fri 12pm–9pm, Sat–Sun 12pm–10pm",
       "address": "11 Bradley Plots, Gweru (at Bradley Gardens Lodge)",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-bradley-experience.jpg",
       "badge": "4.7★",
       "menu": [
         {
@@ -82545,7 +82545,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 9am–6pm, Sun 12pm–6pm",
       "address": "791 Corner Fifth Street & Jason Moyo Ave, Gweru",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/garden-city-restaurant.jpg",
       "menu": [],
       "notes": "Garden City Restaurant on the corner of Fifth Street and Jason Moyo Avenue in Gweru draws diners for sadza and grilled bones in a relaxed, garden-style setting."
     },
@@ -82563,7 +82563,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 8am–5pm",
       "address": "73 Kopje Rd",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-pallet-garden-cafe.jpg",
       "menu": [
         {
           "section": "Breakfast (until 11:30am)",
@@ -82772,7 +82772,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Sat 8am–6pm",
       "address": "19 Coventry Rd, Gweru",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/nomilo-s-cafe.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -82916,7 +82916,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 9am–9pm",
       "address": "1929 Bristol Rd, Gweru",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/china-town-restaurant.jpg",
       "menu": [
         {
           "section": "Vegetables",
@@ -83084,7 +83084,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 10am–10pm",
       "address": "11 Eden Street, off Kopje Rd, Gweru",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-monalisa-family-restaurant.jpg",
       "menu": [],
       "notes": "The Monalisa Family Restaurant in Gweru's Kopje suburb opened as a family-friendly spot for weekend and midweek meals."
     },
@@ -83101,7 +83101,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 09:00–20:00",
       "address": "51 Seventh St",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/cafe-sungano.jpg",
       "menu": [],
       "notes": "Café Sungano on Seventh Street in Gweru is a small neighbourhood spot that regulars have folded into their daily routine."
     },
@@ -83118,7 +83118,7 @@ window.MOTO_DINE_DATA = {
       "reviews": 277,
       "priceLevel": "$$",
       "address": "Stand No. 27331, Masvingo",
-      "image": "./assets/dine-veranda.jpg",
+      "image": "./assets/photos/palmview-guest-lodge.jpg",
       "menu": [],
       "notes": "Palmview Guest Lodge in Masvingo draws reviewers back for the staff as much as the rooms."
     },
@@ -83136,7 +83136,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 09:00–01:00; Sat 11:00–01:00; Sun 09:00–01:00",
       "address": "28115 Hillside Extension, Masvingo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/san-siro-sports-bar-and-grill.jpg",
       "menu": [],
       "notes": "San Siro Sports Bar & Grill opened in Hillside Extension in December 2024 and has become a busy Masvingo nightlife spot."
     },
@@ -83154,7 +83154,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Fri 8am–4pm, Sat 8am–2pm, Sun closed",
       "address": "48 Robertson St, Masvingo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/moira-jane-s-blue-bird-cafe.jpg",
       "badge": "FAVOURITE",
       "menu": [
         {
@@ -83398,7 +83398,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 08:00–22:00",
       "address": "6834 Industrial Rd, Masvingo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/reflections-restaurant.jpg",
       "menu": [],
       "notes": "Reflections is an upmarket restaurant on Industrial Road in Masvingo serving traditional Zimbabwean dishes alongside cocktails."
     },
@@ -83415,7 +83415,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Daily 10am–11:30pm",
       "address": "4290E Gerald Heasman Road, Westview Industrial, Masvingo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/the-ivory-cafe.jpg",
       "menu": [
         {
           "section": "Alcoholic cocktails",
@@ -83744,7 +83744,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 6am–10pm",
       "address": "2 Shuvai Mahofa St (cnr Simon Mazorodze Ave), Masvingo",
-      "image": "./assets/dine-cafe.jpg",
+      "image": "./assets/photos/kream-koffee-zimbabwe.jpg",
       "menu": [
         {
           "section": "Breakfast",
@@ -84193,7 +84193,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 8am–7pm",
       "address": "18120 Unity Road, Industrial Site, Masvingo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/the-village-zw.jpg",
       "menu": [
         {
           "section": "Starch",
@@ -84281,7 +84281,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Thu 08:30–19:00; Fri–Sat 08:30–21:00; Sun 08:30–21:30",
       "address": "2418 Lot 2 Clipsham Views, next to Redan City, Masvingo",
-      "image": "./assets/dine-braai.jpg",
+      "image": "./assets/photos/krunch-steakhouse.jpg",
       "menu": [
         {
           "section": "Mains",
@@ -84315,7 +84315,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$$",
       "hours": "Mon–Fri 10am–12am, Sat–Sun 10am–2am",
       "address": "Clipsham Views, behind Puma service station (Wimpy), Masvingo",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/pagomo-pub-grill.jpg",
       "menu": [],
       "notes": "Pagomo Pub & Grill operates behind the Puma service station in Masvingo's Clipsham Views, and reviewers treat it as the neighbourhood's grill and pool hall of choice."
     },
@@ -84333,7 +84333,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Daily 8am–8pm",
       "address": "Stand 1059, Bradburn Street, Masvingo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/granez-african-cuisines-restaurant.jpg",
       "menu": [
         {
           "section": "Stews",
@@ -84552,7 +84552,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Wed 08:00–21:00; Thu–Sat 08:00–22:00; Sun 08:00–21:00",
       "address": "23 Robertson St",
-      "image": "./assets/dine-rooftop.jpg",
+      "image": "./assets/photos/suneast-sports-bar-restaurant.jpg",
       "menu": [
         {
           "section": "Today's menu",
@@ -84896,7 +84896,7 @@ window.MOTO_DINE_DATA = {
       "priceLevel": "$",
       "hours": "Mon–Sat 08:00–21:00; Sun 09:00–21:00",
       "address": "2436 Clipsham Views, Masvingo",
-      "image": "./assets/dine-courtyard.jpg",
+      "image": "./assets/photos/big-mundus-restaurant.jpg",
       "menu": [
         {
           "section": "Breakfast",
