@@ -28,6 +28,7 @@
         MOTO<span class="brand-dot">.</span><span class="brand-sub">Dine</span>
       </button>
       <div class="masthead-actions">
+        <button class="btn-outline-sm" id="btn-auth" title="Sync saved spots & notes across devices">SIGN IN</button>
         <button class="btn-outline-sm" id="btn-surprise" title="Pick a random restaurant">PICK FOR ME</button>
         <button class="btn-solid-sm" id="btn-add-spot">+ SPOT</button>
       </div>
@@ -92,6 +93,9 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
   <script src="./restaurants-data.js"></script>
   <script src="./app.js"></script>
 </body>

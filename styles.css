@@ -770,6 +770,12 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .colophon-row.muted { color: var(--ink-muted); }
 .colophon-link { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--ink); }
 
+.btn-outline-sm.is-authed {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #FAF8F4;
+}
+
 .toast {
   position: fixed;
   bottom: 18px;

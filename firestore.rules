@@ -1,0 +1,86 @@
+rules_version = '2';
+
+// Cloud Firestore Security Rules for MOTO. Dine (moto-dine-zw)
+// Prototype rules — review and test with the Firestore Emulator / Rules Simulator
+// before deploying to production.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // -------------------------------------------------------------------------
+    // Helper Functions
+    // -------------------------------------------------------------------------
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function hasOnlyAllowedUserFields(data) {
+      return data.keys().hasOnly([
+        'savedIds',
+        'visitedMap',
+        'customSpots',
+        'updatedAt'
+      ]);
+    }
+
+    function isValidSavedIds(data) {
+      return !('savedIds' in data)
+        || (data.savedIds is list && data.savedIds.size() <= 2000);
+    }
+
+    function isValidVisitedMap(data) {
+      return !('visitedMap' in data)
+        || (data.visitedMap is map && data.visitedMap.size() <= 2000);
+    }
+
+    function isValidCustomSpots(data) {
+      return !('customSpots' in data)
+        || (data.customSpots is list && data.customSpots.size() <= 500);
+    }
+
+    function isValidUpdatedAt(data) {
+      return !('updatedAt' in data)
+        || data.updatedAt is timestamp
+        || (data.updatedAt is string && data.updatedAt.size() <= 64);
+    }
+
+    // Domain validator applied to BOTH create and update (prevents Update Bypass).
+    // Note: Firestore Rules CEL does not support iterating over arbitrary list
+    // elements or map values, so per-element schemas (string elements in
+    // savedIds, {rating: 1..5, note, visitedAt} entries in visitedMap, and
+    // custom restaurant objects in customSpots) should be validated client-side
+    // or enforced via Cloud Functions / App Check if strict server validation
+    // is required.
+    function isValidUserDocument(data) {
+      return hasOnlyAllowedUserFields(data)
+        && isValidSavedIds(data)
+        && isValidVisitedMap(data)
+        && isValidCustomSpots(data)
+        && isValidUpdatedAt(data);
+    }
+
+    // -------------------------------------------------------------------------
+    // User Personal Dining Data
+    // -------------------------------------------------------------------------
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId)
+        && isValidUserDocument(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+
+    // -------------------------------------------------------------------------
+    // Default Deny
+    // -------------------------------------------------------------------------
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

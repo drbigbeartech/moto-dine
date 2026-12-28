@@ -32,8 +32,111 @@
     }
   }
 
-  function saveState() {
+  function saveState(skipCloud) {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+    if (!skipCloud && currentUser && cloudDb) {
+      cloudDb.collection('users').doc(currentUser.uid).set({
+        savedIds: state.savedIds || [],
+        visitedMap: state.visitedMap || {},
+        customSpots: state.customSpots || [],
+        updatedAt: new Date().toISOString()
+      }, { merge: true }).catch(() => {});
+    }
+  }
+
+  let currentUser = null;
+  let cloudDb = null;
+  let cloudUnsub = null;
+
+  function mergeCloudData(cloud) {
+    const cSaved = Array.isArray(cloud.savedIds) ? cloud.savedIds : [];
+    const lSaved = Array.isArray(state.savedIds) ? state.savedIds : [];
+    const mergedSaved = [...new Set([...lSaved, ...cSaved])];
+
+    const cVisited = (cloud.visitedMap && typeof cloud.visitedMap === 'object') ? cloud.visitedMap : {};
+    const mergedVisited = { ...(state.visitedMap || {}), ...cVisited };
+
+    const cCustom = Array.isArray(cloud.customSpots) ? cloud.customSpots : [];
+    const seenIds = new Set();
+    const mergedCustom = [];
+    for (const s of [...(state.customSpots || []), ...cCustom]) {
+      if (s && s.id && !seenIds.has(s.id)) { seenIds.add(s.id); mergedCustom.push(s); }
+    }
+
+    state.savedIds = mergedSaved;
+    state.visitedMap = mergedVisited;
+    state.customSpots = mergedCustom;
+    saveState(true);
+    renderAll();
+  }
+
+  function updateAuthButton() {
+    const btn = document.getElementById('btn-auth');
+    if (!btn) return;
+    if (currentUser) {
+      const label = (currentUser.displayName || currentUser.email || 'SYNCED').split(' ')[0].toUpperCase();
+      btn.textContent = `● ${label}`;
+      btn.title = `Signed in as ${currentUser.email} — click to sign out`;
+      btn.classList.add('is-authed');
+    } else {
+      btn.textContent = 'SIGN IN';
+      btn.title = 'Sign in with Google to sync Saved & Log across devices';
+      btn.classList.remove('is-authed');
+    }
+  }
+
+  function initFirebase() {
+    if (!window.firebase || !window.firebase.initializeApp) return;
+    try {
+      const app = firebase.initializeApp({
+        apiKey: 'AIzaSyBoPe9XmRVJ5388amOIAgUv_LI56JyfTI4',
+        authDomain: 'moto-dine-zw.firebaseapp.com',
+        projectId: 'moto-dine-zw',
+        storageBucket: 'moto-dine-zw.firebasestorage.app',
+        messagingSenderId: '564376291638',
+        appId: '1:564376291638:web:030e850dee14610c68cb97'
+      });
+      const auth = firebase.auth(app);
+      cloudDb = firebase.firestore(app);
+
+      auth.onAuthStateChanged(async (user) => {
+        currentUser = user;
+        updateAuthButton();
+        if (cloudUnsub) { cloudUnsub(); cloudUnsub = null; }
+        if (!user) return;
+
+        const docRef = cloudDb.collection('users').doc(user.uid);
+        try {
+          const snap = await docRef.get();
+          if (snap.exists) mergeCloudData(snap.data() || {});
+          saveState(false); // push merged local + cloud state back
+        } catch {}
+
+        cloudUnsub = docRef.onSnapshot((snap) => {
+          if (snap.exists) mergeCloudData(snap.data() || {});
+        }, () => {});
+      });
+
+      document.getElementById('btn-auth')?.addEventListener('click', async () => {
+        if (currentUser) {
+          if (confirm(`Sign out of ${currentUser.email}? Your local copy stays on this device.`)) {
+            await auth.signOut();
+            showToast('Signed out');
+          }
+          return;
+        }
+        try {
+          const provider = new firebase.auth.GoogleAuthProvider();
+          await auth.signInWithPopup(provider);
+          showToast('Signed in · Syncing across devices');
+        } catch (err) {
+          const msg = err?.code === 'auth/unauthorized-domain'
+            ? 'Add this domain in Firebase Auth → Authorized domains'
+            : 'Sign-in cancelled';
+          showToast(msg);
+        }
+      });
+    } catch {}
   }
 
   function escapeHtml(s) {
@@ -613,4 +716,5 @@
   document.getElementById('search-input').value = state.search || '';
   document.getElementById('sort-select').value = state.sort || 'reviews';
   renderAll();
+  initFirebase();
 })();

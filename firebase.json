@@ -1,0 +1,21 @@
+{
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "MOTO. Dine",
+        "supportEmail": "daeydaey37@gmail.com",
+        "authorizedRedirectUris": [
+          "https://moto-dine-zw.firebaseapp.com/__/auth/handler",
+          "https://drbigbeartech.github.io",
+          "https://drbigbeartech.github.io/moto-dine/",
+          "http://localhost:8080"
+        ]
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "eur3",
+    "rules": "firestore.rules"
+  }
+}
