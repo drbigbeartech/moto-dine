@@ -172,7 +172,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Queen of Hearts in Highlands is less a single restaurant than a garden complex with several kitchens sharing the property, serving oxtail and peri-peri chicken alongside sushi, pizza and Indian dishes."
     },
     {
       "id": "hre-gavas",
@@ -248,7 +248,7 @@ window.MOTO_DINE_DATA = {
           "price": "$25.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sadza with stew or grilled meat is the standing order at Gavas, inside Belgravia Sports Club, and reviewers keep coming back for the portions."
     },
     {
       "id": "hre-jam-tree",
@@ -840,7 +840,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Jam Tree at Mount Pleasant Sports Club runs as a family spot by day and a nightlife venue after dark."
     },
     {
       "id": "hre-pomona-food-court",
@@ -1083,7 +1083,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pomona Food Court in Borrowdale gathers several fast-food outlets under one roof, and Nando's comes up as the favourite."
     },
     {
       "id": "hre-chop-chop-grill",
@@ -2192,7 +2192,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3 / $50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Chop Chop Grill House on Herbert Chitepo Avenue has been a steak destination for years, and the T-bone comes up again and again."
     },
     {
       "id": "hre-cafe-nush-avondale",
@@ -2661,7 +2661,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cafe Nush in Avondale Shopping Centre has kept a consistent standard for over a decade, reviewers say, whether they come for breakfast, a working lunch or coffee."
     },
     {
       "id": "hre-nandos-avondale",
@@ -3000,7 +3000,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A long-established sit-down Nando's in Avondale Shopping Centre serving flame-grilled peri-peri chicken, with semi-outdoor seating and Afrocentric décor."
     },
     {
       "id": "hre-st-elmos",
@@ -3545,7 +3545,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "St Elmo's on East Road in Belgravia is built for families with children rather than a quiet dinner out."
     },
     {
       "id": "hre-pariah-state-avondale",
@@ -3932,7 +3932,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00 – $3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pariah State in Avondale draws people back for the mood as much as the menu: a breezy upstairs balcony, DJ sets and Trivia Tuesdays."
     },
     {
       "id": "hre-paulas-place",
@@ -3949,7 +3949,7 @@ window.MOTO_DINE_DATA = {
       "address": "314 Samora Machel Avenue, cnr Glenara Avenue, Eastlea, Harare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Paula's Place in Eastlea is a Portuguese restaurant where reviewers mention the owner, Paula, stopping by tables to check on the meal."
     },
     {
       "id": "hre-pariah-state-borrowdale",
@@ -4357,7 +4357,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4 / $100"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pariah State in Borrowdale is known more for its cocktails and atmosphere than its kitchen."
     },
     {
       "id": "hre-mozambik-honeybear",
@@ -4968,7 +4968,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mozambik Honeybear in Greystone Park is a seafood spot reviewers describe with a beach feel, sand underfoot and a play area for kids."
     },
     {
       "id": "hre-cafe-nush-village-walk",
@@ -5436,7 +5436,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Café Nush at Village Walk has a pleasant setting, though several recent reviewers flag rising prices and thin staffing."
     },
     {
       "id": "hre-coimbra",
@@ -5539,7 +5539,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Coimbra has been serving Portuguese chicken on Selous Avenue for decades, and reviewers keep coming back to the same order: half a chicken, chips and the sauces."
     },
     {
       "id": "hre-classic-desserts",
@@ -5659,7 +5659,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Classic Desserts on Churchill Avenue is known for its cakes, and specific items keep coming up."
     },
     {
       "id": "hre-casa-mia",
@@ -6216,7 +6216,7 @@ window.MOTO_DINE_DATA = {
           "price": "$12"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Casa Mia in Avondale is an Italian restaurant built around a garden, and reviewers keep coming back for Sunday lunches with live music."
     },
     {
       "id": "hre-three-monkeys",
@@ -6795,7 +6795,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The garden setting is what most reviewers describe first."
     },
     {
       "id": "hre-mozambik-chisipite",
@@ -7405,7 +7405,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mozambik in Chisipite is built for families: reviewers describe a full-scale pirate ship playground with a child minder, plus indoor and outdoor seating."
     },
     {
       "id": "hre-ocean-basket-highland-park",
@@ -7539,7 +7539,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Ocean Basket at Highland Park Mall is a seafood outlet where the service gets named almost review by review."
     },
     {
       "id": "hre-victoria-22",
@@ -7609,7 +7609,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Victoria 22 in Newlands is Harare's upscale seafood and Italian address, and steak and oxtail are the dishes reviewers keep returning for."
     },
     {
       "id": "hre-shangri-la",
@@ -8380,7 +8380,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Shangri-La on Enterprise Road is a large, long-running Chinese restaurant that regulars use for both quick lunches and big group meals."
     },
     {
       "id": "hre-chang-thai",
@@ -8750,7 +8750,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Chang Thai in Arundel Village has been a fixture through several locations, and regulars say it keeps improving."
     },
     {
       "id": "hre-bhello-city-foods",
@@ -8767,7 +8767,7 @@ window.MOTO_DINE_DATA = {
       "address": "15 Julius Nyerere Way, Harare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Bhello City Foods on Julius Nyerere Way is a CBD chips-and-chicken counter that reviewers treat as a Harare institution."
     },
     {
       "id": "hre-china-garden",
@@ -9025,7 +9025,7 @@ window.MOTO_DINE_DATA = {
           "price": "$40"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "China Garden in Milton Park is known for private dining rooms, useful for family gatherings, business meetings and birthdays, and reviewers mention booking them well ahead."
     },
     {
       "id": "hre-great-wall",
@@ -10014,7 +10014,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Great Wall on East Road is a long-running Chinese restaurant that regulars treat as a standing dinner plan."
     },
     {
       "id": "hre-bottom-drawer",
@@ -10098,7 +10098,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Bottom Drawer in Belgravia is a garden cafe built around flowerbeds, old cars and a trampoline that keeps children busy while parents eat."
     },
     {
       "id": "hre-the-kitchen",
@@ -10169,7 +10169,7 @@ window.MOTO_DINE_DATA = {
           "price": "$22.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Kitchen is the main restaurant at the Hyatt Regency Harare, and one waiter's name comes up more than any dish: Misheck is thanked repeatedly, described by Joyce (April 2026) as…"
     },
     {
       "id": "hre-alo-alo",
@@ -10261,7 +10261,7 @@ window.MOTO_DINE_DATA = {
           "price": "$14.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Alo Alo in Mount Pleasant serves diners water and bread before the menu arrives, a touch Sarah (September 2025) said drew a return visit."
     },
     {
       "id": "hre-home-ground-gango",
@@ -10306,7 +10306,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Home Ground Gango in Sunridge works differently than newcomers expect: buy the meat you want from the on-site butchery, then it gets grilled to order with a portion of sadza that,…"
     },
     {
       "id": "hre-cafe-nush-highland-park",
@@ -10774,7 +10774,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cafe Nush's Highland Park branch draws reviewers for its coffees, pastries and Friday-night live music, when Calley (July 2026) found “the little lights on the table give it a nice atmosphere”."
     },
     {
       "id": "hre-organikks-ndizvo",
@@ -11031,7 +11031,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Organikks Ndizvo in Chisipite pairs steaks and sushi in one Afro-chic space, and reviewers rate the sushi and steaks highest."
     },
     {
       "id": "hre-buffalo-ridge-spur",
@@ -11116,7 +11116,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Buffalo Ridge Spur at Highland Park Mall is the family-friendly steak chain outlet, and reviewers name their server almost every time."
     },
     {
       "id": "hre-fishmonger",
@@ -11546,7 +11546,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Fishmonger at the Italian Club in Chisipite is a longstanding seafood spot, and reviewers order the queen prawns and seafood boil."
     },
     {
       "id": "hre-vanilla-moon",
@@ -12031,7 +12031,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Vanilla Moon's move to 2nd Street Extension has kept the garden feel reviewers loved at the old Avondale site, now with a play area and secure parking."
     },
     {
       "id": "hre-mozambik-westgate",
@@ -13265,7 +13265,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mozambik Westgate draws praise for both the seafood and the staff who serve it."
     },
     {
       "id": "hre-spur-greenfields",
@@ -13353,7 +13353,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Spur Greenfields draws a steady stream of praise for its waiters, with one name, Darlington, appearing in review after review."
     },
     {
       "id": "hre-buffalo-creek-spur-sam-levy-s-village",
@@ -13418,7 +13418,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Buffalo Creek Spur sits next to the cinemas at Sam Levy's Village and was the first Spur of the brand's Zimbabwe relaunch in 2021."
     },
     {
       "id": "hre-kapoto",
@@ -13489,7 +13489,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Kapoto on Chelmsford Road in Avondale serves traditional Zimbabwean dishes in a garden setting with string lights in the trees."
     },
     {
       "id": "hre-amanzi",
@@ -13632,7 +13632,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Amanzi sits inside Amanzi Lodge in Kambanji, and reviewers treat it as a destination for birthdays and date nights as much as dinner."
     },
     {
       "id": "hre-beach-house",
@@ -14302,7 +14302,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Beach House sits at Borrowdale Racecourse, built around a sand-floor, beach-themed setting that reviewers mention as much as the food."
     },
     {
       "id": "hre-sabai-thai",
@@ -14923,7 +14923,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sabai Thai, in the garden of Plant Plan nursery, is a family-run Thai restaurant popular for special occasions and online orders."
     },
     {
       "id": "hre-taj",
@@ -15553,7 +15553,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Taj on Borrowdale Road serves a long Indian menu across a rooftop terrace, veranda and dining room."
     },
     {
       "id": "hre-village-greek",
@@ -15879,7 +15879,7 @@ window.MOTO_DINE_DATA = {
           "price": "$50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Village Greek at Sam Levy's is known for its halloumi gyros and Greek deli items."
     },
     {
       "id": "hre-rocomamas-greenfields",
@@ -16313,7 +16313,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "RocoMamas Greenfields draws steady praise for juicy burgers and crispy fries, and one waiter in particular, Mama Vee, comes up in review after review."
     },
     {
       "id": "hre-cultures-resort-traditional-african-restau",
@@ -16383,7 +16383,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cultures Resort on Chiremba Road grills and stews traditional African dishes, and reviewers keep returning to the goat."
     },
     {
       "id": "hre-cultures-resort",
@@ -17050,7 +17050,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Spice Lounge in Alexandra Park serves North Indian food with a round of complimentary nibbles and sauces before the meal starts."
     },
     {
       "id": "hre-lush",
@@ -17344,7 +17344,7 @@ window.MOTO_DINE_DATA = {
           "price": "$7"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Lush Restaurant sits inside The Country Club in Newlands, overlooking the golf course, and reviewers keep weighing the setting against the bill."
     },
     {
       "id": "hre-rocomamas-highland-park",
@@ -17777,7 +17777,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "RocoMamas Highland Park runs on its front-of-house staff, who get named individually review after review."
     },
     {
       "id": "hre-pizzazz",
@@ -17835,7 +17835,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pizzazz in Greystone Park runs on weekly specials across a menu of pizza, burgers and ready-made meals."
     },
     {
       "id": "hre-the-duncans",
@@ -18088,7 +18088,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Duncan's in Milton Park is known as much for its loaded fries as for its chicken grill."
     },
     {
       "id": "hre-ocean-basket-cork",
@@ -18132,7 +18132,7 @@ window.MOTO_DINE_DATA = {
           "price": "$13"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Ocean Basket Cork Corner gets the same kind of review again and again: a named server who made the visit."
     },
     {
       "id": "hre-cafe-de-paris",
@@ -18221,7 +18221,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cafe de Paris in Alexandra Park serves French pastries and breakfasts, and croissants are the recurring order."
     },
     {
       "id": "hre-cafe-pistachio",
@@ -19107,7 +19107,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Café Pistachio in Sam Levy's Village is known for pastries and cakes."
     },
     {
       "id": "hre-saints-n-sinners",
@@ -19391,7 +19391,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Saints 'n' Sinners in Harare is a bar and lounge that draws a nightlife crowd for cocktails, DJs and live acts as much as for food."
     },
     {
       "id": "hre-the-q-bar",
@@ -19408,7 +19408,7 @@ window.MOTO_DINE_DATA = {
       "address": "Fife Avenue and, Leopold Takawira St, Harare",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Q Bar, on the corner of Fife Avenue and Leopold Takawira Street, is a no-frills sports bar known for sadza with pork or knuckle bones."
     },
     {
       "id": "hre-wonderful",
@@ -20102,7 +20102,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Wonderful is a busy Chinese restaurant on Churchill Avenue, and reviewers agree more on the food than on how it arrives."
     },
     {
       "id": "hre-garwe-restaurant",
@@ -20119,7 +20119,7 @@ window.MOTO_DINE_DATA = {
       "address": "18637 Donald McDonald Road (next to Chapman Golf Course), Eastlea, Harare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Garwe Restaurant in Eastlea serves traditional Zimbabwean dishes, from sadza remhunga to peanut butter rice and rabbit."
     },
     {
       "id": "hre-upstate",
@@ -20764,7 +20764,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Upstate, in Highland Park Shopping Centre, is a steak-focused restaurant with a view over the surrounding suburbs."
     },
     {
       "id": "hre-mojo-s",
@@ -20973,7 +20973,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mojo's on East Road is built around the all-you-can-eat meat special, and reviewers who go for it warn each other to arrive hungry."
     },
     {
       "id": "hre-leovilla",
@@ -21046,7 +21046,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Leovilla is a Mexican spot in Belgravia, and reviewers name the tacos more than anything else on the menu."
     },
     {
       "id": "hre-noodlebox",
@@ -21305,7 +21305,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "NoodleBox Harare at Paddington Square gets called some of the best Asian food in the city."
     },
     {
       "id": "hre-aroma-caffe",
@@ -21548,7 +21548,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Aroma Caffè in Chisipite is an Italian restaurant, and reviewers keep coming back for the ravioli."
     },
     {
       "id": "hre-pogo-s-great-pizza-and-chicken-msasa",
@@ -21821,7 +21821,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pogo's Great Pizza and Chicken on Hives Drive is a Msasa takeaway best known for its chicken and the Braai Feast pizza."
     },
     {
       "id": "hre-sorrel",
@@ -22022,7 +22022,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sorrel sits behind Avondale Shopping Centre and serves Jamaican food from a husband-and-wife team, one from Jamaica and one from Zimbabwe, who bring in ingredients and rum from home."
     },
     {
       "id": "hre-la-parada",
@@ -22142,7 +22142,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "La Parada Bay Noakes in Chisipite draws people in for the setting more than the plates."
     },
     {
       "id": "hre-freshly-ground-sam-levy-s-village",
@@ -22245,7 +22245,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Freshly Ground at Sam Levy's Village is a coffee stop reviewers return to for breakfast and cold drinks on a hot afternoon."
     },
     {
       "id": "hre-bukhara-indian-restaurant",
@@ -22293,7 +22293,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Bukhara in Belvedere's Big B Mall serves North Indian food, and reviewers rate the biryani and kebabs highly."
     },
     {
       "id": "hre-tinkabell",
@@ -22734,7 +22734,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Tinkabell, now at Ballantyne Shopping Centre, built its name on charcoal-grilled peri-peri chicken."
     },
     {
       "id": "hre-boss-cafe",
@@ -23172,7 +23172,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Boss Cafe on Bedford Road draws praise for its setting and staff, though service speed is a recurring complaint."
     },
     {
       "id": "hre-7-rings",
@@ -23415,7 +23415,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "7 Rings in Harare serves donuts and coffee, and the donuts get the strongest praise."
     },
     {
       "id": "hre-salt-zimbabwe",
@@ -23432,7 +23432,7 @@ window.MOTO_DINE_DATA = {
       "address": "Lifestyle Centre, 2 Kingsmead Road, off Borrowdale Road, Harare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Salt in Borrowdale's Lifestyle Centre has drawn a mostly five-star crowd for burgers, fillet steak and prawns, but its two most recent reviews break that pattern."
     },
     {
       "id": "hre-oak-tree",
@@ -23787,7 +23787,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Oak Tree, a garden restaurant in Rolf Valley, draws praise for its pastas and its setting in equal measure."
     },
     {
       "id": "hre-moo-ka-thai",
@@ -23830,7 +23830,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Moo Ka Thai in Borrowdale West serves authentic Thai dishes in a garden setting."
     },
     {
       "id": "hre-tigers-milk",
@@ -24348,7 +24348,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Tiger's Milk opened on Selousville Road in Highlands in June 2026, bringing wood-fired pizzas, burgers, grills and a full bar to a garden setting."
     },
     {
       "id": "hre-maize-mingle-cafe",
@@ -24381,7 +24381,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Maize & Mingle on Arcturus Road draws families and small groups for its open, plant-filled space and playground."
     },
     {
       "id": "hre-bistro-veldemeers",
@@ -25546,7 +25546,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Bistro Veldemeers sits in the grounds of the Italian Club in Chisipite, and reviewers keep coming back for the garden as much as the food."
     },
     {
       "id": "hre-tongfu-restaurant",
@@ -27181,7 +27181,7 @@ window.MOTO_DINE_DATA = {
           "price": "$140"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Tongfu on Phillips Avenue in Belgravia is built for group dining, with private VIP rooms and a garden patio around a fountain."
     },
     {
       "id": "hre-you-real-restaurant",
@@ -27807,7 +27807,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "You Real Restaurant at Sam Levy's Village mixes Japanese and Chinese dishes, and reviewers agree on the drinks even when the food splits opinion."
     },
     {
       "id": "hre-chop-chop-avondale",
@@ -28916,7 +28916,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3 / $50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Chop Chop in Avondale runs an all-day breakfast and grill menu, and reviewers keep naming the burgers."
     },
     {
       "id": "hre-the-puttery-barn",
@@ -28933,7 +28933,7 @@ window.MOTO_DINE_DATA = {
       "address": "197 Enterprise Road, Harare",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Puttery Barn on Enterprise Road is built around mini-golf, arcade games and VR rather than the kitchen."
     },
     {
       "id": "hre-chop-chop-pomona",
@@ -30193,7 +30193,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3 / $50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Chop Chop Pomona pairs an all-day breakfast and sushi menu with steaks and burgers, and reviewers reach for the burgers and sushi first."
     },
     {
       "id": "hre-sushibox",
@@ -30377,7 +30377,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "SushiBox Harare in Paddington Square draws consistent praise for freshness and presentation."
     },
     {
       "id": "hre-khaya-nyama",
@@ -30618,7 +30618,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Khaya Nyama Wombles in Highlands is an upscale steakhouse built around aged steaks and a landscaped garden setting."
     },
     {
       "id": "hre-doughbyzo",
@@ -30846,7 +30846,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "DoughByZo, a tex-Mex spot in Harare, gets consistent praise for its doughnuts and burgers."
     },
     {
       "id": "hre-da-guido",
@@ -30917,7 +30917,7 @@ window.MOTO_DINE_DATA = {
           "price": "$12.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Da Guido in Mount Pleasant is run by Paula and Francesco, and reviewers describe a family restaurant rather than a formal one."
     },
     {
       "id": "hre-deli-cious-fine-food-emporium",
@@ -31505,7 +31505,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Deli-cious Fine Food Emporium at Sam Levy's Village is a regular breakfast and brunch stop."
     },
     {
       "id": "hre-foodbox-restaurant-new-eastgate-market",
@@ -31574,7 +31574,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Foodbox at Eastgate Market runs as a budget canteen inside a busy trading hub, and reviewers describe it as reliable rather than a destination in itself."
     },
     {
       "id": "hre-little-mereki",
@@ -31591,7 +31591,7 @@ window.MOTO_DINE_DATA = {
       "address": "Harare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Little Mereki serves Zimbabwean traditional meals from a spot on the edge of Harare's CBD, and rabbit meat with sadza is a recurring order."
     },
     {
       "id": "hre-yanaya-lifestyle-joina",
@@ -31666,7 +31666,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Yanaya in Joina City built its name on healthy food and smoothies rather than the usual takeaway menu."
     },
     {
       "id": "hre-waikiki-restaurant",
@@ -31784,7 +31784,7 @@ window.MOTO_DINE_DATA = {
           "price": "$12 / $16"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Waikiki on Suffolk Road is decorated with sand and thatched umbrellas for a beach theme, and reviewers split sharply on the food."
     },
     {
       "id": "hre-cobblestone-restaurant-harare",
@@ -31848,7 +31848,7 @@ window.MOTO_DINE_DATA = {
           "price": "$26.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cobblestone in Belgravia's StoneArch Shopping runs an upscale grill and seafood menu, but reviewers write almost entirely about the waiters, calling out staff by name in nearly every review."
     },
     {
       "id": "hre-the-bishop-s-mistress",
@@ -31902,7 +31902,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Bishop's Mistress, a gastropub in a converted house on Ridgeway North, wins reviewers over first with its look."
     },
     {
       "id": "hre-the-courtyard-restaurant-and-bar",
@@ -31990,7 +31990,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Courtyard on Grosvenor Road gets booked for birthdays, ladies' lunches and casual family dinners, helped by the play area and affordable platters."
     },
     {
       "id": "hre-kwanandi-traditional-restaurant",
@@ -32183,7 +32183,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "KwaNandi in Harare's Eastlea suburb serves traditional Zimbabwean dishes with seating grouped by family and tribe, and portions come up as generous across the board."
     },
     {
       "id": "hre-ngezi-restaurant-avondale",
@@ -32461,7 +32461,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Ngezi on Argyle Road in Avondale cooks traditional Zimbabwean food."
     },
     {
       "id": "hre-coco-mia-restaurant",
@@ -32869,7 +32869,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Coco Mia at Sam Levy's is a pink, girly-themed cafe that reviewers say is worth a visit regardless of taste in decor."
     },
     {
       "id": "hre-luna-s-restaurant",
@@ -33190,7 +33190,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Luna's in Chisipite pairs garden seating with an all-day breakfast and Italian menu, and the tagliatelle alfredo draws specific praise."
     },
     {
       "id": "hre-the-brahman-gastro-pub",
@@ -33265,7 +33265,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Brahman at Sam Levy's Village runs on a British gastropub menu, and the beef Wellington gets the strongest praise."
     },
     {
       "id": "hre-the-goose-bar-and-grill-wild-geese-lodge",
@@ -33282,7 +33282,7 @@ window.MOTO_DINE_DATA = {
       "address": "Wild Geese Lodge, 2 Buckland Lane (off Alpes Road), Teviotdale, Harare",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Goose Bar and Grill at Wild Geese Lodge overlooks a private game sanctuary in Teviotdale."
     },
     {
       "id": "hre-lugar-de-pollo-restaurant",
@@ -33425,7 +33425,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Lugar de Pollo, in the Chisipite Food Court, gets recommended as a reliable stop for chicken with unusual sauce options."
     },
     {
       "id": "hre-kelly-s-kuttings",
@@ -34114,7 +34114,7 @@ window.MOTO_DINE_DATA = {
           "price": "$130"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A countryside café on a working flower farm a short drive past Borrowdale Brooke, serving breakfasts, seasonal lunches, cakes and a Thursday high tea from a veranda over the flower fields."
     },
     {
       "id": "hre-emagumeni-airport-rd",
@@ -34732,7 +34732,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Emagumeni on Airport Road has a vintage theme, with old cars parked around a family-friendly play area."
     },
     {
       "id": "hre-seasons-restaurant",
@@ -34781,7 +34781,7 @@ window.MOTO_DINE_DATA = {
           "price": "$88.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Seasons Restaurant in Groombridge serves Chinese food that reviewers keep calling some of the best in Harare."
     },
     {
       "id": "hre-queen-makeda",
@@ -34819,7 +34819,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Queen Makeda is a family-run Ethiopian restaurant on Lanark Road, cooked by an Ethiopian mother and served, in several recent reviews, by the family's son Aaron."
     },
     {
       "id": "hre-gouveia-s-garden-restaurant",
@@ -34952,7 +34952,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Gouveia's Garden Restaurant sits in Harare's Msasa industrial area, and long-time reviewers describe it as a local institution for Portuguese food."
     },
     {
       "id": "hre-moongate-restaurant",
@@ -35275,7 +35275,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Moongate is a Chinese restaurant in Belgravia built around a garden entrance, and reviewers linger on the design before the food."
     },
     {
       "id": "hre-the-rabbit-hole-pagomo",
@@ -35438,7 +35438,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Rabbit Hole PaGomo in Dzivarasekwa is a barbecue spot known for its namesake dish."
     },
     {
       "id": "hre-mr-sadza",
@@ -35539,7 +35539,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mr Sadza on Robson Manyika serves grilled meats and traditional dishes, and reviewers keep coming back for specific plates."
     },
     {
       "id": "hre-firepit-bar-and-grill",
@@ -35939,7 +35939,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Firepit Bar and Grill on Salhouse Avenue draws mixed reviews, with the atmosphere praised more consistently than the kitchen."
     },
     {
       "id": "hre-cafe-lux",
@@ -36142,7 +36142,7 @@ window.MOTO_DINE_DATA = {
           "price": "$7"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Café Lux on McChlery Avenue draws praise for its ribs, pizza and platters, and several reviewers describe it as a favourite spot in Harare."
     },
     {
       "id": "hre-organikks-patio",
@@ -36159,7 +36159,7 @@ window.MOTO_DINE_DATA = {
       "address": "3 St Michaels Lane, Borrowdale, Harare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Organikks Patio in Borrowdale draws a crowd for its Jazz Nights, and the setting gets mentioned as often as the food."
     },
     {
       "id": "hre-chelsea-bee-s",
@@ -36831,7 +36831,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Chelsea Bee's on Fernleigh Road is a family restaurant built around a garden and play area."
     },
     {
       "id": "hre-the-smokehouse-harare",
@@ -37667,7 +37667,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Smokehouse in Harare's Belvedere serves grills and platters, and pork ribs come up as the standout."
     },
     {
       "id": "hre-zaytoon-restaurant",
@@ -38195,7 +38195,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Zaytoon, a Mediterranean and Turkish spot in Mount Pleasant, opened in 2025 and already has fans of its fish and desserts."
     },
     {
       "id": "hre-the-fig-and-olive",
@@ -38279,7 +38279,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Fig & Olive sits on the terrace at Borrowdale Brooke Golf Club, and reviewers come for the wood-fired pizzas and the view over the fairways."
     },
     {
       "id": "hre-mtotwe",
@@ -38592,7 +38592,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mtotwe on The Chase in Harare gets recommended for its pizza, though service complaints come up often enough to matter."
     },
     {
       "id": "hre-rockerfellas-restaurant",
@@ -39749,7 +39749,7 @@ window.MOTO_DINE_DATA = {
           "price": "$15"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Rockerfellas on Cranleigh Road pairs a mellow atmosphere with an uneven service record."
     },
     {
       "id": "hre-the-sprout",
@@ -39990,7 +39990,7 @@ window.MOTO_DINE_DATA = {
           "price": "$70"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A modern restaurant at the Geo Pomona precinct on Alpes Road, in a high-ceilinged room with leather banquettes, hanging planters and a long bar."
     },
     {
       "id": "hre-oscar-s-restaurant-and-bar",
@@ -41204,7 +41204,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Oscar's on Quorn Ave draws families for its play area, with a mixed record on food and service."
     },
     {
       "id": "hre-bistro-41",
@@ -41870,7 +41870,7 @@ window.MOTO_DINE_DATA = {
           "price": "$7"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Bistro 41 sits at Trauma Centre Borrowdale, and several reviewers mention the setting before the menu."
     },
     {
       "id": "hre-afrotopia-cafe",
@@ -41946,7 +41946,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Afrotopia Café sits inside Harare's National Gallery grounds, an art-filled cafe reviewers treat as one of the city's more creative spots."
     },
     {
       "id": "hre-chai-cafe",
@@ -42229,7 +42229,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Chai Cafe on Churchill Avenue is an airy, quiet spot reviewers use for brunch or for working over good wifi."
     },
     {
       "id": "hre-highlander-pub-restaurant",
@@ -42273,7 +42273,7 @@ window.MOTO_DINE_DATA = {
           "price": "$9.00 / $13.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Highlander Pub & Restaurant operates out of Highlands Sports Club, and the tomahawk steak and pizza get named most often."
     },
     {
       "id": "hre-maki-sushi",
@@ -42766,7 +42766,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Maki Sushi on Quorn Avenue has built a following on fresh salmon despite Zimbabwe being landlocked."
     },
     {
       "id": "hre-little-eataly-restaurant",
@@ -42826,7 +42826,7 @@ window.MOTO_DINE_DATA = {
           "price": "$14.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Little Eataly sits in a garden corner of the Queen of Hearts complex in Highlands, and reviewers treat it as a date-night spot."
     },
     {
       "id": "hre-hiphipsip",
@@ -43234,7 +43234,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "HipHipSip in Belvedere gets mixed marks on service that vary sharply by which staff member serves the table."
     },
     {
       "id": "hre-caf-momo",
@@ -43477,7 +43477,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Café Momo in Rhodesville does not actually serve the Nepali or Indian dumpling it's named for."
     },
     {
       "id": "hre-boyzcancook",
@@ -43555,7 +43555,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "BOYZCANCOOK, based at the Business Hub in the Harare Showgrounds, gets consistent praise for its kebabs and burgers."
     },
     {
       "id": "hre-plato-coffee",
@@ -43809,7 +43809,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Platō Coffee on ED Mnangagwa Road is the South African chain's first branch outside South Africa, and reviewers treat it as a coffee-first stop."
     },
     {
       "id": "hre-curry-leaf-restaurant",
@@ -44073,7 +44073,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Curry Leaf, tucked into a Harare backyard, specialises in South Indian and Sri Lankan cooking."
     },
     {
       "id": "hre-garfunkels-on-rolfe",
@@ -44095,7 +44095,7 @@ window.MOTO_DINE_DATA = {
       "address": "29 Fisher Avenue, Rolf Valley, Harare",
       "image": "./assets/dine-pizza.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The family restaurant run by Garfunkels, the Zimbabwean butchery and smallgoods brand, on Fisher Avenue in Rolf Valley."
     },
     {
       "id": "hre-hamburger-hut",
@@ -44112,7 +44112,7 @@ window.MOTO_DINE_DATA = {
       "address": "1 Lindsay House",
       "image": "./assets/dine-braai.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Hamburger Hut, despite the name, is best known for its pies."
     },
     {
       "id": "hre-the-grub",
@@ -44182,7 +44182,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The GRUB on Glenara Avenue serves traditional dishes like madora, mazondo and beef bones in a sit-down setting."
     },
     {
       "id": "hre-oh-so-scrumptious-caf",
@@ -44640,7 +44640,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Oh So Scrumptious Café on Montgomery Avenue is known for its crepes as much as its coffee."
     },
     {
       "id": "hre-foodbox-restaurant-karigamombe",
@@ -44703,7 +44703,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Foodbox in the Karigamombe building serves quick, cheap grilled meals to Harare's lunch crowd, and reviewers agree the food is worth the queue even when it forms."
     },
     {
       "id": "hre-melfort-meat-grill",
@@ -45211,7 +45211,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Melfort Meat & Grill is a roadside stopover on the Harare-Mutare highway."
     },
     {
       "id": "hre-king-restaurant-and-sweets",
@@ -45964,7 +45964,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "King Restaurant & Sweets serves Pakistani food in Harare, and reviewers keep pointing to the tandoori oven."
     },
     {
       "id": "hre-the-backspace-lounge-grill-and-bar",
@@ -45981,7 +45981,7 @@ window.MOTO_DINE_DATA = {
       "address": "4 Victoria Dr, Harare",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Backspace Lounge Grill & Bar sits just behind Newlands shopping centre, recently renamed from an earlier name that still confuses the gate guards."
     },
     {
       "id": "hre-rustic-crust",
@@ -46324,7 +46324,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Rustic Crust on ED Mnangagwa Road is a family-owned pizza spot that reviewers rank among Harare's best."
     },
     {
       "id": "hre-hoff-s",
@@ -46417,7 +46417,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "HOFF'S is a small cafe attached to a service station in Pomona Business Park, and bagels are what reviewers order."
     },
     {
       "id": "hre-sushi-shack",
@@ -46691,7 +46691,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sushi Shack draws a loyal following for its rolls, though experiences vary sharply by visit."
     },
     {
       "id": "hre-alfresco-the-bakery",
@@ -46708,7 +46708,7 @@ window.MOTO_DINE_DATA = {
       "address": "16 Greendale Ave, Harare",
       "image": "./assets/dine-cafe.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Alfresco in Greendale draws people in for breakfast, coffee and the chicken mayo sandwich made with seeded bread."
     },
     {
       "id": "hre-pool-bar-from-dusk-to-curry-hyatt-regency",
@@ -46782,7 +46782,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "From Dusk to Curry, the Hyatt Regency's evening pop-up by the pool, runs an Indian menu led by chef Kader, also written Khader in reviews."
     },
     {
       "id": "hre-the-poke-co-zim",
@@ -47100,7 +47100,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Poke Co."
     },
     {
       "id": "hre-meat-grill",
@@ -47494,7 +47494,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Meat Grill on Chinhoyi Street is a small, budget-friendly grill spot with a short but consistently positive record."
     },
     {
       "id": "hre-the-spot-restaurant",
@@ -47526,7 +47526,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A big, bright cafe and restaurant in the Driptech Complex on Douglas Road, Workington, built around the lunch trade in Harare's industrial south-west, with a mural of the city skyline down one wall."
     },
     {
       "id": "hre-signatures-borrowdale",
@@ -47834,7 +47834,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Signatures Borrowdale opened to good early reviews, but recent visits describe a kitchen and service team struggling to keep up."
     },
     {
       "id": "hre-the-food-company",
@@ -48237,7 +48237,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Food Company, off a busy stretch of ED Mnangagwa Road, is a small venue that's easy to miss from the street."
     },
     {
       "id": "hre-ciao-bella-pizza",
@@ -48356,7 +48356,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Ciao Bella Pizza caters events from Sam Levy's Village as well as running its own takeaway there."
     },
     {
       "id": "hre-miamia",
@@ -48573,7 +48573,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A new restaurant and social lounge on the corner of Maasdorp Avenue and 2nd Street in Belgravia, in the building that was Mara Mara."
     },
     {
       "id": "hre-koko-house",
@@ -50065,7 +50065,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "CoCoNut Lounge in Glen Lorne opened in March 2026 as a restaurant, bar and coffee spot with a private VVIP section."
     },
     {
       "id": "hre-old-rock-caf",
@@ -50788,7 +50788,7 @@ window.MOTO_DINE_DATA = {
           "price": "$20"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Old Rock Café on Ridgeway North pairs food with live entertainment through the week."
     },
     {
       "id": "hre-doppio-zero-harare",
@@ -52357,7 +52357,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The first Zimbabwean branch of Doppio Zero, the South African Italian-Mediterranean chain owned by Spur Corporation, now open at the new Cardinals Corner centre on Harare Drive in Chisipite."
     },
     {
       "id": "hre-la-pizzeria",
@@ -52680,7 +52680,7 @@ window.MOTO_DINE_DATA = {
           "price": "$20"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "La Pizzeria in Harare gets recommended for the Margarite and Smoked BBQ chicken pizzas."
     },
     {
       "id": "hre-sushimania-zw",
@@ -52898,7 +52898,7 @@ window.MOTO_DINE_DATA = {
           "price": "$50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sushimania Zw, tucked into Golf Estate on Fairway Drive, is a small sushi spot with reviewers split on consistency."
     },
     {
       "id": "hre-kings-pizza-ipk-kamfinsa",
@@ -52957,7 +52957,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Kings' Pizza inside IPK Kamfinsa keeps prices low, most pizzas between $2 and $3.50."
     },
     {
       "id": "hre-padanda-restaurant",
@@ -53097,7 +53097,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A traditional Zimbabwean kitchen on Cork Road in Avondale, and the Harare outpost of Padanda Resort in Nyanga."
     },
     {
       "id": "hre-pogo-s-great-pizza-and-chicken-greendale",
@@ -53371,7 +53371,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Greendale branch of Pogo's, a corner shop on the Kamfinsa Shopping Centre strip."
     },
     {
       "id": "hre-smokey-beatz",
@@ -53764,7 +53764,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Smokey Beatz is a barbecue spot at Sam Levy's Village with a small but enthusiastic run of reviews."
     },
     {
       "id": "hre-rocomamas-borrowdale",
@@ -54198,7 +54198,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Borrowdale branch of the South African smash-burger chain, on Village Walk since 2018."
     },
     {
       "id": "hre-the-brush-and-bean",
@@ -54511,7 +54511,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Brush And Bean pairs a café with an art studio, and painting your own canvas alongside coffee is the draw."
     },
     {
       "id": "hre-sushi-shack-groombridge",
@@ -54669,7 +54669,7 @@ window.MOTO_DINE_DATA = {
           "price": "$75"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sushi Shack Groombridge serves sushi and grill dishes, and the food gets praised even when service does not."
     },
     {
       "id": "hre-the-second-story",
@@ -54797,7 +54797,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Second Story on Bedford Road roasts its own coffee, and reviewers treat it as a specialist stop rather than a quick coffee shop."
     },
     {
       "id": "hre-mbuva-restaurant-and-bar",
@@ -55086,7 +55086,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mbuva Restaurant and Bar on Harrow Road serves a menu that spans burgers and salads to traditional dishes like mazondo, oxtail and trotters."
     },
     {
       "id": "hre-chatters-restaurant-and-bar-cresta-lodge",
@@ -55341,7 +55341,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The restaurant and bar at Cresta Lodge beside Mukuvisi Woodland, serving a breakfast buffet and à la carte Zimbabwean and international dishes with a veranda over the gardens."
     },
     {
       "id": "hre-the-alibi-bar-and-grill",
@@ -55423,7 +55423,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A café, grill and cocktail bar at Paddington Square that opened in late 2025, serving from breakfast through to late evening."
     },
     {
       "id": "hre-purple-olives-restaurant",
@@ -55852,7 +55852,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Purple Olives serves traditional Zimbabwean dishes in Harare, and reviewers highlight the hospitality as much as the food."
     },
     {
       "id": "hre-chico-chicu-s",
@@ -55950,7 +55950,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "New Mexican-inspired kitchen at The Qube on Selous Avenue, opened in September 2026."
     },
     {
       "id": "hre-oh-so-sushi-at-queen-of-hearts",
@@ -55988,7 +55988,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The original Oh So Sushi is a counter-service bar inside the Queen of Hearts complex on Hurworth Road in Highlands."
     },
     {
       "id": "hre-kombahari-at-rainbow-towers",
@@ -56047,7 +56047,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A 32-seat live-cooking restaurant inside the Rainbow Towers Hotel, where chefs cook at teppanyaki griddles set into the tables."
     },
     {
       "id": "hre-three-by-jo",
@@ -56065,7 +56065,7 @@ window.MOTO_DINE_DATA = {
       "address": "Chisi Walk, 15 Shortheath Road, Chisipite, Harare",
       "image": "./assets/dine-cafe.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Three By Jo opened at the Chisi Walk garden complex in Chisipite in mid-2026 and has drawn quick praise for breakfast."
     },
     {
       "id": "hre-cafe-delights",
@@ -56134,7 +56134,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cafe Delights is the Chop Chop group's budget café on Angwa Street in the Harare CBD, in the space that was Chop Chop Angwa until late 2024."
     },
     {
       "id": "hre-the-sitar",
@@ -56151,7 +56151,7 @@ window.MOTO_DINE_DATA = {
       "address": "2 Cecil Rhodes Drive, Newlands, Harare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "One of Harare's longest-running Indian restaurants, in a house on Cecil Rhodes Drive in Newlands."
     },
     {
       "id": "hre-h-town-gelato",
@@ -56184,7 +56184,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "A Zimbabwean artisan gelato maker producing small-batch gelato and sorbet from local ingredients, with parlours at Greenfields, Highland Park and Arundel Village."
     },
     {
       "id": "hre-pahuku",
@@ -56229,7 +56229,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "An open-air braai spot at Hillside Shopping Centre whose name means 'the chicken place' in Shona."
     },
     {
       "id": "byo-haefelis",
@@ -56247,7 +56247,7 @@ window.MOTO_DINE_DATA = {
       "image": "./assets/dine-cafe.jpg",
       "badge": "MOST REVIEWED",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Haefelis in Bulawayo's Fife Street Complex is a bakery and restaurant reviewers return to for breakfast, pastries and pizza."
     },
     {
       "id": "byo-mozambik",
@@ -56868,7 +56868,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mozambik Bulawayo on Livingstone Road runs largely on its waitstaff, and reviewers name them constantly: Percy, Khosi, Allan, Brian, Prosper and Rejoice all get individual thanks."
     },
     {
       "id": "byo-nandos-jm",
@@ -57206,7 +57206,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Nando's flagship sit-down branch in central Bulawayo was renovated at a reported cost of $510,000, raising seating from 102 to 132."
     },
     {
       "id": "byo-smokehouse",
@@ -57289,7 +57289,7 @@ window.MOTO_DINE_DATA = {
           "price": "$12.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Smokehouse sits at Busters Sports Club in Ilanda and reads as Bulawayo's steakhouse for family outings and weekend nights out."
     },
     {
       "id": "byo-cresta-churchill",
@@ -57447,7 +57447,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cresta Churchill's food talk centres on its Sunday buffet and breakfast spread."
     },
     {
       "id": "byo-banff-lodge",
@@ -58208,7 +58208,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Roosters Pub & Grill in Bradfield draws Bulawayo families to a garden setting with a pond and a playground for kids."
     },
     {
       "id": "byo-buffalo-hills-spur",
@@ -58367,7 +58367,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Buffalo Hills Spur in Hillside is a family-friendly branch of the chain, and its reviews read almost like a staff roll call, with Snowy, Lindsay, Tyrese, Proud, Smilo and Tiatu eac…"
     },
     {
       "id": "byo-brooks-cafe",
@@ -58506,7 +58506,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00 - $4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Brooks is a Bulawayo brasserie built around coffee, breakfast and homemade pies."
     },
     {
       "id": "byo-indaba-book-cafe",
@@ -58586,7 +58586,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Indaba Book Cafe on Josiah Tongogara Street pairs breakfast and coffee with a library corner reviewers use for reading, meetings or getting work done."
     },
     {
       "id": "byo-carne-casa",
@@ -58729,7 +58729,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Carne Casa is a Portuguese steak house on 11th Avenue in Bulawayo, and reviewers talk about the chalk artwork covering one wall almost as often as they talk about the espetada and steak of the day."
     },
     {
       "id": "byo-middys",
@@ -58941,7 +58941,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Middy's Coffee Shop has been a fixture on Josiah Tongogara Street for years, and long-time visitors describe it as a routine rather than an occasion."
     },
     {
       "id": "byo-zarah-lounge",
@@ -58958,7 +58958,7 @@ window.MOTO_DINE_DATA = {
       "address": "101a Robert Mugabe Way, cnr 10th Avenue, Bulawayo",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Zarah Lounge, on Robert Mugabe Way in central Bulawayo, is a bar and dining spot Banele (March 2019) dubbed “The beach in the city”."
     },
     {
       "id": "byo-rocomamas-bulawayo-jason-moyo-road",
@@ -59387,7 +59387,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2 – $3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "RocoMamas on Jason Moyo Street runs on named waitstaff, and reviewers thank them individually more than they describe the menu."
     },
     {
       "id": "byo-rocomamas-jm",
@@ -59500,7 +59500,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Dee & Noe Deli and Grill in Luveve pairs a butchery with a braai and grill menu, and that format is the draw."
     },
     {
       "id": "byo-bowery-cafe",
@@ -59569,7 +59569,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Bowery Café in Bulawayo's Suburbs draws people back for the setting as much as the food: a blue pool, green grass and shaded outdoor seating around 10 Pauling Road."
     },
     {
       "id": "byo-garden-bistro",
@@ -59698,7 +59698,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Garden Bistro's setting on Park Road gets the most attention: a spacious, evergreen garden reviewers call ideal for outdoor events and quiet family lunches."
     },
     {
       "id": "byo-cosmopolitan-vip-club-bulawayo",
@@ -59714,7 +59714,7 @@ window.MOTO_DINE_DATA = {
       "address": "Twelfth Avenue, BulawayoNightclub, 19:00–05:00",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Cosmopolitan VIP Club on Twelfth Avenue runs as a nightclub from 19:00 to 05:00, and reviewers talk about the music, décor and drinks rather than a kitchen."
     },
     {
       "id": "byo-earth-caf",
@@ -59733,7 +59733,7 @@ window.MOTO_DINE_DATA = {
       "address": "Cnr Oak Avenue & 12th Avenue Extension, River Estate, Bulawayo",
       "image": "./assets/dine-cafe.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Earth Café sits off 12th Avenue in Bulawayo's River Estate, leaning into its name with earthy decor and dish names to match."
     },
     {
       "id": "byo-ginges-takeaway",
@@ -60002,7 +60002,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Ginge's Takeaway in Bulawayo has built a reputation on its burgers, made to order in front of customers."
     },
     {
       "id": "byo-shangri-la-restaurant",
@@ -60018,7 +60018,7 @@ window.MOTO_DINE_DATA = {
       "address": "Leopold Takawira Avenue, Bulawayo11:00–21:00",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Shangri La on Leopold Takawira Avenue is a Chinese restaurant that reviewers say rewards ordering the right dishes."
     },
     {
       "id": "byo-the-kraal-pizza-grill",
@@ -60036,7 +60036,7 @@ window.MOTO_DINE_DATA = {
       "address": "Busters Sports Club (Combined Old Boys), 54 Fairbridge Way, Bulawayo",
       "image": "./assets/dine-pizza.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Kraal, run out of Busters Sports Club in Ilanda, is known for its pizza and grilled meat."
     },
     {
       "id": "byo-epic-restaurant",
@@ -60089,7 +60089,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Epic Restaurant on the corner of 12th Avenue and Jason Moyo Street draws people in for breakfast, pizza and its ice cream."
     },
     {
       "id": "byo-dickies-restaurant",
@@ -60106,7 +60106,7 @@ window.MOTO_DINE_DATA = {
       "address": "Josiah Tongogara Street, Bulawayo",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Dickies, on Josiah Tongogara Street in Bulawayo, serves traditional Zimbabwean dishes without a printed menu: staff describe what's available that day."
     },
     {
       "id": "byo-new-orleans-restaurant",
@@ -60122,7 +60122,7 @@ window.MOTO_DINE_DATA = {
       "address": "Banff Lodge Hotel, 35 Banff Road, Hillside, BulawayoDinner 18:30–21:00",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "New Orleans sits in the grounds of Banff Lodge Hotel in Hillside, and pizza is the dish most reviewers name first."
     },
     {
       "id": "byo-the-roasted-bean",
@@ -60917,7 +60917,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Roasted Bean on 10th Avenue in Bulawayo is known for its coffee and baked goods."
     },
     {
       "id": "byo-king-s-kraal",
@@ -61107,7 +61107,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "King's Kraal is a large restaurant in the Zonkizizwe Shopping Complex on Hillside Road, with African décor, garden tables and a separate bar."
     },
     {
       "id": "byo-halisi-grill-takeaway-bulawayo",
@@ -61214,7 +61214,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Portions are the headline at Halisi Grill in Imbali Mall."
     },
     {
       "id": "byo-halisi-grill",
@@ -61450,7 +61450,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00 / $6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Zen Cafe, tucked into Jacaranda Walk in Bulawayo's Suburbs, has built its name on butter chicken."
     },
     {
       "id": "byo-the-pantry",
@@ -61466,7 +61466,7 @@ window.MOTO_DINE_DATA = {
       "address": "120 Jason Moyo Street, Bulawayo",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Pantry on Jason Moyo Street is known as much for its bakery counter as its menu."
     },
     {
       "id": "byo-verandah-cafe",
@@ -61514,7 +61514,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Verandah Café in Malindela draws a loyal following for its all-day menu, from breakfast to coffee and cake."
     },
     {
       "id": "byo-la-kreme-restaurant",
@@ -61531,7 +61531,7 @@ window.MOTO_DINE_DATA = {
       "address": "12 Lavinia Road, Bulawayo",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "La Kreme in Bulawayo runs as an appointment dining experience, often a set multi-course dinner in a garden setting under the stars."
     },
     {
       "id": "byo-k-ri-studio-caf",
@@ -61988,7 +61988,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Kōri Studio Café in Bulawayo built a kids' play area that keeps families around, with someone on hand to watch the children."
     },
     {
       "id": "byo-hillside-walk",
@@ -62058,7 +62058,7 @@ window.MOTO_DINE_DATA = {
           "price": "$12.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Hillside Walk is a grill and seafood restaurant in a mixed-use complex in Bulawayo that also has go-karting and other shops."
     },
     {
       "id": "byo-raj-mahal-indian-restaurant-byo",
@@ -62286,7 +62286,7 @@ window.MOTO_DINE_DATA = {
           "price": "$18"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Raj Mahal is a newer Indian restaurant in Bulawayo with mixed opinions on a couple of dishes."
     },
     {
       "id": "byo-simply-delicious",
@@ -62781,7 +62781,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Simply Delicious sits on White Star Farm outside Bulawayo, and reviewers describe a quiet, peaceful setting suited to a slow lunch."
     },
     {
       "id": "byo-ja-dijo",
@@ -63100,7 +63100,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Ja'Dijo on Robert Mugabe Way is Bulawayo's paint-and-play restaurant, where diners can grill their own meat at the table, play board games or paint a canvas while food is prepared."
     },
     {
       "id": "byo-active-sushi-hillside",
@@ -63475,7 +63475,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Active Sushi in Hillside serves sushi alongside Chinese dishes and grills, and reviewers agree the food is good even when service lags."
     },
     {
       "id": "byo-hideout-cafe",
@@ -63649,7 +63649,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Hideout Cafe sits inside the National Gallery in Bulawayo's CBD, and reviewers treat it as a stop after touring the art."
     },
     {
       "id": "byo-fresh-traditional-restaurant",
@@ -63842,7 +63842,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Fresh Traditional Restaurant on Robert Mugabe Way serves Zimbabwean dishes eaten by hand, with a waitress bringing soap and warm water before and after the meal."
     },
     {
       "id": "byo-urban-grill-restaurant-shisanyama-and-bar",
@@ -63893,7 +63893,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Urban Grill Shisanyama and Bar on Robert Mugabe Way combines a braai, bar and play area for children."
     },
     {
       "id": "byo-playville-cafe",
@@ -63952,7 +63952,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Playville Cafe, next to Playville Planet in Bulawayo's CBD, draws praise for its subs and steak."
     },
     {
       "id": "byo-grand-acade-centre",
@@ -64214,7 +64214,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Grand Acade Centre earns praise for its food but plenty of criticism for its upkeep."
     },
     {
       "id": "byo-phumulani-restaurant-holiday-inn-bulawayo",
@@ -64320,7 +64320,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Phumulani is the main restaurant at Holiday Inn Bulawayo, serving buffet breakfast, lunch and dinner in a contemporary ground-floor dining room."
     },
     {
       "id": "byo-willsgrove-food-market",
@@ -64881,7 +64881,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The restaurant side of Willsgrove Food Market, a fresh produce and groceries store in Belmont run by Willsgrove Farm Enterprises."
     },
     {
       "id": "byo-the-dragon-eats-pub-and-grill",
@@ -64973,7 +64973,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Dragon Eats Pub and Grill on Ann Page Avenue mixes Chinese food, sushi and grill on one menu."
     },
     {
       "id": "vf-lookout-cafe",
@@ -65214,7 +65214,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Lookout Cafe perches on the edge of the Batoka Gorge, and reviewers agree the view outranks the food, though the food usually holds up too."
     },
     {
       "id": "vfa-the-three-monkeys-restaurant-bar-victoria-",
@@ -65623,7 +65623,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Three Monkeys sits on the corner of Livingstone Way in central Victoria Falls, a lively pub restaurant with a kiddies play area and outdoor decking."
     },
     {
       "id": "vf-three-monkeys",
@@ -65764,7 +65764,7 @@ window.MOTO_DINE_DATA = {
           "price": "$16.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Victoria Falls Hotel's Livingstone Room is the fine-dining draw, a four-course menu reviewers rate as good value for the setting."
     },
     {
       "id": "vf-boma",
@@ -65813,7 +65813,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Boma at Victoria Falls Safari Lodge is built around a themed buffet and a drum show that closes the night, and reviewers describe a full immersive evening rather than a quiet dinner."
     },
     {
       "id": "vfa-ilala-lodge-hotel",
@@ -66036,7 +66036,7 @@ window.MOTO_DINE_DATA = {
           "price": "$22.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Ilala Lodge's restaurant sits on the edge of the Victoria Falls National Park, and reviewers regularly describe animals wandering past the tables while they eat."
     },
     {
       "id": "vf-ilala-lodge",
@@ -66078,7 +66078,7 @@ window.MOTO_DINE_DATA = {
       "address": "471 Squire Cummings Road, Victoria Falls",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Victoria Falls Safari Club's restaurant and lounge overlook a watering hole that draws wildlife into view during meals, and reviewers treat dinner as part of the show."
     },
     {
       "id": "vf-baines",
@@ -66342,7 +66342,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Baines sits right on the Zambezi in Victoria Falls, and the river view is the first thing most reviewers mention."
     },
     {
       "id": "vfa-batonka-guest-lodge",
@@ -66404,7 +66404,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Batonka Guest Lodge in Victoria Falls runs a dinner menu that changes nightly, and reviewers mention it alongside the accommodation."
     },
     {
       "id": "vfa-shongwe-lookout",
@@ -66562,7 +66562,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Shongwe Lookout on Mopane Street pairs its dining room with a tower over the Zambezi, and reviewers treat sundowners there as part of the meal."
     },
     {
       "id": "vfa-palm-river-hotel",
@@ -66653,7 +66653,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Palm River Hotel sits on the banks of the Zambezi outside Victoria Falls, and its restaurant gets rated well above typical hotel food."
     },
     {
       "id": "vf-dusty-road",
@@ -66681,7 +66681,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Dusty Road runs a fixed-price set menu built around a tour of Chinotimba township and an introduction to Zimbabwean ingredients before the meal."
     },
     {
       "id": "vf-zulu-bistro",
@@ -66835,7 +66835,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Zulu Bistro Bar in the Landela Complex builds its menu around Zimbabwean dishes tourists rarely try elsewhere: crocodile tail, oxtail stew, goat curry, tripe and mopane worms."
     },
     {
       "id": "vfa-makuwa-kuwa-restaurant",
@@ -66943,7 +66943,7 @@ window.MOTO_DINE_DATA = {
           "price": "$13.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "MaKuwa-Kuwa, inside Victoria Falls Safari Lodge, is built entirely around its view of a waterhole where game comes to drink."
     },
     {
       "id": "vf-marula-cafe",
@@ -67458,7 +67458,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Marula Cafe at the corner of Livingstone Way and Parkway Drive is a regular stop for coffee before or after the falls, and the Grande Cappuccino served with a shot of Amarula liqueur gets singled out."
     },
     {
       "id": "vfa-nando-s-victoria-falls",
@@ -67797,7 +67797,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sit-down branch of the flame-grilled peri-peri chicken chain at Sawanga Mall, operated by Simbisa Brands."
     },
     {
       "id": "vfa-restos-bar-grill",
@@ -67905,7 +67905,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Resto's sits inside the Victoria Falls Rest Camp, by the pool, and the warthog and crocodile dishes are what reviewers recommend trying."
     },
     {
       "id": "vfa-zambezi-house",
@@ -67922,7 +67922,7 @@ window.MOTO_DINE_DATA = {
       "address": "1392 Park Way Drive, Victoria Falls",
       "image": "./assets/dine-veranda.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Zambezi House sits on the riverbank on Park Way Drive, and the wildlife on the lawn gets mentioned as often as the food."
     },
     {
       "id": "vfa-the-smokehouse-at-river-brewery-victoria-f",
@@ -69012,7 +69012,7 @@ window.MOTO_DINE_DATA = {
           "price": "$130"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Smokehouse at River Brewery pairs its own craft beer with a grill menu that runs from smash burgers to game meat."
     },
     {
       "id": "vf-river-brewery",
@@ -69201,7 +69201,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00 / $3.00 / $3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Vegan and vegetarian travellers repeatedly call Social Kitchen a rare find in Victoria Falls."
     },
     {
       "id": "vfa-the-rainforest-cafe",
@@ -69355,7 +69355,7 @@ window.MOTO_DINE_DATA = {
           "price": "$7.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Rainforest Cafe sits at the Visitors Centre, right where the Victoria Falls walk lets out, and reviewers treat it as the natural stop for food or a drink afterwards."
     },
     {
       "id": "vf-brooks-deli",
@@ -69901,7 +69901,7 @@ window.MOTO_DINE_DATA = {
           "price": "$24 / $7"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Brooks Cafe & Deli sits in the gardens of Elephant's Walk, and breakfast is the reason most reviewers go."
     },
     {
       "id": "vfa-goat-at-mama-africa-restaurant-victoria-fa",
@@ -70049,7 +70049,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "GOAT, formerly Mama Africa, sits in the Landela Complex and reviewers describe a relaxed, decorated space with live music most nights."
     },
     {
       "id": "vfa-la-piazza-victoria-falls",
@@ -70066,7 +70066,7 @@ window.MOTO_DINE_DATA = {
       "address": "310 Parkway Drive, Victoria Falls",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "La Piazza on Parkway Drive combines a restaurant, sushi kitchen and butcher's shop under one open-air roof, and reviewers treat it as their go-to for repeat visits."
     },
     {
       "id": "vfa-the-cassia-restaurant",
@@ -70289,7 +70289,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Cassia sits inside Ilala Lodge in Victoria Falls, close enough to hear the falls from the terrace, and reviewers often mention wildlife wandering past during dinner."
     },
     {
       "id": "vfa-pure-africa",
@@ -70326,7 +70326,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pure Africa's signature offering is dinner and sunset cruises on the Zambezi, with a four-course meal built into the price."
     },
     {
       "id": "vfa-jungle-junction-restaurant",
@@ -70343,7 +70343,7 @@ window.MOTO_DINE_DATA = {
       "address": "The Victoria Falls Hotel, 1 Mallet Drive, Victoria Falls",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Jungle Junction is the buffet restaurant at the Victoria Falls Hotel, and dinner comes with game meats and a dance show."
     },
     {
       "id": "vfa-comfort-pub-and-grill",
@@ -70361,7 +70361,7 @@ window.MOTO_DINE_DATA = {
       "address": "Opposite National Railways of Zimbabwe, Victoria Falls",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Comfort Pub and Grill, opposite the railway station in Victoria Falls, is a locals' spot rather than a tourist one."
     },
     {
       "id": "vfa-nyota-zimbabwean-cuisine",
@@ -70378,7 +70378,7 @@ window.MOTO_DINE_DATA = {
       "address": "66 Courtney Crescent, Victoria Falls",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Nyota is a family-run backyard restaurant in Victoria Falls that serves a home-cooked buffet rather than a printed menu."
     },
     {
       "id": "vfa-mosi-grill",
@@ -70540,7 +70540,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Mosi Grill outside Victoria Falls pairs a grill menu with quad bike village tours, and reviewers treat it as a stop for both food and activities."
     },
     {
       "id": "vfa-active-sushi-victoria-falls",
@@ -71140,7 +71140,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Active Sushi operates out of the N1 Hotel compound in Victoria Falls, and it turns out to be more of a Chinese restaurant than a sushi bar."
     },
     {
       "id": "vfa-malonga-cafe",
@@ -71534,7 +71534,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Malonga Cafe sits right by the Rainforest car park entrance to Victoria Falls, and reviewers stop in on the walk to or from the falls."
     },
     {
       "id": "vfa-1871-restaurant-at-anantara-stanley-living",
@@ -71551,7 +71551,7 @@ window.MOTO_DINE_DATA = {
       "address": "Anantara Stanley & Livingstone, Old Ursula Road, Victoria Falls",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "1871 at Anantara Stanley & Livingstone sits beside a watering hole, and dining while giraffes, impalas or elephants come to drink is what reviewers describe first."
     },
     {
       "id": "vfa-haochi-chinese-bistro",
@@ -71764,7 +71764,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Haochi, near the entrance to the falls in Victoria Falls, serves home-style Chinese food and bubble tea."
     },
     {
       "id": "vf-distilling-co",
@@ -71970,7 +71970,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Little Monkey Takeaway on Park Way is a small counter in central Victoria Falls known for The President, a wrap built around tempura crocodile."
     },
     {
       "id": "vfa-buffalo-cafe",
@@ -72672,7 +72672,7 @@ window.MOTO_DINE_DATA = {
           "price": "$7.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Buffalo Café sits on the balcony of Victoria Falls Safari Lodge overlooking a waterhole, and reviewers come mainly for the view."
     },
     {
       "id": "vfa-stanley-s-terrace",
@@ -72870,7 +72870,7 @@ window.MOTO_DINE_DATA = {
           "price": "$30.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Stanley's Terrace, on the grounds of the Victoria Falls Hotel, trades on its view of the historic bridge and the falls' mist rather than an adventurous menu."
     },
     {
       "id": "vfa-loretta-s-coffee-and-smoothie-caravan",
@@ -73063,7 +73063,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Loretta's is a family-run coffee caravan in Victoria Falls, roasting Zimbabwean beans on site under a garden tree."
     },
     {
       "id": "vfa-masala-mosi-restaurant",
@@ -73502,7 +73502,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Masala Mosi Restaurant, tucked into the N1 Hotel, serves Indian food that reviewers rate among the best in Victoria Falls."
     },
     {
       "id": "vfa-bajayi-banzala",
@@ -73604,7 +73604,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Bajayi Banzala is a small, no-frills local eatery in Victoria Falls, run by three young women who do the cooking."
     },
     {
       "id": "vfa-sango-restaurant-cresta-sprayview",
@@ -73788,7 +73788,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sango is the restaurant at Cresta Sprayview, a hotel in eight acres of gardens 1.4 km from the Rainforest gate."
     },
     {
       "id": "mut-golden-peacock",
@@ -73820,7 +73820,7 @@ window.MOTO_DINE_DATA = {
       "image": "./assets/dine-veranda.jpg",
       "badge": "BVUMBA ICON",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Leopard Rock Hotel sits high in the Bvumba mountains outside Mutare, and reviewers who dine here tend to praise the setting and staff ahead of the food itself."
     },
     {
       "id": "mut-nandos",
@@ -74159,7 +74159,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sit-down branch of the peri-peri chicken chain in Mutare's city centre, with a spacious dining room and on-site parking."
     },
     {
       "id": "mut-musangano-lodge",
@@ -74779,7 +74779,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.50 / $4.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Musangano Lodge, set in the hills outside Mutare, gets most of its praise for the setting rather than any one dish, but reviewers who eat at the in-house restaurant come away satisfied."
     },
     {
       "id": "mut-tonys-coffee",
@@ -75233,7 +75233,7 @@ window.MOTO_DINE_DATA = {
           "price": "$12"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Tony's is a cake shop and coffee house set in the Bvumba mountains outside Mutare, and cakes are what people drive out for."
     },
     {
       "id": "mut-mimach-restaurant",
@@ -75250,7 +75250,7 @@ window.MOTO_DINE_DATA = {
       "address": "66 Second Street, Mutare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Mimach on Second Street in Mutare has built its name on one item: the shawarma wrap."
     },
     {
       "id": "mut-portuguese-club",
@@ -75446,7 +75446,7 @@ window.MOTO_DINE_DATA = {
           "price": "$0.60"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The peri-peri chicken and chips are what keep the Portuguese Club's reputation alive in Mutare."
     },
     {
       "id": "mut-kwafatso-kusadza",
@@ -75463,7 +75463,7 @@ window.MOTO_DINE_DATA = {
       "address": "2MHC+P5C, Target Area, Mutare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "KwaFatso kusadza in Mutare's CBD serves traditional Zimbabwean meals from a shaded outdoor eating area."
     },
     {
       "id": "mut-hillside-sports-club",
@@ -75550,7 +75550,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Hillside Sports Club in Mutare is a golf club dating to the 1920s, with a restaurant and bar open to non-members."
     },
     {
       "id": "mut-franco-foods",
@@ -75643,7 +75643,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Franco Foods is a grill spot in Mutare's CBD built around tshisa nyama style meat: T-bone, chicken, pork, fish and sausage, most dishes priced between $3 and $7."
     },
     {
       "id": "mut-zimbos-cafe",
@@ -75807,7 +75807,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Zimbo's Cafe on First Street built its reputation on one thing: the burger."
     },
     {
       "id": "mut-cafe-alana",
@@ -75967,7 +75967,7 @@ window.MOTO_DINE_DATA = {
           "price": "$10.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Cafe Alana in Mutare's Utopia suburb doubles as a daytime dining spot and a nighttime venue, with tables by the pool that Tafadzwa (September 2025) noted stay open even if the gate…"
     },
     {
       "id": "mut-mi-casa",
@@ -75984,7 +75984,7 @@ window.MOTO_DINE_DATA = {
       "address": "62 Fourth Street, Mutare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Mi Casa on Fourth Street serves traditional Zimbabwean dishes, and sadza is what regulars mention most."
     },
     {
       "id": "mut-the-departure-lounge",
@@ -76001,7 +76001,7 @@ window.MOTO_DINE_DATA = {
       "address": "17 Edward Road, Florida, Mutare",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Departure Lounge is a garden restaurant in Mutare's Florida suburb, and portion size is the running theme in its reviews."
     },
     {
       "id": "mut-bolima-family-restaurant",
@@ -76018,7 +76018,7 @@ window.MOTO_DINE_DATA = {
       "address": "8 Aerodrome Road, cnr Umsasa Street, Mutare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Bolima Family Restaurant in Mutare's Utopia suburb has built a following on its prawns and its atmosphere."
     },
     {
       "id": "mut-skyview-city-restaurant",
@@ -76341,7 +76341,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Skyview City Restaurant on Herbert Chitepo Street serves grills, sadza dishes and traditional plates such as mazondo and madora alongside burgers."
     },
     {
       "id": "mut-cavery-restaurant-mutare",
@@ -76358,7 +76358,7 @@ window.MOTO_DINE_DATA = {
       "address": "Telephone Exchange, Simon Mazorodze Road, Mutare",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Cavery Restaurant, tucked next to the Telephone Exchange on Simon Mazorodze Road in Mutare, is known for braai and traditional Zimbabwean plates rather than atmosphere."
     },
     {
       "id": "mut-the-dock-restaurant",
@@ -76751,7 +76751,7 @@ window.MOTO_DINE_DATA = {
           "price": "$7.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Dock Restaurant on Third Street pulls reviewers in for its burgers and steaks."
     },
     {
       "id": "mut-hivu-bistro",
@@ -76923,7 +76923,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Hivu Bistro in Mutare doubles as a garden nursery and deli, and reviewers describe eating among the plants."
     },
     {
       "id": "mut-meat-shop",
@@ -77087,7 +77087,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Kapoto in Mutare's Darlington suburb serves Zimbabwean traditional dishes alongside Kariba bream, in an outdoor space with lawns and a covered dining pavilion."
     },
     {
       "id": "mut-pamujinga",
@@ -77250,7 +77250,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pamujinga sits in the Bvumba mountains outside Mutare, and until early 2026 reviews describe relaxed afternoons among gardens and mountain views."
     },
     {
       "id": "mut-annalie-s-cafe-restaurant",
@@ -77573,7 +77573,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Annalie's Cafe on Second Street in Mutare is built around a quiet garden reviewers call an escape from the city."
     },
     {
       "id": "mut-nandi-s-burger-bar",
@@ -77870,7 +77870,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Nandi's Burger Bar in Mutare serves burgers in a garden setting, and diners agree on the food even when they disagree on the wait."
     },
     {
       "id": "mut-fatso-food",
@@ -77969,7 +77969,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Fatso Food in Mutare's CBD serves home-style Zimbabwean dishes at lunchtime prices."
     },
     {
       "id": "mut-westwood-cafe",
@@ -78257,7 +78257,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Westwood Café is a garden café on Jeffreys Road in Morningside with burgers from $3, hotdogs, pizza and grills."
     },
     {
       "id": "mut-sabi-star",
@@ -78404,7 +78404,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Sabi Star sits above Christmas Pass outside Mutare, and reviewers come for the views and quiet setting as much as the food."
     },
     {
       "id": "mut-bistro-grill-n-wash",
@@ -78523,7 +78523,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Bistro Grill n Wash on First Street in Mutare pairs a grill restaurant with a car wash, and reviewers treat it as a family spot for hot, freshly cooked food."
     },
     {
       "id": "mut-asian-basket-mutare",
@@ -78922,7 +78922,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Asian Basket in Mutare serves sushi and pan-Asian dishes from a modest storefront that several reviewers say is easy to miss."
     },
     {
       "id": "mut-pizza-pavillion-n-grill",
@@ -79479,7 +79479,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Pizza Pavillion n Grill is on Hosgood Avenue in Mutare, and its menu runs well past pizza."
     },
     {
       "id": "mut-halal-house",
@@ -79831,7 +79831,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Halal House on Herbert Chitepo Street in Mutare runs an all-day breakfast and grill menu."
     },
     {
       "id": "mut-drive-and-dine-restaurant-and-grills",
@@ -79895,7 +79895,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Drive & Dine is a restaurant and grill that opened in December 2026 at 79 Second Street, at the back of a site shared with Uptown Car Sale and a car wash."
     },
     {
       "id": "gwe-nandos",
@@ -80234,7 +80234,7 @@ window.MOTO_DINE_DATA = {
           "price": null
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Nando's Gweru's flame-grilled chicken and wide sauce selection draw praise, but recent reviews raise concerns about consistency."
     },
     {
       "id": "gwe-village-lodge",
@@ -80250,7 +80250,7 @@ window.MOTO_DINE_DATA = {
       "address": "Lot 1 Bon Brae Farm, Christmas Gift, Harare Road (A5), GweruBar & restaurant daily 7am–9:30pm",
       "image": "./assets/dine-veranda.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Village Lodge outside Gweru pairs a hotel and conference centre with a restaurant known locally for its Chinese menu."
     },
     {
       "id": "gwe-suburban-village",
@@ -80404,7 +80404,7 @@ window.MOTO_DINE_DATA = {
           "price": "$3.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Suburban Village outside Gweru pairs a restaurant with rooms, a conference centre and a pool, and reviewers treat it as a stop for both a meal and a stay."
     },
     {
       "id": "gwe-bradley-gardens",
@@ -80420,7 +80420,7 @@ window.MOTO_DINE_DATA = {
       "address": "11 Bradley Plots, Gweru",
       "image": "./assets/dine-veranda.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Bradley Gardens Lodge in Gweru gets consistent praise for its garden setting and staff, with reviewers naming individual team members."
     },
     {
       "id": "gwe-lesvigo-cafe-and-grill-gweru",
@@ -80615,7 +80615,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "LesVigo Cafe and Grill in Gweru's Megawatt Complex draws reviewers looking for a quiet spot for dates, birthdays and parties."
     },
     {
       "id": "gwe-lesvigo",
@@ -80647,7 +80647,7 @@ window.MOTO_DINE_DATA = {
       "address": "85 Ninth St, Gweru",
       "image": "./assets/dine-cafe.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Black Pearl Cafe in Gweru works more as a nightlife spot than a daytime cafe, with jazz on Thursdays and a resident DJ for parties."
     },
     {
       "id": "gwe-coffee-hub",
@@ -80901,7 +80901,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Coffee Hub on Coventry Road draws a loyal following in Gweru for its relaxed, chilled setting."
     },
     {
       "id": "gwe-milan-restaurant",
@@ -82301,7 +82301,7 @@ window.MOTO_DINE_DATA = {
           "price": "$50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Milan Restaurant on the corner of J."
     },
     {
       "id": "gwe-bradley-exp",
@@ -82530,7 +82530,7 @@ window.MOTO_DINE_DATA = {
           "price": "$8.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Bradley Experience, at Bradley Gardens Lodge outside Gweru, runs a large grill menu of burgers, skewers and platters."
     },
     {
       "id": "gwe-garden-city-restaurant",
@@ -82547,7 +82547,7 @@ window.MOTO_DINE_DATA = {
       "address": "791 Corner Fifth Street & Jason Moyo Ave, Gweru",
       "image": "./assets/dine-veranda.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Garden City Restaurant on the corner of Fifth Street and Jason Moyo Avenue in Gweru draws diners for sadza and grilled bones in a relaxed, garden-style setting."
     },
     {
       "id": "gwe-the-pallet-garden-cafe",
@@ -82756,7 +82756,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Pallet Garden Cafe in Gweru serves breakfasts, wraps and burgers, and Catherine (January 2026) was glad to find seafood on the menu without travelling to Bulawayo or Harare, calling the food “tasty and fresh”."
     },
     {
       "id": "gwe-nomilo-s-cafe",
@@ -82900,7 +82900,7 @@ window.MOTO_DINE_DATA = {
           "price": "$6.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Nomilo's Cafe is a daytime café on Coventry Road in Gweru, open from 8am to 6pm, Monday to Saturday."
     },
     {
       "id": "gwe-china-town-restaurant",
@@ -83069,7 +83069,7 @@ window.MOTO_DINE_DATA = {
           "price": "$11.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "China Town (聚金楼饭店) is a Chinese restaurant on Bristol Road in Gweru, open from 9am to 9pm daily."
     },
     {
       "id": "gwe-the-monalisa-family-restaurant",
@@ -83086,7 +83086,7 @@ window.MOTO_DINE_DATA = {
       "address": "11 Eden Street, off Kopje Rd, Gweru",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "The Monalisa Family Restaurant in Gweru's Kopje suburb opened as a family-friendly spot for weekend and midweek meals."
     },
     {
       "id": "gwe-cafe-sungano",
@@ -83103,7 +83103,7 @@ window.MOTO_DINE_DATA = {
       "address": "51 Seventh St",
       "image": "./assets/dine-cafe.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Café Sungano on Seventh Street in Gweru is a small neighbourhood spot that regulars have folded into their daily routine."
     },
     {
       "id": "msv-palmview",
@@ -83120,7 +83120,7 @@ window.MOTO_DINE_DATA = {
       "address": "Stand No. 27331, Masvingo",
       "image": "./assets/dine-veranda.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Palmview Guest Lodge in Masvingo draws reviewers back for the staff as much as the rooms."
     },
     {
       "id": "msv-san-siro",
@@ -83138,7 +83138,7 @@ window.MOTO_DINE_DATA = {
       "address": "28115 Hillside Extension, Masvingo",
       "image": "./assets/dine-braai.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "San Siro Sports Bar & Grill opened in Hillside Extension in December 2024 and has become a busy Masvingo nightlife spot."
     },
     {
       "id": "msv-blue-bird",
@@ -83383,7 +83383,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Moira Jane's Blue Bird Cafe on Robertson Street is a breakfast and lunch spot that regulars return to on every trip through Masvingo."
     },
     {
       "id": "msv-reflections-restaurant",
@@ -83400,7 +83400,7 @@ window.MOTO_DINE_DATA = {
       "address": "6834 Industrial Rd, Masvingo",
       "image": "./assets/dine-courtyard.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Reflections is an upmarket restaurant on Industrial Road in Masvingo serving traditional Zimbabwean dishes alongside cocktails."
     },
     {
       "id": "msv-ivory-cafe",
@@ -83728,7 +83728,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Ivory Café in Masvingo's Westview Industrial area draws people back mostly for breakfast."
     },
     {
       "id": "msv-kream-koffee",
@@ -84177,7 +84177,7 @@ window.MOTO_DINE_DATA = {
           "price": "$7"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Kream Koffee Zimbabwe is a budget-friendly cafe in Masvingo's CBD, and reviewers keep coming back for the ribs."
     },
     {
       "id": "msv-the-village-zw",
@@ -84266,7 +84266,7 @@ window.MOTO_DINE_DATA = {
           "price": "$4"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "The Village in Masvingo's Industrial site serves traditional Zimbabwean dishes, and reviewers name the sadza nematumbu as the standout."
     },
     {
       "id": "msv-krunch-steakhouse",
@@ -84299,7 +84299,7 @@ window.MOTO_DINE_DATA = {
           "price": "$18.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Krunch SteakHouse in Masvingo serves T-bone, rump and half chicken at reasonable prices, and reviewers keep mentioning value."
     },
     {
       "id": "msv-pagomo-pub-grill",
@@ -84317,7 +84317,7 @@ window.MOTO_DINE_DATA = {
       "address": "Clipsham Views, behind Puma service station (Wimpy), Masvingo",
       "image": "./assets/dine-rooftop.jpg",
       "menu": [],
-      "notes": "## What to Expect"
+      "notes": "Pagomo Pub & Grill operates behind the Puma service station in Masvingo's Clipsham Views, and reviewers treat it as the neighbourhood's grill and pool hall of choice."
     },
     {
       "id": "msv-granez-african-cuisines-restaurant",
@@ -84536,7 +84536,7 @@ window.MOTO_DINE_DATA = {
           "price": "$5.00"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Granez African Cuisines in Masvingo serves home-style stews and grills, and reviewers single out the pork shoulder."
     },
     {
       "id": "msv-suneast-sports-bar-restaurant",
@@ -84865,7 +84865,7 @@ window.MOTO_DINE_DATA = {
           "price": "$1"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Suneast Sports Bar & Restaurant on Robertson Street in Masvingo's CBD splits opinion mainly over its music."
     },
     {
       "id": "msv-great-enclosure",
@@ -85194,7 +85194,7 @@ window.MOTO_DINE_DATA = {
           "price": "$2.50"
         }
       ],
-      "notes": "## What to Expect"
+      "notes": "Big Mundus Restaurant in Masvingo's Clipsham Views is a new establishment, and several reviewers flag long waits for food."
     }
   ]
 };
