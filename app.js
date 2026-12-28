@@ -229,6 +229,8 @@
       let draftRating = visit?.rating || 5;
       const gMaps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${spot.name}, ${spot.address || `${spot.suburb}, ${spot.city}, Zimbabwe`}`)}`;
       const waText = `Check out ${spot.name} (${spot.suburb}, ${spot.city}) — ★ ${spot.rating} (${spot.reviews} reviews)${spot.address ? `\nAddress: ${spot.address}` : ''}`;
+      const igUrl = spot.instagram || `https://www.instagram.com/explore/search/keyword/?q=${encodeURIComponent(`${spot.name} ${spot.city}`)}`;
+      const ttUrl = spot.tiktok || `https://www.tiktok.com/search?q=${encodeURIComponent(`${spot.name} ${spot.city}`)}`;
 
       sheet.innerHTML = `
         <div class="sheet-top">
@@ -253,6 +255,16 @@
             <div class="action-pair">
               <button class="${saved ? 'btn-accent' : 'btn-solid-sm'}" id="btn-sheet-save" style="padding:11px;">${saved ? '★ SAVED' : '☆ SAVE TO LIST'}</button>
               <a class="btn-outline-sm" href="${gMaps}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:11px;">DIRECTIONS →</a>
+            </div>
+            ${(spot.phone || spot.whatsapp) ? `
+              <div class="action-pair">
+                ${spot.phone ? `<a class="btn-outline-sm" href="tel:${escapeHtml(spot.phone)}" style="text-align:center;text-decoration:none;padding:10px;">CALL →</a>` : ''}
+                ${spot.whatsapp ? `<a class="btn-outline-sm" href="${escapeHtml(spot.whatsapp)}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">WHATSAPP VENUE →</a>` : ''}
+              </div>
+            ` : ''}
+            <div class="action-pair">
+              <a class="btn-outline-sm" href="${igUrl}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">${spot.instagram ? 'INSTAGRAM ↗' : 'FIND ON IG ↗'}</a>
+              <a class="btn-outline-sm" href="${ttUrl}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">${spot.tiktok ? 'TIKTOK ↗' : 'FIND ON TIKTOK ↗'}</a>
             </div>
             <a class="btn-outline-sm" href="https://wa.me/?text=${encodeURIComponent(waText)}" target="_blank" rel="noopener" style="text-align:center;text-decoration:none;padding:10px;">SHARE SPOT ON WHATSAPP →</a>
 

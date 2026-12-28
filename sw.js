@@ -1,4 +1,4 @@
-const CACHE_NAME = 'moto-dine-v5';
+const CACHE_NAME = 'moto-dine-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
