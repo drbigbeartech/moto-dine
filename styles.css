@@ -597,15 +597,12 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 .menu-sec-rail {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
-  overflow-x: auto;
   padding: 8px 10px;
   background: var(--bg-paper);
   border-bottom: 1px solid var(--rule-soft);
-  scrollbar-width: none;
 }
-
-.menu-sec-rail::-webkit-scrollbar { display: none; }
 
 .menu-sec-pill {
   flex: 0 0 auto;

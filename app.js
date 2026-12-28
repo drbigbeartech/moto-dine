@@ -234,6 +234,7 @@
       if (!sections.includes(sec)) sections.push(sec);
     });
 
+    const shortSec = (s) => String(s || 'Dish').replace(/\s*\([^)]*\)/g, '').trim() || String(s || 'Dish');
     const parsePrice = (raw) => {
       if (!raw) return null;
       const m = String(raw).match(/\$\s*(\d+(?:\.\d{1,2})?)/);
@@ -391,7 +392,7 @@
                 ${sections.length > 1 ? `
                   <div class="menu-sec-rail" id="menu-sec-rail">
                     <button type="button" class="menu-sec-pill ${activeSection === 'ALL' ? 'is-active' : ''}" data-sec="ALL">ALL</button>
-                    ${sections.map((sec) => `<button type="button" class="menu-sec-pill ${activeSection === sec ? 'is-active' : ''}" data-sec="${escapeHtml(sec)}">${escapeHtml(sec)}</button>`).join('')}
+                    ${sections.map((sec) => `<button type="button" class="menu-sec-pill ${activeSection === sec ? 'is-active' : ''}" data-sec="${escapeHtml(sec)}" title="${escapeHtml(sec)}">${escapeHtml(shortSec(sec))}</button>`).join('')}
                   </div>
                 ` : ''}
                 <div id="menu-list-body"></div>
