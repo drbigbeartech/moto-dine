@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141210" />
+  <meta name="description" content="MOTO. Dine — Personal Zimbabwe restaurant discovery guide across Harare, Bulawayo, Victoria Falls, Mutare, Gweru &amp; Masvingo." />
+  <title>MOTO. Dine — Zimbabwe Food Guide</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <div class="masthead-top">
+      <span class="mono-label">ZIMBABWE PERSONAL GUIDE · 6 CITIES</span>
+      <span class="mono-label" style="color:var(--ink);">SOURCE: THEMENU.CO.ZW</span>
+    </div>
+    <div class="masthead-main">
+      <button class="brand-mark" id="btn-home" aria-label="Reset filters">
+        MOTO<span class="brand-dot">.</span><span class="brand-sub">Dine</span>
+      </button>
+      <div class="masthead-actions">
+        <button class="btn-outline-sm" id="btn-surprise" title="Pick a random restaurant">PICK FOR ME</button>
+        <button class="btn-solid-sm" id="btn-add-spot">+ SPOT</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- Editorial Hero & Personal Travel Stats -->
+    <section class="hero-strip">
+      <div class="hero-copy">
+        <span class="mono-label" style="color:var(--accent);">PERSONAL FIELD GUIDE</span>
+        <h1 class="hero-title">Eat across<br/>Zimbabwe.</h1>
+        <p class="hero-sub">Real menus, ratings, and hours harvested from themenu.co.zw — plus your own saved list, visited log, and private notes.</p>
+      </div>
+      <div class="stats-ledger" id="stats-ledger">
+        <div class="stat-cell"><span class="stat-num" id="stat-total">0</span><span class="mono-label">SPOTS</span></div>
+        <div class="stat-cell"><span class="stat-num" id="stat-saved">0</span><span class="mono-label">SAVED</span></div>
+        <div class="stat-cell"><span class="stat-num" id="stat-visited">0</span><span class="mono-label">VISITED</span></div>
+      </div>
+    </section>
+
+    <!-- Sticky Search & City Bar -->
+    <section class="controls-band">
+      <div class="search-row">
+        <input type="search" id="search-input" class="search-input" placeholder="Search name, suburb, dish (e.g. oxtail, sadza, sushi)…" autocomplete="off" />
+        <select id="sort-select" class="sort-select" aria-label="Sort restaurants">
+          <option value="reviews">MOST REVIEWED</option>
+          <option value="rating">TOP RATED</option>
+          <option value="menu">HAS MENU FIRST</option>
+          <option value="alpha">A → Z</option>
+        </select>
+      </div>
+      <div class="city-rail" id="city-rail" role="tablist" aria-label="Cities"></div>
+      <div class="filter-rail" id="filter-rail" role="tablist" aria-label="Cuisine and list filters"></div>
+    </section>
+
+    <!-- Results Count Bar -->
+    <div class="results-bar">
+      <span class="mono-label" id="results-label">LOADING…</span>
+      <button class="mono-link" id="btn-clear-filters" hidden>CLEAR FILTERS</button>
+    </div>
+
+    <!-- Restaurant Cards Grid -->
+    <section class="grid-wrap" id="restaurant-grid" aria-label="Restaurants"></section>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-row">
+      <span>MOTO. DINE — PERSONAL EDITION</span>
+      <span>HARARE · BULAWAYO · VIC FALLS · MUTARE · GWERU · MASVINGO</span>
+    </div>
+    <div class="colophon-row muted">
+      <span>Listings &amp; menus sourced from <a href="https://themenu.co.zw" target="_blank" rel="noopener" class="colophon-link">themenu.co.zw</a></span>
+      <span>Saved lists &amp; notes stay private on this device</span>
+    </div>
+  </footer>
+
+  <!-- Restaurant Detail / Menu / Personal Notes Sheet -->
+  <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+  <aside class="detail-sheet" id="detail-sheet" role="dialog" aria-modal="true" hidden></aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./restaurants-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
